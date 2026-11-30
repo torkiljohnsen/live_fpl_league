@@ -348,6 +348,7 @@ class NarrativeGenerator:
             system=system_prompt,
             user=user_content,
             purpose=purpose,
+            effort="medium",
         )
 
     def save_narrative(

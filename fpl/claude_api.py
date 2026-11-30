@@ -11,9 +11,11 @@ import os
 import time
 from datetime import UTC, datetime
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
 MODEL = "claude-sonnet-5"
+
+Effort = Literal["low", "medium", "high"]
 
 # Covers thinking as well as text. A truncated response is thrown away and
 # paid for again on every retry, so leave far more room than a report needs.
@@ -25,7 +27,13 @@ MAX_TOKENS = 64000
 
 
 def _log_call(
-    response: Any, *, purpose: str, max_tokens: int, seconds: float, text: str
+    response: Any,
+    *,
+    purpose: str,
+    effort: Effort,
+    max_tokens: int,
+    seconds: float,
+    text: str,
 ) -> None:
     usage = response.usage
     details = getattr(usage, "output_tokens_details", None)
@@ -34,6 +42,7 @@ def _log_call(
             "time": datetime.now(UTC).isoformat(timespec="seconds"),
             "purpose": purpose,
             "model": MODEL,
+            "effort": effort,
             "stop_reason": response.stop_reason,
             "max_tokens": max_tokens,
             "input_tokens": usage.input_tokens,
@@ -58,6 +67,7 @@ def complete(
     system: str,
     user: str,
     purpose: str = "unspecified",
+    effort: Effort = "high",
     max_tokens: int = MAX_TOKENS,
 ) -> str:
     """Send a single-turn request to Claude and return the text response.
@@ -67,6 +77,7 @@ def complete(
         system: System prompt.
         user: User message content.
         purpose: What the call is for, e.g. "GW11 report"; goes in the log.
+        effort: How much the model thinks; thinking is most of a report's cost.
         max_tokens: Output ceiling for the response.
 
     Returns:
@@ -82,6 +93,7 @@ def complete(
         model=MODEL,
         max_tokens=max_tokens,
         system=system,
+        output_config={"effort": effort},
         messages=[{"role": "user", "content": user}],
     ) as stream:
         response = stream.get_final_message()
@@ -94,6 +106,7 @@ def complete(
     _log_call(
         response,
         purpose=purpose,
+        effort=effort,
         max_tokens=max_tokens,
         seconds=time.monotonic() - started,
         text=text,

@@ -57,6 +57,18 @@ class TestComplete:
         assert kwargs["model"] == claude_api.MODEL
         assert kwargs["max_tokens"] == claude_api.MAX_TOKENS
 
+    def test_effort_reaches_the_request_and_the_log(
+        self, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+    ):
+        log = tmp_path / "calls.jsonl"
+        monkeypatch.setenv("MODEL_CALL_LOG", str(log))
+        client = _mock_client([_block("text", "x")])
+
+        claude_api.complete(client, system="S", user="U", effort="medium")
+
+        assert client.messages.stream.call_args.kwargs["output_config"] == {"effort": "medium"}
+        assert json.loads(log.read_text(encoding="utf-8"))["effort"] == "medium"
+
     def test_refusal_raises(self):
         client = _mock_client(
             [_block("text", "")], stop_reason="refusal", category="cyber"
