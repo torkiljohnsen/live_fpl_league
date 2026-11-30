@@ -5,6 +5,8 @@ from __future__ import annotations
 from pathlib import Path
 from unittest.mock import MagicMock
 
+import pytest
+
 from fpl.reidar_memory import ReidarMemory
 
 
@@ -483,6 +485,54 @@ class TestUpdateMemory:
         recent = mem.load_recent()
         assert len(recent) == 1
         assert recent[0]["jokes"] == ["vits en", "vits to"]
+
+    def test_header_without_closing_marker_is_still_a_header(self, tmp_path: Path):
+        """The GW9 2026-27 reply dropped one '===' and lost the whole update."""
+        mem = _make_memory(tmp_path)
+        response = (
+            "===MANAGER: Ola\nOlas profil\n===END===\n"
+            "===MANAGER: Kari===\nKaris profil\n===END===\n"
+            "===GW_SUMMARY===\nOppsummert\n===END===\n"
+        )
+
+        mem.update_memory(_sample_report(), "Narrative", self._mock_client(response))
+
+        assert mem.load_manager_profiles() == {"Ola": "Olas profil", "Kari": "Karis profil"}
+        assert (_base_path(tmp_path) / "gameweeks" / "gw5.md").is_file()
+
+    def test_missing_end_marker_does_not_swallow_the_next_section(self, tmp_path: Path):
+        mem = _make_memory(tmp_path)
+        response = (
+            "===MANAGER: Ola===\nOlas profil\n"
+            "===MANAGER: Kari===\nKaris profil\n===END===\n"
+        )
+
+        mem.update_memory(_sample_report(), "Narrative", self._mock_client(response))
+
+        assert mem.load_manager_profiles() == {"Kari": "Karis profil"}
+
+    def test_reports_what_it_could_not_update(self, tmp_path: Path):
+        mem = _make_memory(tmp_path)
+        response = "===GW_SUMMARY===\nS\n===END===\n===SEASON_ARC===\nkuttet"
+
+        problems = mem.update_memory(
+            _sample_report(), "Narrative", self._mock_client(response)
+        )
+
+        text = " ".join(problems)
+        assert "SEASON_ARC" in text
+        assert "LEDGER" in text
+        assert "GW_SUMMARY" not in text
+
+    def test_recent_is_recorded_even_when_the_model_call_fails(self, tmp_path: Path):
+        mem = _make_memory(tmp_path)
+        client = MagicMock()
+        client.messages.stream.side_effect = RuntimeError("boom")
+
+        with pytest.raises(RuntimeError, match="boom"):
+            mem.update_memory(_sample_report(), "# Tittel\n\nÅpning.", client)
+
+        assert [e["headline"] for e in mem.load_recent()] == ["Tittel"]
 
     def test_update_memory_calls_record_recent(self, tmp_path: Path):
         """update_memory must append a recent.json entry (code-side, no LLM)."""

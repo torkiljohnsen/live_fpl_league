@@ -57,6 +57,17 @@ from . import claude_api
 from .front_matter import parse_front_matter
 
 _RECENT_MAX_ENTRIES = 8
+
+# The closing "===" is optional because the model sometimes drops it. "/" is
+# excluded because a manager's name becomes a file name.
+_SECTION_HEADER = re.compile(
+    r"^===[ \t]*(?:MANAGER:[ \t]*(?P<manager>[^=/\n]+?)"
+    r"|(?P<section>GW_SUMMARY|SEASON_ARC|LEDGER|THREADS|JOKES))"
+    r"[ \t]*(?:===)?[ \t]*$",
+    re.MULTILINE,
+)
+_SECTIONS = ("GW_SUMMARY", "SEASON_ARC", "LEDGER", "THREADS", "JOKES")
+
 _LEDGER_MAX_LINES = 20
 _THREADS_MAX_LINES = 10
 _PROMPT_CONTEXT_WORD_CAP = 350
@@ -389,7 +400,7 @@ class ReidarMemory:
         report_json: dict[str, Any],
         narrative: str,
         client: Any,
-    ) -> None:
+    ) -> list[str]:
         """Update Reidar's memory files after narrative generation.
 
         Makes a Claude API call with current memory, the new report data,
@@ -403,6 +414,9 @@ class ReidarMemory:
             report_json: The structured gameweek report dict.
             narrative: The narrative just generated.
             client: An anthropic client instance.
+
+        Returns:
+            What could not be updated; empty when everything was.
         """
         self.scaffold_directories()
 
@@ -429,15 +443,20 @@ class ReidarMemory:
             current_threads,
         )
 
-        response_text = claude_api.complete(
-            client,
-            system=system_prompt,
-            user=user_content,
-        )
-
-        self._save_debug_response(response_text, event_id)
-        jokes = self._parse_and_write_memory(response_text, event_id)
-        self.record_recent(event_id, narrative, jokes)
+        jokes: list[str] | None = None
+        try:
+            response_text = claude_api.complete(
+                client,
+                system=system_prompt,
+                user=user_content,
+                purpose=f"GW{event_id} memory",
+            )
+            self._save_debug_response(response_text, event_id)
+            jokes, problems = self._parse_and_write_memory(response_text, event_id)
+        finally:
+            # Comes from the narrative, so it does not depend on the model call.
+            self.record_recent(event_id, narrative, jokes)
+        return problems
 
     def _save_debug_response(self, response_text: str, event_id: int) -> None:
         """Save the raw LLM response for debugging memory update parsing.
@@ -580,147 +599,55 @@ class ReidarMemory:
 
     def _parse_and_write_memory(
         self, response_text: str, event_id: int
-    ) -> list[str] | None:
-        """Parse LLM response and write memory files.
+    ) -> tuple[list[str] | None, list[str]]:
+        """Parse the LLM response and write each section it contains.
 
-        Expected sections delimited by ===MANAGER: name===...===END===,
-        ===GW_SUMMARY===...===END===, ===SEASON_ARC===...===END===,
-        ===LEDGER===...===END===, ===THREADS===...===END===, and
-        ===JOKES===...===END===.
-
-        Saves each section independently — a malformed section is skipped
-        with a warning so that other sections are still written.
-
-        Returns the parsed list of jokes (for `record_recent`), or None
-        if the JOKES section is missing/malformed.
+        Sections stand alone: one that is malformed is skipped, the rest are
+        still written. Returns the jokes (None without a JOKES section) and
+        a description of everything that could not be updated.
         """
-        warnings: list[str] = []
-        jokes: list[str] | None = None
+        headers = list(_SECTION_HEADER.finditer(response_text))
+        sections: dict[str, str] = {}
+        problems: list[str] = []
+        managers_written = 0
 
-        # Parse manager profiles
-        remaining = response_text
-        while "===MANAGER:" in remaining:
-            try:
-                start_marker = remaining.index("===MANAGER:")
-                marker_end = remaining.index("===", start_marker + 3)
-            except ValueError:
-                warnings.append(
-                    "MANAGER section: could not find closing '===' "
-                    "for manager name marker. Skipping remaining managers."
-                )
-                break
-            name_part = remaining[start_marker + len("===MANAGER:"):marker_end].strip()
-            content_start = marker_end + 3
-            if content_start < len(remaining) and remaining[content_start] == "\n":
-                content_start += 1
-            try:
-                end_marker = remaining.index("===END===", content_start)
-            except ValueError:
-                warnings.append(
-                    f"MANAGER section for '{name_part}': could not find "
-                    "'===END===' delimiter. Skipping this manager."
-                )
-                # Advance past the broken marker to continue parsing
-                remaining = remaining[content_start:]
+        for header, following in zip(headers, [*headers[1:], None], strict=True):
+            end = following.start() if following else len(response_text)
+            body = response_text[header.end():end]
+            name = header["manager"] or header["section"]
+            if "===END===" not in body:
+                problems.append(f"{name}: no ===END===, section skipped")
                 continue
-            content = remaining[content_start:end_marker].strip()
+            content = body.split("===END===")[0].strip()
+            if header["manager"]:
+                (self._managers_path / f"{name}.md").write_text(content, encoding="utf-8")
+                managers_written += 1
+            else:
+                sections[name] = content
 
-            profile_path = self._managers_path / f"{name_part}.md"
-            profile_path.write_text(content, encoding="utf-8")
+        if not managers_written:
+            problems.append("no manager profiles in the response")
+        problems.extend(
+            f"{name}: missing from the response"
+            for name in _SECTIONS
+            if name not in sections and not any(p.startswith(f"{name}:") for p in problems)
+        )
 
-            remaining = remaining[end_marker + len("===END==="):]
+        targets = {
+            "GW_SUMMARY": self._gameweeks_path / f"gw{event_id}.md",
+            "SEASON_ARC": self._base_path / "season_arc.md",
+            "LEDGER": self._ledger_path,
+            "THREADS": self._threads_path,
+        }
+        for name, path in targets.items():
+            if name in sections:
+                path.write_text(sections[name], encoding="utf-8")
 
-        # Parse GW summary
-        if "===GW_SUMMARY===" in remaining:
-            start = remaining.index("===GW_SUMMARY===") + len("===GW_SUMMARY===")
-            if start < len(remaining) and remaining[start] == "\n":
-                start += 1
-            try:
-                end = remaining.index("===END===", start)
-                gw_content = remaining[start:end].strip()
-                gw_path = self._gameweeks_path / f"gw{event_id}.md"
-                gw_path.write_text(gw_content, encoding="utf-8")
-                remaining = remaining[end + len("===END==="):]
-            except ValueError:
-                warnings.append(
-                    "GW_SUMMARY section: could not find '===END===' delimiter. "
-                    "Skipping GW summary."
-                )
-
-        # Parse season arc
-        if "===SEASON_ARC===" in remaining:
-            start = remaining.index("===SEASON_ARC===") + len("===SEASON_ARC===")
-            if start < len(remaining) and remaining[start] == "\n":
-                start += 1
-            try:
-                end = remaining.index("===END===", start)
-                arc_content = remaining[start:end].strip()
-                arc_path = self._base_path / "season_arc.md"
-                arc_path.write_text(arc_content, encoding="utf-8")
-            except ValueError:
-                warnings.append(
-                    "SEASON_ARC section: could not find '===END===' delimiter. "
-                    "Skipping season arc."
-                )
-
-        # Parse prediction ledger
-        if "===LEDGER===" in remaining:
-            start = remaining.index("===LEDGER===") + len("===LEDGER===")
-            if start < len(remaining) and remaining[start] == "\n":
-                start += 1
-            try:
-                end = remaining.index("===END===", start)
-                ledger_content = remaining[start:end].strip()
-                self._ledger_path.write_text(ledger_content, encoding="utf-8")
-            except ValueError:
-                warnings.append(
-                    "LEDGER section: could not find '===END===' delimiter. "
-                    "Skipping prediction ledger."
-                )
-
-        # Parse open threads
-        if "===THREADS===" in remaining:
-            start = remaining.index("===THREADS===") + len("===THREADS===")
-            if start < len(remaining) and remaining[start] == "\n":
-                start += 1
-            try:
-                end = remaining.index("===END===", start)
-                threads_content = remaining[start:end].strip()
-                self._threads_path.write_text(threads_content, encoding="utf-8")
-            except ValueError:
-                warnings.append(
-                    "THREADS section: could not find '===END===' delimiter. "
-                    "Skipping open threads."
-                )
-
-        # Parse jokes (returned to the caller, not written to a file —
-        # record_recent() folds them into recent.json)
-        if "===JOKES===" in remaining:
-            start = remaining.index("===JOKES===") + len("===JOKES===")
-            if start < len(remaining) and remaining[start] == "\n":
-                start += 1
-            try:
-                end = remaining.index("===END===", start)
-                jokes_content = remaining[start:end].strip()
-                jokes = [
-                    line.lstrip("-").strip()
-                    for line in jokes_content.split("\n")
-                    if line.strip()
-                ]
-            except ValueError:
-                warnings.append(
-                    "JOKES section: could not find '===END===' delimiter. "
-                    "Skipping jokes."
-                )
-
-        if warnings:
-            import sys
-
-            print(
-                "WARNING: Memory update partially failed — "
-                "some sections could not be parsed:\n"
-                + "\n".join(f"  - {w}" for w in warnings),
-                file=sys.stderr,
-            )
-
-        return jokes
+        jokes: list[str] | None = None
+        if "JOKES" in sections:
+            jokes = [
+                line.lstrip("-").strip()
+                for line in sections["JOKES"].split("\n")
+                if line.strip()
+            ]
+        return jokes, problems
