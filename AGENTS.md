@@ -103,6 +103,7 @@ Three independent pipeline stages, each with its own CLI script:
 
 - **Root files**
   - [`check_new_numbers.py`](check_new_numbers.py) - Thin CI check: is there anything new to build or announce?
+  - [`failure_issue.py`](failure_issue.py) - Opens/closes the issue that notifies the owner of a failed CI run
   - [`check_gw_status.py`](check_gw_status.py) - Tracks which gameweek reports have been announced
   - [`generate_html.py`](generate_html.py) - Main HTML generation script
   - [`generate_index.py`](generate_index.py) - Index page generator

@@ -62,6 +62,7 @@ jobs:
     permissions:
       contents: write   # Needed to push changes
       pages: write      # Needed to request a Pages rebuild after pushing
+      issues: write     # Needed to notify about failures
     env:
       BUILD_DASHBOARDS: ${{ needs.check.outputs.new_numbers == 'true' || inputs.mode == 'full' }}
       BUILD_REPORT: ${{ needs.check.outputs.report_due == 'true' || (inputs.mode == 'full' && needs.check.outputs.has_locked_gameweek == 'true') }}
@@ -229,8 +230,27 @@ jobs:
       # Last, so the report and the card still go out. Nothing retries this: the
       # report exists, so the memory has to be repaired by hand.
       - name: Fail if Reidar's memory is incomplete
+        id: memory
         if: steps.narrative.outputs.memory_complete == 'false'
         run: exit 1
+
+      # GitHub's own failure mail goes to whoever started the run, which for a
+      # chained run is a bot. An assigned issue reaches the owner. The retries
+      # that follow find it open and stay quiet.
+      - name: Notify about the failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          MEMORY_FAILED: ${{ steps.memory.outcome == 'failure' }}
+        run: python3 failure_issue.py open
+
+      - name: Close the issue once the work succeeds
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 failure_issue.py close
 
   # Queues the next check. The `next-check` environment has a wait timer, which
   # delays this job without occupying a runner. A failed check keeps the chain
