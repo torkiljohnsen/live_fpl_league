@@ -19,7 +19,9 @@ if sys.argv[1:3] == ["issue", "list"]:
 """
 
 
-def _run(tmp_path: Path, action: str, *, open_titles: tuple[str, ...] = (), **flags: str) -> list[list[str]]:
+def _run(
+    tmp_path: Path, action: str, flags: dict[str, str], open_titles: tuple[str, ...] = ()
+) -> list[list[str]]:
     gh = tmp_path / "gh"
     gh.write_text(FAKE_GH.format(python=sys.executable), encoding="utf-8")
     gh.chmod(0o755)
@@ -55,7 +57,7 @@ def _run(tmp_path: Path, action: str, *, open_titles: tuple[str, ...] = (), **fl
 def test_a_failure_opens_an_issue_that_reaches_the_owner(
     tmp_path: Path, flags: dict[str, str], title: str
 ):
-    [call] = _run(tmp_path, "open", **flags)
+    [call] = _run(tmp_path, "open", flags)
 
     assert call[:2] == ["issue", "create"]
     assert call[call.index("--title") + 1] == title
@@ -64,11 +66,11 @@ def test_a_failure_opens_an_issue_that_reaches_the_owner(
 
 
 def test_a_retry_that_fails_again_stays_quiet(tmp_path: Path):
-    assert _run(tmp_path, "open", open_titles=("Reidar's report failed",), BUILD_REPORT="true") == []
+    assert _run(tmp_path, "open", {"BUILD_REPORT": "true"}, ("Reidar's report failed",)) == []
 
 
 def test_a_different_failure_still_notifies(tmp_path: Path):
-    calls = _run(tmp_path, "open", open_titles=("Dashboard update failed",), BUILD_REPORT="true")
+    calls = _run(tmp_path, "open", {"BUILD_REPORT": "true"}, ("Dashboard update failed",))
     assert len(calls) == 1
 
 
@@ -76,15 +78,17 @@ def test_success_closes_only_what_it_completed(tmp_path: Path):
     calls = _run(
         tmp_path,
         "close",
-        open_titles=("Reidar's report failed", "Dashboard update failed", "Reidar's memory is incomplete", "GGW"),
-        BUILD_REPORT="false",
-        BUILD_DASHBOARDS="true",
+        {"BUILD_REPORT": "false", "BUILD_DASHBOARDS": "true"},
+        ("Reidar's report failed", "Dashboard update failed", "Reidar's memory is incomplete", "GGW"),
     )
     assert [call[:3] for call in calls] == [["issue", "close", "61"]]
 
 
 def test_memory_issue_is_left_for_a_person_to_close(tmp_path: Path):
     calls = _run(
-        tmp_path, "close", open_titles=("Reidar's memory is incomplete",), BUILD_REPORT="true", BUILD_DASHBOARDS="true"
+        tmp_path,
+        "close",
+        {"BUILD_REPORT": "true", "BUILD_DASHBOARDS": "true"},
+        ("Reidar's memory is incomplete",),
     )
     assert calls == []
