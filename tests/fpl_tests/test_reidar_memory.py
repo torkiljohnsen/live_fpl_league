@@ -245,7 +245,7 @@ class TestUpdateMemory:
         mock_content_block = MagicMock()
         mock_content_block.type = "text"
         mock_content_block.text = response_text
-        mock.messages.create.return_value = MagicMock(
+        mock.messages.stream.return_value.__enter__.return_value.get_final_message.return_value = MagicMock(
             content=[mock_content_block], stop_reason="end_turn"
         )
         return mock
@@ -316,7 +316,7 @@ class TestUpdateMemory:
 
         mem.update_memory(_sample_report(), "Narrative", client)
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         assert call_kwargs.kwargs["model"] == "claude-sonnet-5"
 
     def test_first_run_bootstrap(self, tmp_path: Path):
@@ -334,7 +334,7 @@ class TestUpdateMemory:
 
         mem.update_memory(_sample_report(), "Narrative", client)
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         system_prompt = call_kwargs.kwargs["system"]
         assert "FØRSTE runde" in system_prompt
 
@@ -347,7 +347,7 @@ class TestUpdateMemory:
 
         mem.update_memory(_sample_report(), "Narrative", client)
 
-        system_prompt = client.messages.create.call_args.kwargs["system"]
+        system_prompt = client.messages.stream.call_args.kwargs["system"]
         for term in ("wildcard", "bench boost", "triple captain", "free hit", "golden gameweek"):
             assert term in system_prompt
 
@@ -375,7 +375,7 @@ class TestUpdateMemory:
 
         mem.update_memory(_sample_report(), "Narrative", client)
 
-        system_prompt = client.messages.create.call_args.kwargs["system"]
+        system_prompt = client.messages.stream.call_args.kwargs["system"]
         assert "**Kontekst fra ligaen:**" in system_prompt
 
     def test_existing_profiles_no_bootstrap_note(self, tmp_path: Path):
@@ -395,7 +395,7 @@ class TestUpdateMemory:
 
         mem.update_memory(_sample_report(), "Narrative", client)
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         system_prompt = call_kwargs.kwargs["system"]
         assert "FØRSTE runde" not in system_prompt
 
@@ -412,7 +412,7 @@ class TestUpdateMemory:
 
         mem.update_memory(_sample_report(), "My narrative text", client)
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert "My narrative text" in user_msg
         assert "Ola" in user_msg  # from standings

@@ -143,7 +143,7 @@ Current season (2026-27): `848662` (Sinkaberg The Office — the league Reidar w
 1. Add a season entry at the top of `leagues.json` with the new league IDs.
 2. Update the league IDs in `.github/workflows/scheduled-build.yml` (dashboards take both leagues, report/narrative/notification take the report league).
 3. Update `SEASONS` and `CURRENT_SEASON` in [`docs/reidars_rapport.html`](docs/reidars_rapport.html).
-4. Reset `.gw_state.json` to `{"finished_fixtures": 0, "finished_events": 0}` — the FPL API counters restart each season, so a stale count from last season means the hourly check never fires.
+4. Reset `.gw_state.json` to `{}` — gameweek numbers restart each season, so last season's `notified_events` would suppress every Teams card.
 5. Re-enable the `schedule:` block in the workflow if it was commented out for the off-season.
 6. Optionally seed `weekly_report/reidar_memory/{league_id}/{season}/` with carried-over manager profiles and a season arc, so Reidar keeps his history of returning managers.
 
@@ -151,26 +151,27 @@ Archived seasons stay readable: `reidars_rapport.html?season=2025-26&gw=30` serv
 
 ## GitHub Actions (Hourly Workflow)
 
-An hourly GitHub Actions workflow (`.github/workflows/scheduled-build.yml`) checks for FPL changes and runs the appropriate steps. It can also be triggered manually via `workflow_dispatch`.
+The workflow `.github/workflows/scheduled-build.yml` checks FPL for new numbers and builds only when there are some. It can also be triggered manually via `workflow_dispatch`.
 
 ### How it works
 
-Each hour, `check_gw_status.py` queries the FPL API and compares against a persisted state file (`.gw_state.json`) to detect what has changed since the last successful run. It produces two signals:
+1. **`check`** — `check_new_numbers.py` runs on the runner's own Python with nothing installed. It fingerprints the league standings, played fixtures and gameweek status, and compares with `.gw_state.json`. Nothing new: the run stops here.
+2. **`update-dashboard`** — runs only when needed:
+   - *New numbers:* rebuilds and publishes the dashboards and index.
+   - *Locked gameweek not announced yet, after 11:00 Oslo:* report JSON, narrative and Teams card. The dashboards are published first, so a failing report cannot hold them back.
+3. **`next-check`** — queues the next check while a gameweek is open (from 24 hours before the deadline until the report is announced). The wait is the wait timer on the `next-check` environment, which does not occupy a runner.
 
-**Tier 1 — New fixtures finished** (e.g. a match ended): Refreshes dashboards.
-1. **HTML dashboards** — Regenerates standings, gameweek history, and ranking progression for all configured leagues (`848662`, `538233`).
-2. **Index page** — Regenerates `docs/index.html`.
+The cron is a backup that restarts the chain, since GitHub may delay or drop scheduled runs.
 
-**Tier 2 — Whole gameweek finished** (FPL marks the event as finished): Generates reports.
-1. **Weekly report** — Builds the JSON report for the finished gameweek (`--skip-existing` prevents duplicates).
-2. **Narrative** — Generates a Norwegian-language narrative via Claude API.
-3. **Teams notification** — Posts an Adaptive Card to the configured Teams webhook.
+Manual dispatch rebuilds everything unconditionally, including the report before 11:00. Choose `mode: check` to build only what is new. Either way the run shows as *waiting* afterwards, while its `next-check` timer runs.
 
-If nothing has changed, the workflow skips all generation steps to minimize CI usage.
+### Required environment
 
-After successful generation, the state file is updated and committed alongside the generated files so the next run can diff against it.
+`next-check` must have a wait timer, which also sets how often FPL is checked. Without it the `next-check` job fails rather than loop.
 
-Manual dispatch (`workflow_dispatch`) skips the check and runs everything unconditionally.
+```bash
+gh api -X PUT repos/:owner/:repo/environments/next-check -F wait_timer=30
+```
 
 ### Required secrets
 
@@ -181,7 +182,7 @@ No personal access token is needed. The workflow pushes with the built-in `GITHU
 
 ### Failure recovery
 
-The state file (`.gw_state.json`) is only saved after all generation steps succeed. If any step fails mid-pipeline, the state is not updated, and the next hourly run will detect the same changes and retry automatically.
+The fingerprint in `.gw_state.json` is saved with the dashboards it belongs to, and a gameweek is marked as announced only once its Teams card is sent. If a step fails, the next check finds the same work outstanding and retries it.
 
 For a full manual re-run, use the **Run workflow** button on GitHub (workflow_dispatch) — this bypasses the check entirely and runs all steps.
 

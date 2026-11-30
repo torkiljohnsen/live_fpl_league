@@ -10,11 +10,9 @@ from typing import Any
 
 MODEL = "claude-sonnet-5"
 
-# Non-streaming ceiling. The memory update in particular writes eight
-# manager profiles plus a GW summary and a season arc in one response —
-# at 4096 it was silently truncated mid-response, which is why the
-# 2025-26 season arc and GW summaries stopped updating after GW27.
-MAX_TOKENS = 16000
+# Covers thinking as well as text. A truncated response is thrown away and
+# paid for again on every retry, so leave far more room than a report needs.
+MAX_TOKENS = 64000
 
 # No `fallbacks` parameter here: server-side refusal fallback is not
 # supported on Sonnet 5 (the API returns 400). A refusal raises below
@@ -43,12 +41,14 @@ def complete(
         RuntimeError: If the request was refused, or the response was cut
             off by max_tokens (a truncated response writes broken memory).
     """
-    response = client.messages.create(
+    # Streamed because the SDK times out long non-streaming requests.
+    with client.messages.stream(
         model=MODEL,
         max_tokens=max_tokens,
         system=system,
         messages=[{"role": "user", "content": user}],
-    )
+    ) as stream:
+        response = stream.get_final_message()
 
     stop_reason = getattr(response, "stop_reason", None)
     if stop_reason == "refusal":

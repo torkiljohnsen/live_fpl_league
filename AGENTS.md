@@ -56,14 +56,9 @@ Three independent pipeline stages, each with its own CLI script:
 
 **Reidar Memory System**: Persistent context across gameweeks stored in `weekly_report/reidar_memory/{league_id}/{season}/`. Includes per-manager profiles (~200 words), season arc, and rolling GW summaries. `league_context.md` is hand-maintained (who works where, off-pitch facts): always in the prompt, never written by the memory update. Assembled into prompt context via `ReidarMemory.get_prompt_context()` (~4k words at any point in the season).
 
-**GitHub Actions**: `.github/workflows/scheduled-build.yml` runs hourly. `check_gw_status.py` compares live FPL API data against `.gw_state.json` to detect changes:
-- **Tier 0** (every morning, 04:00–08:00 Oslo) → refreshes dashboards unconditionally. FPL keeps revising points after the last fixture flips to finished — bonus lands late and the classic-league standings endpoint refreshes on FPL's own batch schedule — so a fixture-count delta alone leaves the published standings a day behind. The dashboard must be current by 06:00, before the 07:00 start of the working day; GitHub's scheduler is best-effort (runs land 10–30 min late, and one can be dropped), so the window opens at 04:00 for two attempts before the deadline. Rendering is deterministic, so the later runs find no diff and commit nothing.
-- **Tier 1** (new fixtures finished) → refreshes dashboards (`generate_html`, `generate_index`)
-- **Tier 2** (whole gameweek finished) → generates report JSON, narrative, sends Teams notification
+**GitHub Actions**: `.github/workflows/scheduled-build.yml`. A thin `check` job (`check_new_numbers.py`, standard library only — keep it that way) fingerprints standings, played fixtures and gameweek status against `.gw_state.json`; `update-dashboard` runs only if the numbers differ or a locked gameweek is unannounced after 11:00 Oslo. `next-check` re-dispatches the workflow after the wait timer on its environment, while a gameweek is open; the cron is only the backup that restarts that chain, because GitHub drops scheduled runs. The standings are in the fingerprint because FPL publishes league points hours after the last fixture finishes. The fingerprint saved is the one the check saw, so numbers that move during a build still count as new. Dashboards are published before the report is attempted. See README for the environment.
 
-State is only saved after successful generation. If a step fails, the next hourly run retries automatically. Manual dispatch runs everything unconditionally.
-
-**The Teams card is gated on the page being live.** After the push, `check_gw_status.py --pending-notification` asks whether a narrative on disk has not been announced yet (`notified_events` in `.gw_state.json`); if so the workflow polls the published `.md` until GitHub Pages serves it, and only then sends the card and records the send with `--mark-notified`. A timeout fails the run rather than posting a link that 404s, and because the gameweek stays unmarked the next hourly run retries the wait. The question is asked after the push, not derived from the narrative step, so a card held back by an earlier run is picked up later.
+**The Teams card is gated on the page being live.** After the push, `check_gw_status.py --pending-notification` asks whether a narrative on disk has not been announced yet (`notified_events` in `.gw_state.json`); if so the workflow polls the published `.md` until GitHub Pages serves it, and only then sends the card and records the send with `--mark-notified`. A timeout fails the run rather than posting a link that 404s, and because the gameweek stays unmarked the next check retries the wait. The question is asked after the push, not derived from the narrative step, so a card held back by an earlier run is picked up later.
 
 ## Directory Structure
 
@@ -105,23 +100,24 @@ State is only saved after successful generation. If a step fails, the next hourl
   - [`fpl_tests/data_samples/`](tests/fpl_tests/data_samples/) - Test fixtures
 
 - **Root files**
-  - [`check_gw_status.py`](check_gw_status.py) - Hourly CI check: compares FPL API against `.gw_state.json` to detect new fixtures/gameweek completion
+  - [`check_new_numbers.py`](check_new_numbers.py) - Thin CI check: is there anything new to build or announce?
+  - [`check_gw_status.py`](check_gw_status.py) - Tracks which gameweek reports have been announced
   - [`generate_html.py`](generate_html.py) - Main HTML generation script
   - [`generate_index.py`](generate_index.py) - Index page generator
   - [`generate_weekly_report.py`](generate_weekly_report.py) - Weekly report JSON generation
   - [`generate_narrative.py`](generate_narrative.py) - Narrative generation via Claude API
   - [`notify_teams.py`](notify_teams.py) - Teams webhook notification
-  - [`.gw_state.json`](.gw_state.json) - Persisted gameweek state (committed by CI, tracks finished fixtures). **Reset to zero counts at the start of a new season** — the FPL API counters restart, so a stale count means the hourly check never fires
+  - [`.gw_state.json`](.gw_state.json) - Fingerprint of the published numbers and announced gameweeks (committed by CI). **Reset to `{}` at the start of a new season** — gameweek numbers restart, so a stale `notified_events` suppresses every report
   - [`leagues.json`](leagues.json) - Leagues per season, newest first. Drives the season grouping on `docs/index.html`
   - [`requirements.txt`](requirements.txt) - Python dependencies
 
 ## Season Rollover
 
-Full step-by-step recipe: [`docs/SEASON_ROLLOVER.md`](docs/SEASON_ROLLOVER.md). In short, at the start of a new FPL season: add the season to [`leagues.json`](leagues.json), swap the league IDs in [`scheduled-build.yml`](.github/workflows/scheduled-build.yml), update `SEASONS`/`CURRENT_SEASON` in [`docs/reidars_rapport.html`](docs/reidars_rapport.html), reset [`.gw_state.json`](.gw_state.json) to zero counts, and re-enable the workflow `schedule:` block. Season strings are derived from the FPL API, not configured — see `get_season_from_bootstrap()`.
+Full step-by-step recipe: [`docs/SEASON_ROLLOVER.md`](docs/SEASON_ROLLOVER.md). In short, at the start of a new FPL season: add the season to [`leagues.json`](leagues.json), swap the league IDs in [`scheduled-build.yml`](.github/workflows/scheduled-build.yml), update `SEASONS`/`CURRENT_SEASON` in [`docs/reidars_rapport.html`](docs/reidars_rapport.html), reset [`.gw_state.json`](.gw_state.json) to `{}`, and re-enable the workflow `schedule:` block. Season strings are derived from the FPL API, not configured — see `get_season_from_bootstrap()`.
 
 Before the first gameweek is scored, the FPL API returns `null` for `overall_rank`, `rank` and friends. Anything reading those fields must tolerate `None` — see `format_rank_compact()`.
 
-**Gameweek lock (2026/27 onward)**: FPL locks gameweek points at 09:00 UK on the day after the gameweek's final match, so Opta's six-hour post-match review can feed into BPS and Defensive Contribution points. A played fixture therefore keeps `finished: false` for days — only `finished_provisional` flips at full time. `count_finished_fixtures()` counts provisional so dashboards refresh on match day; `count_finished_events()` requires `finished` **and** `data_checked` so the report is never built on pre-review numbers. `detect_current_gameweek()` requires both for the same reason. The report is additionally held until 11:00 Oslo time so the Teams notification lands at lunch; since that is often hours after the state deltas were consumed, the commit and save-state steps also trigger on `steps.narrative.outputs.generated`.
+**Gameweek lock (2026/27 onward)**: FPL locks gameweek points at 09:00 UK on the day after the gameweek's final match, so Opta's six-hour post-match review can feed into BPS and Defensive Contribution points. A played fixture therefore keeps `finished: false` for days — only `finished_provisional` flips at full time. `check_new_numbers.py` counts provisional so dashboards refresh on match day, and `is_locked()` requires `finished` **and** `data_checked` so the report is never built on pre-review numbers. `detect_current_gameweek()` requires both for the same reason. The report is additionally held until 11:00 Oslo time, so the Teams notification never lands before lunch.
 
 Previous seasons stay published: `docs/index.html` lists them as archive sections, and `reidars_rapport.html?season={season}` serves their narratives.
 

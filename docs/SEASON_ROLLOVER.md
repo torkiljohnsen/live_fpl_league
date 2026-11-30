@@ -32,19 +32,12 @@ Everything narrative-related takes a single league ID.
 
 ## 1. Reset the gameweek state
 
-**This is the one that silently kills everything.** `.gw_state.json` holds
-counters from last season (e.g. `380` fixtures, `38` events). The FPL API
-restarts both at zero each season, and the hourly check only fires when the
-live count *exceeds* the stored one — so a stale file means the workflow never
-does anything, all season, with no error.
+**This is the one that silently kills the reports.** `.gw_state.json` lists the
+gameweeks already announced. Gameweek numbers restart each season, so a stale
+list means Reidar's report is never due, all season, with no error.
 
 ```bash
-cat > .gw_state.json <<'JSON'
-{
-  "finished_fixtures": 0,
-  "finished_events": 0
-}
-JSON
+echo '{}' > .gw_state.json
 ```
 
 ---
@@ -83,11 +76,8 @@ produces (`2026-27`), or the index won't match dashboards to seasons.
 In `.github/workflows/scheduled-build.yml`:
 
 - Re-enable the `schedule:` block if it was commented out for the off-season.
-- Dashboards take **both** leagues: `generate_html.py -l 848662,538233`
-- Report, narrative and notification take **only the report league**:
-  `generate_weekly_report.py -l 848662`, likewise `generate_narrative.py` and
-  `notify_teams.py`
-- Update `LEAGUE_ID:` in the "Wait for GitHub Pages deployment" step.
+- Set `DASHBOARD_LEAGUES` (all leagues) and `REPORT_LEAGUE` (only the report
+  league) at the top of the file.
 
 Sanity check that no old IDs survive:
 
@@ -181,11 +171,11 @@ one archived below.
 python -m pytest tests/ -q && python -m mypy fpl/ --ignore-missing-imports
 git add -A && git commit && git push origin dev
 gh workflow run scheduled-build.yml --ref dev
-gh run watch <run-id> --exit-status
+gh run view <run-id>   # update-dashboard should be green; next-check waits on its timer
 ```
 
 A manual dispatch before the first gameweek should refresh dashboards, **skip**
-the report steps (`has_finished_gameweek=false`), push, and request a Pages
+the report steps (`has_locked_gameweek=false`), push, and request a Pages
 build. Then confirm the site:
 
 ```bash
@@ -202,24 +192,17 @@ the final whistle. The extension lets Opta's six-hour post-match review feed
 into BPS and Defensive Contribution points. Consequences:
 
 - A played fixture keeps `finished: false` for *days*; only
-  `finished_provisional` flips at full time. `count_finished_fixtures()`
-  counts both, or dashboards would refresh once per gameweek instead of after
-  each match.
+  `finished_provisional` flips at full time. `check_new_numbers.py` counts
+  both, or dashboards would miss the final whistle.
 - The report and narrative wait for `finished` **and** `data_checked`;
   `data_checked` is what tracks the lock, and `finished` has historically
   flipped earlier. `detect_current_gameweek()` requires both for the same
   reason. Reidar's report therefore lands the *morning after* the gameweek's
   last match, not late the same night.
-- The report is then held until **11:00 Oslo time** (the "Check report window"
-  step), so the Teams notification arrives at lunch rather than at 10:00. The
-  window is computed with `zoneinfo` rather than a fixed UTC cron hour, so it
-  stays at 11:00 local through the winter time change. It is open-ended, so a
-  failed 11:00 run is retried by the next hourly one, and a manual dispatch
-  ignores it.
-- Because the report can fire hours after the fixture/event deltas were
-  consumed, the commit, save-state and hero-image steps also trigger on
-  `steps.narrative.outputs.generated` — otherwise a narrative generated at
-  11:00 would never be committed and Teams would link to a 404.
+- The report is then held until **11:00 Oslo time**, so the Teams card never
+  arrives before lunch. In practice `data_checked` often flips in the afternoon
+  or evening, and the card follows at the next check. A manual full run ignores
+  the hold.
 
 **Reports for past seasons cannot be rebuilt.** The FPL API only serves the
 season currently running — historical picks, transfers and live data are gone.
