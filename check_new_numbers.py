@@ -19,16 +19,11 @@ from typing import Any
 from zoneinfo import ZoneInfo
 
 STATE_FILE = ".gw_state.json"
-MODEL_CALL_LOG = "weekly_report/model_calls.jsonl"
 BASE_URL = "https://fantasy.premierleague.com/api"
 
 # The Teams card should land at lunch at the earliest, also when FPL locks
 # the gameweek in the morning.
 REPORT_OPENS_HOUR_OSLO = 11
-
-# Every attempt that reaches the model costs money, so a failing report must
-# not be retried as often as FPL is checked.
-REPORT_RETRY_AFTER = timedelta(minutes=30)
 
 # The backup cron may be hours late, so checking has to resume well before
 # the deadline to be running when the first match ends.
@@ -58,16 +53,6 @@ def save_state(state_path: Path, state: dict[str, Any]) -> None:
 def save_numbers(state_path: Path, numbers: str) -> None:
     notified = load_state(state_path).get("notified_events", [])
     save_state(state_path, {"numbers": numbers, "notified_events": notified})
-
-
-def last_report_attempt(log_path: Path) -> datetime | None:
-    if not log_path.is_file():
-        return None
-    calls = [json.loads(line) for line in log_path.read_text(encoding="utf-8").splitlines()]
-    return max(
-        (datetime.fromisoformat(c["time"]) for c in calls if "report" in c["purpose"]),
-        default=None,
-    )
 
 
 def is_locked(event: dict[str, Any]) -> bool:
@@ -106,14 +91,12 @@ def decide(
     standings: list[dict[str, Any]],
     state: dict[str, Any],
     now: datetime,
-    last_attempt: datetime | None = None,
 ) -> Decision:
     events = bootstrap["events"]
     numbers = fingerprint(events, fixtures, standings)
 
     locked = latest_locked_event(events)
     unannounced = locked is not None and locked not in state.get("notified_events", [])
-    attempted_recently = last_attempt is not None and now - last_attempt < REPORT_RETRY_AFTER
     oslo_hour = now.astimezone(ZoneInfo("Europe/Oslo")).hour
 
     started_but_unlocked = any(
@@ -126,7 +109,7 @@ def decide(
         numbers=numbers,
         new_numbers=numbers != state.get("numbers"),
         has_locked_gameweek=locked is not None,
-        report_due=unannounced and oslo_hour >= REPORT_OPENS_HOUR_OSLO and not attempted_recently,
+        report_due=unannounced and oslo_hour >= REPORT_OPENS_HOUR_OSLO,
         keep_checking=started_but_unlocked or unannounced,
     )
 
@@ -182,7 +165,6 @@ def main() -> None:
             ],
             state=load_state(args.state_file),
             now=datetime.now(UTC),
-            last_attempt=last_report_attempt(Path(MODEL_CALL_LOG)),
         )
     )
 

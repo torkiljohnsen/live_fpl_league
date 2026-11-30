@@ -4,20 +4,13 @@ import copy
 import json
 import subprocess
 import sys
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
 import pytest
 
-from check_new_numbers import (
-    decide,
-    last_report_attempt,
-    latest_locked_event,
-    load_state,
-    save_numbers,
-    save_state,
-)
+from check_new_numbers import decide, latest_locked_event, load_state, save_numbers, save_state
 
 REPO = Path(__file__).resolve().parents[2]
 
@@ -131,20 +124,6 @@ class TestReportDue:
         decision = _decide({"notified_events": notified}, now, bootstrap=_bootstrap(gw12_locked=locked))
         assert decision.report_due is due
 
-    @pytest.mark.parametrize(("minutes_ago", "due"), [(15, False), (31, True)])
-    def test_a_failing_report_is_retried_less_often_than_fpl_is_checked(self, minutes_ago: int, due: bool):
-        decision = _decide(
-            {"notified_events": [11]},
-            NOON_OSLO,
-            bootstrap=_bootstrap(gw12_locked=True),
-            last_attempt=NOON_OSLO - timedelta(minutes=minutes_ago),
-        )
-        assert decision.report_due is due
-        assert decision.keep_checking
-
-    def test_a_recent_attempt_does_not_hold_back_the_dashboards(self):
-        assert _decide({}, NOON_OSLO, last_attempt=NOON_OSLO).new_numbers
-
     def test_the_hold_follows_oslo_summer_time(self):
         locked = _bootstrap(gw12_locked=True)
         nine_utc_in_august = datetime(2026, 8, 25, 9, 0, tzinfo=UTC)
@@ -194,21 +173,6 @@ class TestState:
 
     def test_missing_file_is_empty(self, tmp_path: Path):
         assert load_state(tmp_path / "nope.json") == {}
-
-
-class TestLastReportAttempt:
-    def test_ignores_calls_that_are_not_for_the_report(self, tmp_path: Path):
-        log = tmp_path / "calls.jsonl"
-        log.write_text(
-            '{"time": "2026-11-30T12:00:00+00:00", "purpose": "GW12 report"}\n'
-            '{"time": "2026-11-30T12:05:00+00:00", "purpose": "GW12 report (rewrite)"}\n'
-            '{"time": "2026-11-30T12:09:00+00:00", "purpose": "GW12 memory"}\n',
-            encoding="utf-8",
-        )
-        assert last_report_attempt(log) == datetime(2026, 11, 30, 12, 5, tzinfo=UTC)
-
-    def test_no_log_yet(self, tmp_path: Path):
-        assert last_report_attempt(tmp_path / "nope.jsonl") is None
 
 
 def test_latest_locked_event_needs_the_lock_not_just_the_finish():

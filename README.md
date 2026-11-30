@@ -170,7 +170,7 @@ Manual dispatch rebuilds everything unconditionally, including the report before
 `next-check` must have a wait timer, which also sets how often FPL is checked. Without it the `next-check` job fails rather than loop.
 
 ```bash
-gh api -X PUT repos/:owner/:repo/environments/next-check -F wait_timer=15
+gh api -X PUT repos/:owner/:repo/environments/next-check -F wait_timer=30
 ```
 
 ### Required secrets
@@ -184,7 +184,7 @@ No personal access token is needed. The workflow pushes with the built-in `GITHU
 
 The fingerprint in `.gw_state.json` is saved with the dashboards it belongs to, and a gameweek is marked as announced only once its Teams card is sent. If a step fails, the next check finds the same work outstanding and retries it.
 
-A failed run opens an issue assigned to the repository owner (`failure_issue.py`), once per kind of failure. Report and dashboard issues close when a later run succeeds; a memory issue is closed by hand. A failing report is retried at most every 30 minutes, without a cap.
+A failed run opens an issue assigned to the repository owner (`failure_issue.py`), once per kind of failure. Report and dashboard issues close when a later run succeeds; a memory issue is closed by hand. A failing report is retried at every check, without a cap.
 
 Every model call is appended to `weekly_report/model_calls.jsonl` (tokens, of which thinking, stop reason, duration), including calls that fail. If Reidar's memory update fails, the report and card still go out and the run is marked failed at the end; nothing retries it, so repair the memory by hand from `debug/gw{N}_memory_response.txt`.
 

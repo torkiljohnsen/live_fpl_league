@@ -24,7 +24,7 @@ env:
   PYTHONUNBUFFERED: "1"   # Otherwise log lines carry the time the step ended
 
 jobs:
-  # Kept thin: three files, the runner's own Python, nothing installed.
+  # Kept thin: two files, the runner's own Python, nothing installed.
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -41,7 +41,6 @@ jobs:
           sparse-checkout: |
             /check_new_numbers.py
             /.gw_state.json
-            /weekly_report/model_calls.jsonl
           sparse-checkout-cone-mode: false
       - name: Check for new numbers
         id: check
@@ -275,7 +274,7 @@ jobs:
       - name: Make sure the wait timer applied
         run: |
           CREATED=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
-          if [ $(( $(date +%s) - $(date -d "$CREATED" +%s) )) -lt 300 ]; then
+          if [ $(( $(date +%s) - $(date -d "$CREATED" +%s) )) -lt 900 ]; then
             echo "::error::The next-check environment has no wait timer. See README."
             exit 1
           fi
