@@ -16,7 +16,7 @@ DASHBOARDS = "Dashboard update failed"
 
 NEXT_STEP = {
     REPORT: (
-        "The next checks retry it, about every 30 minutes, and every attempt that "
+        "The next checks retry it, about once an hour, and every attempt that "
         "reaches Claude costs money. This issue closes by itself when the report "
         "is out.\n\n"
         "To stop the retries: `gh workflow disable scheduled-build.yml`"

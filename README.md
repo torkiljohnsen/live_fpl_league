@@ -170,7 +170,7 @@ Manual dispatch rebuilds everything unconditionally, including the report before
 `next-check` must have a wait timer, which also sets how often FPL is checked. Without it the `next-check` job fails rather than loop.
 
 ```bash
-gh api -X PUT repos/:owner/:repo/environments/next-check -F wait_timer=30
+gh api -X PUT repos/:owner/:repo/environments/next-check -F wait_timer=60
 ```
 
 ### Required secrets
