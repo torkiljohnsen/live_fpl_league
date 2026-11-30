@@ -10,7 +10,7 @@ from __future__ import annotations
 import json
 import os
 from pathlib import Path
-from typing import Any
+from typing import Any, NamedTuple
 
 from . import claude_api
 from .format_scheduler import (
@@ -78,16 +78,18 @@ def compact_report_for_prompt(report: dict[str, Any]) -> dict[str, Any]:
     return compact
 
 
+class NarrativeResult(NamedTuple):
+    path: str
+    memory_problems: list[str]
+
+
 def run_narrative_pipeline(
     result: dict[str, Any],
     league_id: str,
     event_id: int,
     output_dir: str,
-) -> str:
-    """Run the full narrative pipeline: generate, save, update memory.
-
-    Returns the path to the saved narrative file.
-    """
+) -> NarrativeResult:
+    """Run the full narrative pipeline: generate, save, update memory."""
     season = result["meta"]["season"]
 
     # Read Reidar reference docs
@@ -223,14 +225,16 @@ def run_narrative_pipeline(
 
     # Update Reidar's memory (best-effort — don't lose the narrative over a parse failure)
     try:
-        memory.update_memory(
+        memory_problems = memory.update_memory(
             report_json=compact_report_for_prompt(result),
             narrative=narrative,
             client=generator._client,
         )
-    except Exception:
+    except Exception as error:
         import sys
         import traceback
+
+        memory_problems = [f"memory update failed: {str(error)[:200]}"]
 
         print(
             "WARNING: Memory update failed. Narrative was saved successfully.\n"
@@ -238,7 +242,7 @@ def run_narrative_pipeline(
             file=sys.stderr,
         )
 
-    return str(narrative_path)
+    return NarrativeResult(str(narrative_path), memory_problems)
 
 
 class NarrativeGenerator:
@@ -334,10 +338,16 @@ class NarrativeGenerator:
             do_not_repeat=do_not_repeat,
         )
 
+        event_id = report_json.get("meta", {}).get("event_id")
+        purpose = f"GW{event_id} report"
+        if extra_instructions:
+            purpose += " (rewrite)"
+
         return claude_api.complete(
             self._client,
             system=system_prompt,
             user=user_content,
+            purpose=purpose,
         )
 
     def save_narrative(

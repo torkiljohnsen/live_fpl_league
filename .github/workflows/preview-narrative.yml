@@ -28,10 +28,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout dev branch
+      - name: Checkout
         uses: actions/checkout@v4
-        with:
-          ref: dev
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -53,6 +51,8 @@ jobs:
       - name: Generate narrative
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODEL_CALL_LOG: preview/model_calls.jsonl
+          PYTHONUNBUFFERED: "1"
         run: |
           SEASON_ARG=""
           if [ -n "${{ inputs.season }}" ]; then
@@ -75,4 +75,5 @@ jobs:
           path: |
             preview/docs/narratives/
             preview/weekly_report/reidar_memory/
+            preview/model_calls.jsonl
           if-no-files-found: error

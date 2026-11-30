@@ -1,32 +1,5 @@
 [
   {
-    "event_id": 2,
-    "headline": "46 poeng, samme spiller, helt ny dom",
-    "opener": "I runde 1 skrev jeg at Bruno Fernandes var ligaens dårligste kapteinsvalg.",
-    "closer": "Bruno Fernandes har nå vært både verste og beste kapteinsvalg i denne ligaen, med én ukes mellomrom. Jeg venter på hva han finner på i runde 3, og jeg tviler på at han bryr seg om hva jeg venter på.",
-    "jokes": [
-      "Bruno Fernandes: verste kaptein i GW1, beste i GW2 — samme mann, helt ny dom.",
-      "\"46-poengs-trioen\": Torkil, Vidar, Markus — tre managere, én kaptein, ett resultat.",
-      "Camilla klatret fra bunnen \"uten at noen la merke til det\" — offisielt ligaens usynlige forbedring.",
-      "Peder: ligarekorden og bunnplasseringen i samme kropp, nå med et nytt fall på toppen.",
-      "\"Find the Salahution\" har fortsatt ikke funnet Salah — bare Isak, og han svikter."
-    ]
-  },
-  {
-    "event_id": 3,
-    "headline": "Halve ligaen tømte verktøykassa dagen før lønning",
-    "opener": "Runde 3 ble chippenes uke.",
-    "closer": "Om Camilla ikke spiller bench boost i runde 4, skylder jeg leserne en innrømmelse.",
-    "jokes": [
-      "\"Halve ligaen tømte verktøykassa dagen før lønning.\"",
-      "Markus og Oda: triple captain brukt én uke for tidlig, rett rundt ligasnittet.",
-      "amund: fra \"konsekvent under snittet\" til ligaens beste rundescore, uten løftet finger.",
-      "Daniel betaler fortsatt for GW1s Saka-fest.",
-      "Vidar og Torkil: samme chip, 73 mot 52 — forskjellen mellom å bruke det riktig og bare bruke det.",
-      "Camilla og \"wildcard-til-bench boost\"-spådommen henger nå over henne som en Reidar-innrømmelse i vente."
-    ]
-  },
-  {
     "event_id": 4,
     "headline": "Jeg lovet en innrømmelse. Her er den.",
     "opener": "To spådommer sto skrevet i forrige ukes spalte, begge daterte, begge konkrete.",
@@ -94,6 +67,32 @@
       "Peders João Pedro-forbannelse, nå offisielt en toukers-affære.",
       "Torkil \"rir flokken, og flokken vinner stadig større.\"",
       "Vidar endelig i flokken med Haaland — og fikk sesongens største fall likevel."
+    ]
+  },
+  {
+    "event_id": 9,
+    "headline": "Anders topper makta. Tabellen sier noe annet.",
+    "opener": "Tabellen og formen er to forskjellige samtaler, og denne uka er det verdt å føre begge.",
+    "closer": "Form og tabell stemmer sjelden overens i november. Spørsmålet er hvor lenge Anders holder ut uten at noen legger merke til det.",
+    "jokes": [
+      "\"Back2back\" uten en eneste seier, men nå ligaens hemmelige formkonge.",
+      "João Pedro-forbannelsen: Peders personlige spøkelse, nå i sin tredje uke.",
+      "amund gjør amund-ting: midt på treet, fire urørte kort, null historie.",
+      "Torkil rir flokken, og flokken vinner stadig større.",
+      "Oda — kvinnen ingen snakker om, men som alltid leverer."
+    ]
+  },
+  {
+    "event_id": 10,
+    "headline": "Karakterboka: tre seksere, én stryk",
+    "opener": "Ti runder er unnagjort, og det er duket for sesongens første karakterbok.",
+    "closer": "Ti av tolv over verdenssnittet betyr at dette var en god uke å være med i denne ligaen, uansett hva tabellen sier om den enkelte. Fire runder til før vi kan kalle noe av dette et mønster, og ikke bare…",
+    "jokes": [
+      "Karakterboka: tre seksere, én stryk.",
+      "Torkil trenger ikke bindet lenger: forskjellen mellom å ha et lag og å ha et bind.",
+      "Thierno Barry ga 16 poeng. Ingen kapteinet ham.",
+      "Peders João Pedro-valg er ikke lenger en kapteinsfeil. Det er en vane.",
+      "\"Greit nok\" er hele anmeldelsen av Oda."
     ]
   },
   {

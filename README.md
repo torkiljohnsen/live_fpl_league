@@ -184,6 +184,8 @@ No personal access token is needed. The workflow pushes with the built-in `GITHU
 
 The fingerprint in `.gw_state.json` is saved with the dashboards it belongs to, and a gameweek is marked as announced only once its Teams card is sent. If a step fails, the next check finds the same work outstanding and retries it.
 
+Every model call is appended to `weekly_report/model_calls.jsonl` (tokens, of which thinking, stop reason, duration), including calls that fail. If Reidar's memory update fails, the report and card still go out and the run is marked failed at the end; nothing retries it, so repair the memory by hand from `debug/gw{N}_memory_response.txt`.
+
 For a full manual re-run, use the **Run workflow** button on GitHub (workflow_dispatch) — this bypasses the check entirely and runs all steps.
 
 ## Development Setup

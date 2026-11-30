@@ -102,14 +102,18 @@ def main() -> None:
     result = json.loads(report_path.read_text(encoding="utf-8"))
 
     # Generate narrative (full traceback on error — no swallowing)
-    narrative_path = run_narrative_pipeline(
+    narrative = run_narrative_pipeline(
         result=result,
         league_id=args.league_id,
         event_id=event_id,
         output_dir=args.output_dir,
     )
-    print(f"Narrative saved: {narrative_path}")
+    print(f"Narrative saved: {narrative.path}")
+    for problem in narrative.memory_problems:
+        # GitHub shows ::error:: lines on the run page, up to the first newline.
+        print(f"::error title=Reidar's memory::{' '.join(problem.split())}")
     _set_github_output("generated", "true")
+    _set_github_output("memory_complete", str(not narrative.memory_problems).lower())
     _set_github_output("season", season)
     _set_github_output("event_id", str(event_id))
 

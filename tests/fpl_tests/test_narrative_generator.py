@@ -689,14 +689,14 @@ class TestRunNarrativePipelineStyleLintGate:
             ),
             patch("fpl.narrative_generator.ReidarMemory", return_value=mock_memory),
         ):
-            path = run_narrative_pipeline(
+            result = run_narrative_pipeline(
                 _pipeline_report(), "123", 6, str(tmp_path)
             )
 
         assert mock_generator.generate.call_count == 2
         second_call_kwargs = mock_generator.generate.call_args_list[1].kwargs
         assert second_call_kwargs.get("extra_instructions")
-        assert Path(path).read_text(encoding="utf-8") == _GOOD_NARRATIVE
+        assert Path(result.path).read_text(encoding="utf-8") == _GOOD_NARRATIVE
 
     def test_does_not_regenerate_on_clean_first_draft(self, tmp_path: Path):
         mock_generator = MagicMock()
@@ -715,12 +715,38 @@ class TestRunNarrativePipelineStyleLintGate:
             ),
             patch("fpl.narrative_generator.ReidarMemory", return_value=mock_memory),
         ):
-            path = run_narrative_pipeline(
+            result = run_narrative_pipeline(
                 _pipeline_report(), "123", 6, str(tmp_path)
             )
 
         assert mock_generator.generate.call_count == 1
-        assert Path(path).read_text(encoding="utf-8") == _GOOD_NARRATIVE
+        assert Path(result.path).read_text(encoding="utf-8") == _GOOD_NARRATIVE
+
+    def test_a_failed_memory_update_keeps_the_narrative_and_is_reported(
+        self, tmp_path: Path
+    ):
+        mock_generator = MagicMock()
+        mock_generator.generate.side_effect = [_GOOD_NARRATIVE]
+        mock_generator.save_narrative.side_effect = _make_save_narrative(tmp_path)
+
+        mock_memory = MagicMock()
+        mock_memory.get_prompt_context.return_value = ""
+        mock_memory.update_memory.side_effect = RuntimeError("truncated")
+
+        with (
+            patch("fpl.narrative_generator.read_reidar_doc", return_value="doc"),
+            patch(
+                "fpl.narrative_generator.NarrativeGenerator",
+                return_value=mock_generator,
+            ),
+            patch("fpl.narrative_generator.ReidarMemory", return_value=mock_memory),
+        ):
+            result = run_narrative_pipeline(
+                _pipeline_report(), "123", 6, str(tmp_path)
+            )
+
+        assert Path(result.path).is_file()
+        assert "truncated" in result.memory_problems[0]
 
     def test_memory_update_uses_final_narrative(self, tmp_path: Path):
         mock_generator = MagicMock()

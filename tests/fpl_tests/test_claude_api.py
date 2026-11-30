@@ -1,5 +1,8 @@
 """Tests for fpl/claude_api.py."""
 
+import json
+from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import MagicMock
 
 import pytest
@@ -19,6 +22,11 @@ def _mock_client(
 ) -> MagicMock:
     client = MagicMock()
     response = MagicMock(content=content, stop_reason=stop_reason)
+    response.usage = SimpleNamespace(
+        input_tokens=33000,
+        output_tokens=9000,
+        output_tokens_details=SimpleNamespace(thinking_tokens=7000),
+    )
     response.stop_details = MagicMock(category=category) if category else None
     client.messages.stream.return_value.__enter__.return_value.get_final_message.return_value = response
     return client
@@ -64,3 +72,35 @@ class TestComplete:
         with pytest.raises(RuntimeError, match="truncated"):
             claude_api.complete(client, system="S", user="U")
 
+    @pytest.mark.parametrize("stop_reason", ["end_turn", "max_tokens", "refusal"])
+    def test_every_call_is_logged_also_when_it_fails(
+        self, stop_reason: str, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+    ):
+        log = tmp_path / "calls.jsonl"
+        monkeypatch.setenv("MODEL_CALL_LOG", str(log))
+        client = _mock_client([_block("text", "abc")], stop_reason=stop_reason)
+
+        try:
+            claude_api.complete(client, system="S", user="U", purpose="GW11 report")
+        except RuntimeError:
+            pass
+
+        entry = json.loads(log.read_text(encoding="utf-8"))
+        assert entry["purpose"] == "GW11 report"
+        assert entry["stop_reason"] == stop_reason
+        assert entry["output_tokens"] == 9000
+        assert entry["thinking_tokens"] == 7000
+        assert entry["text_chars"] == 3
+
+    def test_log_keeps_earlier_calls(
+        self, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+    ):
+        log = tmp_path / "calls.jsonl"
+        monkeypatch.setenv("MODEL_CALL_LOG", str(log))
+        client = _mock_client([_block("text", "x")])
+
+        claude_api.complete(client, system="S", user="U", purpose="one")
+        claude_api.complete(client, system="S", user="U", purpose="two")
+
+        lines = log.read_text(encoding="utf-8").splitlines()
+        assert [json.loads(line)["purpose"] for line in lines] == ["one", "two"]

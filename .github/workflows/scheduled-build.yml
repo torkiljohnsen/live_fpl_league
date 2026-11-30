@@ -20,6 +20,8 @@ permissions:
 env:
   DASHBOARD_LEAGUES: "848662,538233"
   REPORT_LEAGUE: "848662"
+  MODEL_CALL_LOG: weekly_report/model_calls.jsonl
+  PYTHONUNBUFFERED: "1"   # Otherwise log lines carry the time the step ended
 
 jobs:
   # Kept thin: two files, the runner's own Python, nothing installed.
@@ -134,6 +136,18 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python generate_narrative.py -l "$REPORT_LEAGUE" --skip-existing --cache-dir .fpl_cache
 
+      # A failed attempt is when the log matters most.
+      - name: Publish model call log of a failed report
+        if: failure() && steps.narrative.outcome == 'failure'
+        run: |
+          if [ -f "$MODEL_CALL_LOG" ]; then
+            git add "$MODEL_CALL_LOG"
+            git diff --cached --quiet && exit 0
+            git commit -m "chore: model call log [skip ci]"
+            git pull --rebase --autostash
+            git push
+          fi
+
       # The manifest (docs/narratives/index.json) feeds the front page and the
       # article page's prev/next arrows, so it is rebuilt once the new
       # narrative is on disk.
@@ -143,9 +157,7 @@ jobs:
         run: |
           python generate_index.py
           git add docs/
-          for dir in weekly_report/reports weekly_report/reidar_memory; do
-            [ -d "$dir" ] && git add "$dir"
-          done
+          git add weekly_report/reports weekly_report/reidar_memory "$MODEL_CALL_LOG"
           git commit -m "chore: Reidar's report [skip ci]"
           git pull --rebase
           git push
@@ -213,6 +225,12 @@ jobs:
             git pull --rebase
             git push
           fi
+
+      # Last, so the report and the card still go out. Nothing retries this: the
+      # report exists, so the memory has to be repaired by hand.
+      - name: Fail if Reidar's memory is incomplete
+        if: steps.narrative.outputs.memory_complete == 'false'
+        run: exit 1
 
   # Queues the next check. The `next-check` environment has a wait timer, which
   # delays this job without occupying a runner. A failed check keeps the chain
