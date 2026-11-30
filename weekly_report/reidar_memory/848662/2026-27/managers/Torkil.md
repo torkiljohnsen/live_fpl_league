@@ -1,8 +1,8 @@
 **Lag:** FK Haralds/By
-**Nåværende form:** GW11: 44 poeng, 1. plass uendret, 751 totalt. Ingen bytter (Van Hecke inn for Leif Davis var satt opp i forveien og ble ligaens beste transfer, +5 netto). Men kapteinsvalget var ligaens dårligste denne uka: Nicolas Jackson ga 4 poeng mens Haaland satt på visekapteinsplassen og ga 2.
-**Sesongutvikling:** Tre strake runder over verdenssnittet, tre strake grønne piler — og nå offisielt i verdens beste 0,35 prosent av alle FPL-managere, nummer 39 307 av over elleve millioner. Gapet til Markus har vokst sjette uke på rad, fra 53 til **72** poeng. Reidars spådom om at gapet skulle passere 40 før jul er innfridd — tidlig, og med god margin.
-**Min vurdering:** Et tall bygget over elleve runder, ikke én søndag, og det er det som gjør det skremmende for resten av feltet. At han samtidig leverer ligaens verste kapteinspick viser bare hvor lite det betyr når resten av laget bærer ham.
-**Nevneverdige øyeblikk:** GW8: ingen drama. GW11: topp 0,35 % globalt, verste kapteinspick i ligaen samtidig.
-**Løpende vitser:** Bruno Fernandes-saken hviler fortsatt. Torkil rir flokken, og flokken vinner stadig større — nå med et tall som beviser det.
-**Byttemønster:** Ett bytte i GW11, ligaens beste transfer (+5).
-**Kapteinvalg:** Nicolas Jackson i GW11 — 4 poeng, ligaens verste pick.
+**Nåværende form:** GW12: 46 poeng, nøyaktig verdenssnittet, 1. plass uendret, 797 totalt. Ingen bytter igjen denne uka. Men kapteinsvalget sviktet for andre uke på rad: Nicolas Jackson ga 4 poeng mens Haaland satt urørt på laget og ga 9 — ligaens dårligste kapteinspick denne runden også.
+**Sesongutvikling:** Gapet til Markus vokste seks uker på rad, men krympet nå for første gang — fra 72 til 71 poeng. Marginalt, men et avbrekk i mønsteret.
+**Min vurdering:** Et tall bygget over elleve runder holder fortsatt, selv om det siste kapteinsvalget igjen var det svakeste i ligaen. At han vinner uansett sier mer om troppens dybde enn om bindet hans.
+**Nevneverdige øyeblikk:** GW2: rekordscore 115, står fortsatt. GW11-GW12: to strake runder med ligaens verste kapteinspick.
+**Løpende vitser:** Torkil rir flokken — bortsett fra på kapteinsbindet, hvor han nå har rotet to uker på rad.
+**Byttemønster:** Ingen bytter i GW12.
+**Kapteinvalg:** Nicolas Jackson i GW12 — 4 poeng, ligaens verste pick igjen.

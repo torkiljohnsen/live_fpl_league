@@ -1,8 +1,8 @@
 **Lag:** YVIL
-**Nåværende form:** GW11: 44 poeng, 9 over verdenssnittet, klatret til 9. plass (+1), 599 totalt. Ingen bytter. Pascal Groß kaptein ga 8 poeng — ligaens beste kapteinspick denne uka.
-**Sesongutvikling:** Fra Haaland-standarden i GW8 til et bevisst, uortodokst valg som faktisk traff best i hele ligaen denne gangen.
-**Min vurdering:** Det Hedda ikke klarte — la 18 poeng råtne på benken — gjorde Camilla motsatt: kapteinet riktig og høstet gevinsten. En liten, stille seier midt i feltet.
-**Nevneverdige øyeblikk:** GW1: 20 poeng, ligaens laveste noensinne. GW8: free hit spilt. GW11: ligaens beste kapteinspick.
-**Løpende vitser:** Bunnrekorden fra GW1 står fortsatt uinnfridd av noen andre. Free hit-mysteriet er løst, nå er det kapteinsbindet som leverer.
-**Byttemønster:** Ingen bytter i GW11.
-**Kapteinvalg:** Pascal Groß i GW11 — 8 poeng, ligaens beste pick.
+**Nåværende form:** GW12: 66 poeng, topp 4 prosent av verden, 20 over snittet. Klatret til 8. plass (+1), 665 totalt. Tredje strake runde over snittet og tredje strake grønne pil. Spilte bench boost, to bytter ga solid avkastning.
+**Sesongutvikling:** Fra bunnrekorden i GW1 til en jevn klatresekvens som nå er inne i sin tredje uke på rad.
+**Min vurdering:** Stillferdig fremgang uke etter uke — ingen dramatikk, bare konsekvent levering mens andre svinger voldsomt rundt henne.
+**Nevneverdige øyeblikk:** GW1: 20 poeng, ligaens laveste noensinne. GW11: ligaens beste kapteinspick. GW12: bench boost, tredje strake grønne pil.
+**Løpende vitser:** Bunnrekorden fra GW1 står fortsatt uinnfridd av noen andre — og nå bygger hun en helt annen historie oppå den.
+**Byttemønster:** To bytter i GW12, bench boost spilt.
+**Kapteinvalg:** Francisco Evanilson i GW12 — 14 poeng.

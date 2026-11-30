@@ -1,8 +1,8 @@
 **Lag:** Back2back
-**Nåværende form:** GW11: 32 poeng, 3. plass uendret, 675 totalt. To bytter ga ligaens verste transfer denne uka, minus 5 netto (Jackson inn for Barry nøytralt, Kudus inn for Barnes minus 5). Cole Palmer kaptein ga bare 4 poeng.
-**Sesongutvikling:** Formtoppen fra GW9 (femte runde over verdenssnittet) er nå borte igjen — mønsteret med geni-og-tabbe er tilbake, denne gangen uten genistreken til å balansere.
-**Min vurdering:** Den stille formtoppen fra for noen uker siden viste seg kortvarig, akkurat slik jeg spurte om. Nå er han tilbake til å være "Back2back" uten seier og uten den rene formen som for en stund gjorde ham ligaens beste.
-**Nevneverdige øyeblikk:** GW9: formtopp i ligaen. GW11: ligaens verste transfer, svak kapteinsavkastning.
-**Løpende vitser:** "Back2back" uten en eneste seier — pendelen mellom genialt og rotete svinger videre.
-**Byttemønster:** To bytter i GW11, netto -5, ligaens verste transfer.
-**Kapteinvalg:** Cole Palmer i GW11 — 4 poeng.
+**Nåværende form:** GW12: 43 poeng, falt til 4. plass (-1), 718 totalt. Spilte triple captain på Cole Palmer — 2 grunnpoeng tredoblet til 6, en av ligaens svakeste bruk av sesongens sjeldneste kort. Ett bytte (Evanilson inn for João Pedro) ga pluss 7 netto, en solid transfer.
+**Sesongutvikling:** Geni-og-tabbe-mønsteret fortsetter uforminsket, nå med begge deler i samme runde: god transfer, elendig chip-timing.
+**Min vurdering:** Å bruke triple captain på en spiller som endte med 2 grunnpoeng er nesten en kunstform i seg selv — Vidar gjorde nøyaktig det samme denne uka, så Anders er ikke alene om tabben.
+**Nevneverdige øyeblikk:** GW9: formtopp. GW11: ligaens verste transfer. GW12: 3xc bomskudd på Cole Palmer.
+**Løpende vitser:** "Back2back" uten seier — nå også medlem av "dårligste bruk av triple captain"-klubben sammen med Vidar.
+**Byttemønster:** Ett bytte i GW12, netto +7.
+**Kapteinvalg:** Cole Palmer (3xc) i GW12 — 6 poeng.

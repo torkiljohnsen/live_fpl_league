@@ -1,9 +1,11 @@
-**Tittelkamp:** Torkil (751) har nå et gap til Markus (679) på 72 poeng — sjette uke på rad med vekst, fra 53 til 72. Reidars spådom fra GW8 om at gapet skulle passere 40 før jul er innfridd, tidlig og med klar margin. Torkil sitter nå i verdens beste 0,35 prosent av over elleve millioner managere, bygget over tre strake runder over snittet og tre strake grønne piler — alt dette til tross for at han samtidig leverte ligaens verste kapteinspick i GW11.
+**Tittelkamp:** Torkil (797) leder fortsatt klart foran Markus (726), men gapet krympet for første gang på seks uker — fra 72 til 71 poeng. Marginalt, men et brudd i mønsteret Reidar har fulgt siden GW6. Torkil leverte samtidig ligaens dårligste kapteinspick for andre runde på rad, et paradoks som holder frem: laget bærer ham uansett hva bindet gjør.
 
-**Golden gameweek 2 nærmer seg:** GW12 er golden gameweek, og tre managere — Oda, amund og Peder — sitter fortsatt på urørt wildcard. Reidar spår at minst to av dem bruker den før fredag kveld. Edvind, som vant forrige golden gameweek-pott, spilte wildcard dagen før denne runden og sitter nå kun på bench boost — Reidar anbefaler ham å spille det nettopp i GW12.
+**Golden gameweek 2 oppgjort:** Hedda vant potten med 71 poeng på bench boost, en perfekt timet chip som løste benkeproblemet fra forrige uke. Edvinds bench boost-spådom fra GW11 ble bekreftet riktig — én av to spådommer holdt. Wildcard-spådommen om Oda, amund og Peder falt derimot: bare Peder spilte sitt (og brukte det til å endelig bli kvitt João Pedro), mens Oda satt stille og amund valgte free hit i stedet, med ligaens beste transfer som resultat.
 
-**Rivaliseringer i bevegelse:** Peders João Pedro-forbannelse er nå inne i sin fjerde uke på rad, et mønster Reidar kaller et abonnement snarere enn uflaks. Daniel har overtatt sisteplassen fra Peder, fortsatt uten et eneste minuspoeng hele sesongen. amund er fortsatt alene med alle fire chips urørt. Anders' geni-og-tabbe-mønster er tilbake etter en kort formtopp i GW9.
+**Rivaliseringer i bevegelse:** Peders João Pedro-forbannelse er over etter fire runder, men han kapteinet feil spiller likevel — Maddison ga 16 poeng ukapteinet, mens Isak (kapteinert) ga 4. Eirin og Oda kapteinet begge Haaland for 18 poeng hver, med stikk motsatte utfall i tabellen. Anders og Vidar delte skammen med sesongens svakeste triple captain-bruk. Daniel sitter fortsatt sist, fortsatt uten minuspoeng.
 
-**Rekorder som står:** Høyeste rundescore: Torkil 115 (GW2). Laveste: Camilla 20 (GW1). Eirins 21 poeng i GW11 var nær, men rekorden lever videre.
+**Rekorder som står:** Høyeste rundescore: Torkil 115 (GW2). Laveste: Camilla 20 (GW1).
 
-**Tonenotater:** Reidar holder et strengt prediksjonsregnskap — én spådom nettopp innfridd (gap-veksten), to nye lagt til denne uka om wildcard-bruk og bench boost-timing foran golden gameweek 2.
+**Chip-klokka:** Oda og amund sitter fortsatt med tre urørte kort hver. Reidar minner om at første halvdel av sesongens chips utløper ved fristen i GW19 — syv runder unna.
+
+**Tonenotater:** Reidar holder prediksjonsregnskapet strengt — én treff, én bom denne uka, begge notert med rød penn der det trengtes.

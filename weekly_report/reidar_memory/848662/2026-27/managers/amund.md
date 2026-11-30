@@ -1,8 +1,8 @@
 **Lag:** Aquabyters
-**Nåværende form:** GW11: 29 poeng, 6 under verdenssnittet, falt til 7. plass (-1), 637 totalt. Ingen bytter denne uka — tilbake til stillhet etter forrige rundes verste transfer.
-**Sesongutvikling:** Fortsatt alene med alle fire chips urørt gjennom hele sesongen, og nå en av tre managere Reidar spår bruker wildcard før golden gameweek GW12.
-**Min vurdering:** Berg-og-dalbanen flater ut igjen, men chip-hamstringen begynner å bli det mest påfallende ved laget hans — på et tidspunkt må han spille noe, og golden gameweek er den opplagte anledningen.
-**Nevneverdige øyeblikk:** GW6: 82 poeng, sesongtopp. GW8: ligaens verste transfer. GW11: stillstand, fortsatt urørte kort, nå del av Reidars nye spådom.
-**Løpende vitser:** Berg-og-dalbane-mannen, fortsatt alene i chip-hamstring-saken, upåvirket av alt rundt seg.
-**Byttemønster:** Ingen bytter i GW11.
-**Kapteinvalg:** Haaland i GW11 — 4 poeng.
+**Nåværende form:** GW12: 51 poeng, 7. plass uendret, 688 totalt. Spilte free hit med åtte bytter på én gang — ligaens beste transfer denne runden, netto pluss 19.
+**Sesongutvikling:** Valgte free hit fremfor wildcard, og brøt dermed Reidars spådom om at han ville bruke wildcard før golden gameweek. Sitter fortsatt på wildcard, bench boost og 3xc, alle tre urørte.
+**Min vurdering:** Berg-og-dalbanen fortsetter, men denne gangen på toppen — en overhaling som faktisk fungerte. Fortsatt den store chip-hamstreren i ligaen, nå med tre kort igjen av fire.
+**Nevneverdige øyeblikk:** GW6: 82 poeng, sesongtopp. GW8: ligaens verste transfer. GW12: ligaens beste transfer, free hit spilt.
+**Løpende vitser:** Berg-og-dalbane-mannen, fortsatt alene i chip-hamstring-saken — nå med bevis på at overhalingen kan fungere når han endelig bruker et kort.
+**Byttemønster:** Free hit i GW12, åtte bytter, netto +19, ligaens beste transfer.
+**Kapteinvalg:** Alexander Isak i GW12 — 4 poeng.

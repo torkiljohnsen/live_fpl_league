@@ -1,10 +1,10 @@
-- Haaland-fellen | Haaland var mest populære kaptein igjen (7 av 12), men Torkils Jackson-pick var ligaens verste | sist brukt: GW11
-- Bunnplass-stafetten | Daniel overtar sisteplassen fra Peder i GW11, fortsatt uten minuspoeng hele sesongen | sist brukt: GW11
-- Golden gameweek-chip-timingen | Hedda fulgte Reidars råd i GW8; ny golden gameweek-test kommer i GW12 | sist brukt: GW8
-- Chip-hamstringen | amund alene med alle fire kort urørt; Oda og Peder sitter også på urørt wildcard foran GW12 | sist brukt: GW11
-- amunds berg-og-dalbane | Etter verste transfer i GW8 kom en rolig, passiv GW11, fortsatt urørte chips | sist brukt: GW11
-- Torkil-Markus tittelkamp | Gapet har vokst sjette uke på rad til 72; Reidars 40-spådom er innfridd | sist brukt: GW11
-- Edvind - golden gameweek-vinner | Spilte wildcard i GW11 foran golden gameweek 2, Reidar spår bench boost i GW12 | sist brukt: GW11
-- Peders svingninger | João Pedro-forbannelsen er nå inne i sin fjerde uke på rad | sist brukt: GW11
-- Daniels tidlige 3xc-regning | Nå tilbake på sisteplass etter wildcard uten effekt i GW8 | sist brukt: GW11
-- Anders' dobbelheit | Formtoppen fra GW9 er borte, ligaens verste transfer i GW11 | sist brukt: GW11
+- Torkil-Markus tittelkamp | Gapet krympet for første gang på seks uker, fra 72 til 71 | sist brukt: GW12
+- Haaland-fellen | Oda og Eirin kapteinet begge Haaland for 18, men endte vidt forskjellig i tabellen | sist brukt: GW12
+- Golden gameweek-chip-timingen | Edvinds bench boost-spådom innfridd, Hedda vant selve potten | sist brukt: GW12
+- Chip-hamstringen | Oda og amund sitter fortsatt med tre urørte kort hver; klokka tikker mot GW19 | sist brukt: GW12
+- amunds berg-og-dalbane | Free hit med åtte bytter ga ligaens beste transfer i GW12 | sist brukt: GW12
+- Peders svingninger | João Pedro-forbannelsen over via wildcard, men feil spiller kapteinert (Maddison 16 ukapteinet) | sist brukt: GW12
+- Anders' dobbelheit | 3xc bomskudd på Cole Palmer i GW12, sammen med Vidar | sist brukt: GW12
+- Bunnplass-stafetten | Daniel fortsatt sist, fortsatt uten minuspoeng hele sesongen | sist brukt: GW12
+- Edvind - golden gameweek-vinner | Fulgte Reidars bboost-råd og klatret mest i ligaen, selv om Hedda tok selve potten | sist brukt: GW12
+- Vidars triple captain-bom | 3xc på Jackson for 6 poeng, ligaens verste transfer samme runde | sist brukt: GW12

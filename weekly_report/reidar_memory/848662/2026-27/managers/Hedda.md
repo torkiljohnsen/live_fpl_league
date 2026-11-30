@@ -1,8 +1,8 @@
 **Lag:** Tafatt il
-**Nåværende form:** GW11: **46 poeng**, rundens beste sammen med Oda, 11 over verdenssnittet. Klatret to plasser til 10. (+2), 589 totalt — rundens største oppgang. Haaland-kaptein denne gangen uten noen João Pedro-floke, rett og slett 4 poeng.
-**Sesongutvikling:** Men benken fortalte en annen historie: Konstantinos Tzolakis (10), Mohamed Belloumi (7) og Kevin Schade (1) satt alle igjen, 18 poeng forlatt på tribuneplass — nesten det dobbelte av hva kapteinen hennes ga.
-**Min vurdering:** En topp-runde til tross for benken, ikke på grunn av den. Chip-hamstring-kapittelet hennes er fortsatt lukket siden GW8, men benkeproblemet er en ny front å følge med på.
-**Nevneverdige øyeblikk:** GW7: wildcard, ligaens beste score. GW8: Reidars råd fulgt og bekreftet riktig. GW11: rundens beste sammen med Oda, men 18 bortkastede benkepoeng.
-**Løpende vitser:** Chip-gåten løst for hennes del — benkegåten er den nye, uløste.
-**Byttemønster:** Ingen bytter, ingen chip i GW11.
-**Kapteinvalg:** Haaland i GW11 — 4 poeng.
+**Nåværende form:** GW12: **71 poeng**, rundens beste, golden gameweek-pottvinner, topp 1,4 prosent av hele verden. Klatret til 9. plass (+1), 660 totalt. Spilte bench boost — og denne gangen var det ingen bortkastede benkepoeng, alt ble hentet inn.
+**Sesongutvikling:** Tredje strake runde med grønn pil. Benkeproblemet fra GW11 er løst med selve kortet som fikser det.
+**Min vurdering:** Dette er chip-timing slik det skal gjøres — hun satt på problemet (en sterk benk) og løste det med riktig verktøy i riktig runde. En pengerunde fortjent, ikke tilfeldig.
+**Nevneverdige øyeblikk:** GW7: wildcard, ligaens beste score. GW8: Reidars råd fulgt og bekreftet riktig. GW12: golden gameweek-vinner med bench boost.
+**Løpende vitser:** Chip-gåten løst to ganger nå — først hamstringen, så benkeproblemet.
+**Byttemønster:** Ingen bytter, bench boost spilt i GW12.
+**Kapteinvalg:** Dominic Calvert-Lewin i GW12 — 14 poeng.

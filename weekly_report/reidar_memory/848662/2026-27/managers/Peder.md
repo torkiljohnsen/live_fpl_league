@@ -1,8 +1,8 @@
 **Lag:** Find the Salahution
-**Nåværende form:** GW11: 29 poeng, 6 under verdenssnittet, falt to plasser til 11. (-2), rundens største fall. João Pedro kapteinet for **fjerde uke på rad** — og spilte ikke et minutt for fjerde uke på rad. Visekaptein Cole Palmer rykket inn med 2 poeng, doblet til 4.
-**Sesongutvikling:** 585 poeng totalt. Dette sluttet å være en forbannelse for lenge siden — nå er det et abonnement han fornyer hver fredag.
-**Min vurdering:** Fire runder med samme feilkilde er ikke lenger uflaks, det er et mønster han selv opprettholder. Sitter fortsatt på wildcard, free hit og 3xc urørt — en av tre Reidar spår bruker wildcard før golden gameweek.
-**Nevneverdige øyeblikk:** GW6: beste kapteinspick. GW7-GW11: João Pedro-forbannelsen, fire runder på rad.
-**Løpende vitser:** Ligarekorden og bunnplasseringen fra i fjor. João Pedro-abonnementet fornyes automatisk hver uke.
-**Byttemønster:** Ingen bytter i GW11.
-**Kapteinvalg:** João Pedro (spilte ikke) → Cole Palmer effektivt, 4 poeng.
+**Nåværende form:** GW12: 63 poeng, klatret til 10. plass (+1), 648 totalt. Endelig spilte han wildcard — og solgte João Pedro! João Pedro-forbannelsen er over etter fire runder på rad. Eier likevel ligaens råeste differensialer: James Maddison (16), Morgan Gibbs-White (13), Andrew Robertson (11), men kapteinet Alexander Isak for bare 4.
+**Sesongutvikling:** "Kapteinen som ville vunnet ligaen" var Maddison med 16 poeng — kapteinet av ingen i hele ligaen, minst av alle Peder selv som eide ham.
+**Min vurdering:** Wildcarden løste det reelle problemet (João Pedro), men avslørte et nytt: han sitter på gull i troppen uten å kapteine det.
+**Nevneverdige øyeblikk:** GW7-GW11: João Pedro-forbannelsen. GW12: wildcard spilt, forbannelsen over, men kapteinsbommen fortsetter i ny form.
+**Løpende vitser:** João Pedro-abonnementet er endelig sagt opp — spørsmålet er om Peder finner en ny forbannelse å dyrke.
+**Byttemønster:** Wildcard i GW12, åtte bytter.
+**Kapteinvalg:** Alexander Isak i GW12 — 4 poeng, mens Maddison ga 16 ukapteinet.
