@@ -18,7 +18,7 @@ def _mock_client(response_text: str = "Generated narrative") -> MagicMock:
     mock_content_block = MagicMock()
     mock_content_block.type = "text"
     mock_content_block.text = response_text
-    mock.messages.create.return_value = MagicMock(
+    mock.messages.stream.return_value.__enter__.return_value.get_final_message.return_value = MagicMock(
         content=[mock_content_block], stop_reason="end_turn"
     )
     return mock
@@ -78,7 +78,7 @@ class TestGenerate:
             memory_context="MEMORY TEXT",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         system = call_kwargs.kwargs["system"]
         assert "PERSONA TEXT" in system
         assert "GUIDE TEXT" in system
@@ -97,7 +97,7 @@ class TestGenerate:
             memory_context="M",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         system = call_kwargs.kwargs["system"]
         assert "---" in system
 
@@ -113,7 +113,7 @@ class TestGenerate:
             memory_context="",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         system = call_kwargs.kwargs["system"]
         # With empty memory_context, only 3 sections joined by ---
         assert system.count("---") == 2
@@ -130,7 +130,7 @@ class TestGenerate:
             memory_context="",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert "Ola" in user_msg
         assert "json" in user_msg
@@ -148,7 +148,7 @@ class TestGenerate:
             previous_narrative="Previous week text here",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert "Previous week text here" in user_msg
 
@@ -165,7 +165,7 @@ class TestGenerate:
             previous_narrative=None,
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert "forrige ukes" not in user_msg
 
@@ -182,7 +182,7 @@ class TestGenerate:
             extra_instructions="Rett disse feilene:\n- for lang",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert "Rett disse feilene" in user_msg
         assert "for lang" in user_msg
@@ -199,7 +199,7 @@ class TestGenerate:
             memory_context="",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert "Rett disse feilene" not in user_msg
 
@@ -216,7 +216,7 @@ class TestGenerate:
             reference_docs="### Some doc\n\nContent here",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert "## Oppslagsverk (bare for denne runden)" in user_msg
         assert "### Some doc" in user_msg
@@ -235,7 +235,7 @@ class TestGenerate:
             reference_docs=None,
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert "Oppslagsverk" not in user_msg
 
@@ -252,7 +252,7 @@ class TestGenerate:
             reference_docs="",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert "Oppslagsverk" not in user_msg
 
@@ -270,7 +270,7 @@ class TestGenerate:
             reference_docs="### Some doc\n\nContent here",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert user_msg.index("Oppslagsverk") < user_msg.index(
             "Previous week text here"
@@ -289,7 +289,7 @@ class TestGenerate:
             assignment="## Ukens oppdrag\nUkens form: Spalten — testbeskrivelse.",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert "## Ukens oppdrag" in user_msg
         assert "Spalten" in user_msg
@@ -307,7 +307,7 @@ class TestGenerate:
             assignment=None,
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert "Ukens oppdrag" not in user_msg
 
@@ -325,7 +325,7 @@ class TestGenerate:
             reference_docs="### Some doc\n\nContent here",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert user_msg.index("Ukens oppdrag") < user_msg.index("Oppslagsverk")
 
@@ -342,7 +342,7 @@ class TestGenerate:
             do_not_repeat="## Ikke gjenta (brukt de siste fem rundene)\nNoe unikt her",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert "Ikke gjenta" in user_msg
         assert "Noe unikt her" in user_msg
@@ -360,7 +360,7 @@ class TestGenerate:
             do_not_repeat="",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert "Ikke gjenta" not in user_msg
 
@@ -377,7 +377,7 @@ class TestGenerate:
             memory_context="",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert "Ikke gjenta" not in user_msg
 
@@ -395,7 +395,7 @@ class TestGenerate:
             do_not_repeat="IKKE_GJENTA_MARKØR",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         user_msg = call_kwargs.kwargs["messages"][0]["content"]
         assert user_msg.index("FORRIGE_MARKØR") < user_msg.index("IKKE_GJENTA_MARKØR")
 
@@ -411,7 +411,7 @@ class TestGenerate:
             memory_context="",
         )
 
-        call_kwargs = client.messages.create.call_args
+        call_kwargs = client.messages.stream.call_args
         assert call_kwargs.kwargs["model"] == "claude-sonnet-5"
 
     def test_returns_generated_text(self):
@@ -922,6 +922,6 @@ class TestCompactReportForPrompt:
         }]
         gen.generate(report_json=report, persona="P", narrative_guide="G",
                      examples="E", memory_context="")
-        user_msg = client.messages.create.call_args.kwargs["messages"][0]["content"]
+        user_msg = client.messages.stream.call_args.kwargs["messages"][0]["content"]
         assert "Raya (Arsenal) 6" in user_msg
         assert "99" not in user_msg

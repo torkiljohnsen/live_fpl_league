@@ -20,7 +20,7 @@ def _mock_client(
     client = MagicMock()
     response = MagicMock(content=content, stop_reason=stop_reason)
     response.stop_details = MagicMock(category=category) if category else None
-    client.messages.create.return_value = response
+    client.messages.stream.return_value.__enter__.return_value.get_final_message.return_value = response
     return client
 
 
@@ -45,7 +45,7 @@ class TestComplete:
 
         claude_api.complete(client, system="S", user="U")
 
-        kwargs = client.messages.create.call_args.kwargs
+        kwargs = client.messages.stream.call_args.kwargs
         assert kwargs["model"] == claude_api.MODEL
         assert kwargs["max_tokens"] == claude_api.MAX_TOKENS
 
