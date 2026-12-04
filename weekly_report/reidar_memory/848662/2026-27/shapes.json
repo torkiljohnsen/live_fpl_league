@@ -58,5 +58,10 @@
     "event_id": 12,
     "shape": "kvitteringene",
     "constraint": null
+  },
+  {
+    "event_id": 13,
+    "shape": "spalten",
+    "constraint": "hver setning under tolv ord"
   }
 ]

@@ -1,8 +1,8 @@
 **Lag:** Aquabyters
-**Nåværende form:** GW12: 51 poeng, 7. plass uendret, 688 totalt. Spilte free hit med åtte bytter på én gang — ligaens beste transfer denne runden, netto pluss 19.
-**Sesongutvikling:** Valgte free hit fremfor wildcard, og brøt dermed Reidars spådom om at han ville bruke wildcard før golden gameweek. Sitter fortsatt på wildcard, bench boost og 3xc, alle tre urørte.
-**Min vurdering:** Berg-og-dalbanen fortsetter, men denne gangen på toppen — en overhaling som faktisk fungerte. Fortsatt den store chip-hamstreren i ligaen, nå med tre kort igjen av fire.
-**Nevneverdige øyeblikk:** GW6: 82 poeng, sesongtopp. GW8: ligaens verste transfer. GW12: ligaens beste transfer, free hit spilt.
-**Løpende vitser:** Berg-og-dalbane-mannen, fortsatt alene i chip-hamstring-saken — nå med bevis på at overhalingen kan fungere når han endelig bruker et kort.
-**Byttemønster:** Free hit i GW12, åtte bytter, netto +19, ligaens beste transfer.
-**Kapteinvalg:** Alexander Isak i GW12 — 4 poeng.
+**Nåværende form:** GW13: 52 poeng, klatret til 6. plass (+1), 740 totalt. Ingen bytter, ingen chip denne uka — ren stillstand etter forrige ukes free hit-overhaling.
+**Sesongutvikling:** Sitter fortsatt på wildcard, bench boost og 3xc, alle tre urørte. Chip-klokka tikker mot GW19, nå seks runder unna.
+**Min vurdering:** Etter berg-og-dalbanens siste topp holder han nå kursen flatt — en sjelden rolig uke for mannen som ellers svinger mest i ligaen.
+**Nevneverdige øyeblikk:** GW6: 82 poeng, sesongtopp. GW12: ligaens beste transfer, free hit spilt. GW13: stillstand, over snittet uten verktøy.
+**Løpende vitser:** Berg-og-dalbane-mannen, nå med en sjelden flat strekning mellom toppene.
+**Byttemønster:** Ingen bytter i GW13.
+**Kapteinvalg:** Haaland i GW13 — 16 poeng.

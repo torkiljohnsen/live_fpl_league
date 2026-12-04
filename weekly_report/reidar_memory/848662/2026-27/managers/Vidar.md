@@ -1,8 +1,8 @@
 **Lag:** FK Straumen
-**Nåværende form:** GW12: 50 poeng, falt til 6. plass (-1), 697 totalt (likt med Oda). Spilte triple captain på Nicolas Jackson — 2 grunnpoeng tredoblet til 6, blant ligaens svakeste bruk av kortet. To bytter ga ligaens verste transfer denne runden, netto minus 1.
-**Sesongutvikling:** Siden han hentet inn Haaland i GW8 har flokk-standarden fortsatt ikke gitt ham den jevne, trygge formen han håpet på.
-**Min vurdering:** En dobbel smell denne uka — dårligste transfer og en bomskutt triple captain i samme runde. Sesongens sjeldneste kort fortjente bedre enn en 2-poengsspiller.
-**Nevneverdige øyeblikk:** GW8: hentet inn Haaland. GW12: ligaens verste transfer og bomskudd på 3xc.
-**Løpende vitser:** Mannen som fulgte flokken — nå også i "dårligste 3xc"-klubben sammen med Anders.
-**Byttemønster:** To bytter i GW12, ligaens verste transfer (-1 netto).
-**Kapteinvalg:** Nicolas Jackson (3xc) i GW12 — 6 poeng.
+**Nåværende form:** GW13: 41 poeng, falt til 7. plass (-1), 738 totalt. Alexander Isak som kaptein ga kun 4 poeng — ligaens dårligste kapteinspick denne runden. Ingen bytter.
+**Sesongutvikling:** Andre uke på rad med svakt kapteinvalg, etter triple captain-bommen på Jackson i GW12 (6 poeng) kommer nå Isak for 4.
+**Min vurdering:** To uker, to bomskudd — først sesongens sjeldneste kort kastet bort, nå et vanlig bind som heller ikke traff. Flokk-standarden gir ham ikke den tryggheten han søkte.
+**Nevneverdige øyeblikk:** GW8: hentet inn Haaland. GW12: dårligste transfer og bomskutt 3xc. GW13: nok et svakt kapteinvalg, ligaens verste denne runden.
+**Løpende vitser:** Mannen som fulgte flokken — nå inne i en toukers kapteinskrise ingen andre matcher.
+**Byttemønster:** Ingen bytter i GW13.
+**Kapteinvalg:** Alexander Isak i GW13 — 4 poeng, ligaens verste pick.

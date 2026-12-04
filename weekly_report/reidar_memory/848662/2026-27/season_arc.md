@@ -1,11 +1,11 @@
-**Tittelkamp:** Torkil (797) leder fortsatt klart foran Markus (726), men gapet krympet for første gang på seks uker — fra 72 til 71 poeng. Marginalt, men et brudd i mønsteret Reidar har fulgt siden GW6. Torkil leverte samtidig ligaens dårligste kapteinspick for andre runde på rad, et paradoks som holder frem: laget bærer ham uansett hva bindet gjør.
+**Tittelkamp:** Torkil (848) leder fortsatt, men gapet til Markus har nå krympet to runder på rad — fra 71 til 57 poeng. Det som startet som et marginalt brudd forrige uke, er nå en tydelig trend: Markus slo samtlige elleve rivaler hodet-mot-hodet i GW13 og leverte sesongens nest beste rundescore. Torkil holder likevel med et bedre transfer-spill (GW13: ligaens beste) og et absurd sterkt totaltall, selv om kapteinsvalgene hans har vært svake to runder på rad.
 
-**Golden gameweek 2 oppgjort:** Hedda vant potten med 71 poeng på bench boost, en perfekt timet chip som løste benkeproblemet fra forrige uke. Edvinds bench boost-spådom fra GW11 ble bekreftet riktig — én av to spådommer holdt. Wildcard-spådommen om Oda, amund og Peder falt derimot: bare Peder spilte sitt (og brukte det til å endelig bli kvitt João Pedro), mens Oda satt stille og amund valgte free hit i stedet, med ligaens beste transfer som resultat.
+**Chip-klokka tikker videre:** Edvind er nå helt tom for chips etter bench boost i GW12 — "null unnskyldninger igjen", som Reidar skriver. Oda og amund sitter fortsatt med alle tre store kort urørt hver, nå seks runder fra fristen i GW19.
 
-**Rivaliseringer i bevegelse:** Peders João Pedro-forbannelse er over etter fire runder, men han kapteinet feil spiller likevel — Maddison ga 16 poeng ukapteinet, mens Isak (kapteinert) ga 4. Eirin og Oda kapteinet begge Haaland for 18 poeng hver, med stikk motsatte utfall i tabellen. Anders og Vidar delte skammen med sesongens svakeste triple captain-bruk. Daniel sitter fortsatt sist, fortsatt uten minuspoeng.
+**Kapteinskaos:** Hedda var ukas mest smertefulle historie — hun hadde Haaland på laget, men kapteinet Calvert-Lewin og tapte tolv poeng på det, samtidig som hun stupte til bunnscore og tapte alle elleve matchups. Vidar og Peder fulgte samme mønster i mildere form: gull i troppen, feil mann med bindet. Vidar er nå inne i sin andre uke på rad med svakt kapteinvalg.
 
-**Rekorder som står:** Høyeste rundescore: Torkil 115 (GW2). Laveste: Camilla 20 (GW1).
+**Rivaliseringer i bevegelse:** Eirin steg mest denne uka (to plasser) etter å ha falt mest forrige uke — uten å ha byttet en eneste spiller hele sesongen. Daniel sitter fortsatt sist, fortsatt uten minuspoeng.
 
-**Chip-klokka:** Oda og amund sitter fortsatt med tre urørte kort hver. Reidar minner om at første halvdel av sesongens chips utløper ved fristen i GW19 — syv runder unna.
+**Rekorder som står:** Høyeste rundescore: Torkil 115 (GW2). Laveste: Camilla 20 (GW1). Begge urørt enda en runde.
 
-**Tonenotater:** Reidar holder prediksjonsregnskapet strengt — én treff, én bom denne uka, begge notert med rød penn der det trengtes.
+**Tonenotater:** Reidar er blitt skarpere mot ledertrioen etter hvert som gapet krymper — "jeg skrev om det samme forrige uke også" markerer et mønster han nå følger tett.

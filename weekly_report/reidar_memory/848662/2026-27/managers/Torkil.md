@@ -1,8 +1,8 @@
 **Lag:** FK Haralds/By
-**Nåværende form:** GW12: 46 poeng, nøyaktig verdenssnittet, 1. plass uendret, 797 totalt. Ingen bytter igjen denne uka. Men kapteinsvalget sviktet for andre uke på rad: Nicolas Jackson ga 4 poeng mens Haaland satt urørt på laget og ga 9 — ligaens dårligste kapteinspick denne runden også.
-**Sesongutvikling:** Gapet til Markus vokste seks uker på rad, men krympet nå for første gang — fra 72 til 71 poeng. Marginalt, men et avbrekk i mønsteret.
-**Min vurdering:** Et tall bygget over elleve runder holder fortsatt, selv om det siste kapteinsvalget igjen var det svakeste i ligaen. At han vinner uansett sier mer om troppens dybde enn om bindet hans.
-**Nevneverdige øyeblikk:** GW2: rekordscore 115, står fortsatt. GW11-GW12: to strake runder med ligaens verste kapteinspick.
-**Løpende vitser:** Torkil rir flokken — bortsett fra på kapteinsbindet, hvor han nå har rotet to uker på rad.
-**Byttemønster:** Ingen bytter i GW12.
-**Kapteinvalg:** Nicolas Jackson i GW12 — 4 poeng, ligaens verste pick igjen.
+**Nåværende form:** GW13: 51 poeng, nøyaktig det 24. prosentil-nivået (24 prosent av verden slo ham), 1. plass uendret, 848 totalt. Ett bytte (Wirtz inn for Ødegaard) var ligaens beste transfer denne runden, netto pluss 8. Haaland-kaptein ga 16 poeng, solid men ikke spektakulært.
+**Sesongutvikling:** Gapet til Markus har nå krympet to runder på rad — fra 71 til 57 poeng. Et ekte mønsterbrudd etter seks runder med vekst.
+**Min vurdering:** Et tall bygget over tolv runder begynner å kjennes i nakken, akkurat som overskriften sa. Et middels tall holder fortsatt ledelsen, men marginene tynnes nå faktisk ut.
+**Nevneverdige øyeblikk:** GW2: rekordscore 115, står fortsatt. GW11-GW12: to strake runder med ligaens verste kapteinspick. GW13: ligaens beste transfer, men gapet krymper fortsatt.
+**Løpende vitser:** Torkil rir flokken — men flokken begynner å puste ham i nakken for første gang på lenge.
+**Byttemønster:** Ett bytte i GW13, netto +8, ligaens beste transfer.
+**Kapteinvalg:** Erling Haaland i GW13 — 16 poeng.

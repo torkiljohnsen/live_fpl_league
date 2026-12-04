@@ -1,10 +1,10 @@
-- Torkil-Markus tittelkamp | Gapet krympet for første gang på seks uker, fra 72 til 71 | sist brukt: GW12
-- Haaland-fellen | Oda og Eirin kapteinet begge Haaland for 18, men endte vidt forskjellig i tabellen | sist brukt: GW12
-- Golden gameweek-chip-timingen | Edvinds bench boost-spådom innfridd, Hedda vant selve potten | sist brukt: GW12
-- Chip-hamstringen | Oda og amund sitter fortsatt med tre urørte kort hver; klokka tikker mot GW19 | sist brukt: GW12
-- amunds berg-og-dalbane | Free hit med åtte bytter ga ligaens beste transfer i GW12 | sist brukt: GW12
-- Peders svingninger | João Pedro-forbannelsen over via wildcard, men feil spiller kapteinert (Maddison 16 ukapteinet) | sist brukt: GW12
-- Anders' dobbelheit | 3xc bomskudd på Cole Palmer i GW12, sammen med Vidar | sist brukt: GW12
-- Bunnplass-stafetten | Daniel fortsatt sist, fortsatt uten minuspoeng hele sesongen | sist brukt: GW12
-- Edvind - golden gameweek-vinner | Fulgte Reidars bboost-råd og klatret mest i ligaen, selv om Hedda tok selve potten | sist brukt: GW12
-- Vidars triple captain-bom | 3xc på Jackson for 6 poeng, ligaens verste transfer samme runde | sist brukt: GW12
+- Torkil-Markus tittelkamp | Gapet krympet for andre uke på rad, fra 71 til 57 poeng, etter at Markus slo alle elleve hodet-mot-hodet | sist brukt: GW13
+- Haaland-fellen | Oda og Eirin kapteinet begge Haaland for 18 i GW12, vidt forskjellig utfall | sist brukt: GW12
+- Chip-hamstringen | Oda og amund sitter fortsatt med tre urørte kort hver; seks runder igjen til GW19-fristen | sist brukt: GW13
+- amunds berg-og-dalbane | Etter rekordtransfer i GW12 (free hit) holder han nå kursen flat | sist brukt: GW12
+- Peders svingninger | Nytt eksempel i GW13: Gibbs-White (8) og Barcola (7) ukapteinet, Isak (4) kapteinet | sist brukt: GW13
+- Anders' dobbelheit | 3xc bomskudd på Cole Palmer i GW12, stille uke i GW13 | sist brukt: GW12
+- Bunnplass-stafetten | Daniel fortsatt sist, fortsatt uten minuspoeng, nøyaktig verdenssnitt i GW13 | sist brukt: GW13
+- Edvind - golden gameweek-vinner | Nå tom for alle chips, falt til 3. plass tross solid score i GW13 | sist brukt: GW13
+- Vidars kapteinskrise | Andre uke på rad med svakt kapteinvalg: 3xc Jackson (6), så Isak (4) | sist brukt: GW13
+- Heddas kapteinstabbe | Haaland satt ukapteinet for 8 mens Calvert-Lewin som kaptein ga 4; sisteplass i runden | sist brukt: GW13
