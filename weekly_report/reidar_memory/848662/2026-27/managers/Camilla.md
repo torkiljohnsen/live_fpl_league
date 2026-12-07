@@ -1,8 +1,8 @@
 **Lag:** YVIL
-**Nåværende form:** GW13: 46 poeng, 3 over snittet, rank uendret på 8. plass, 711 totalt. Fjerde strake grønne pil registrert i tallene, selv om selve rankingen sto stille denne uka. Ingen bytter, kun 3xc igjen i chip-skuffen.
-**Sesongutvikling:** Fra bunnrekorden i GW1 til en lang, stillferdig fremgangsperiode — nå inne i sin fjerde uke med positiv trend ifølge streak-tellingen.
-**Min vurdering:** Ingen dramatikk, bare en manager som har funnet en jevn linje mens andre svinger kraftig rundt henne.
-**Nevneverdige øyeblikk:** GW1: 20 poeng, ligaens laveste noensinne. GW12: bench boost, tredje strake grønne pil. GW13: fjerde strake, men flat plassering.
-**Løpende vitser:** Bunnrekorden fra GW1 står fortsatt uinnfridd — og nå bygger hun en helt annen, stillere historie oppå den.
-**Byttemønster:** Ingen bytter i GW13.
-**Kapteinvalg:** Francisco Evanilson i GW13 — 4 poeng.
+**Nåværende form:** GW14: **74 poeng**, rundens klart beste score, topp 3 prosent av verden, 6,7 poeng per startende spiller. Klatret to plasser til 6. (+2), 785 totalt. Femte strake grønne pil. Dominic Calvert-Lewin som kaptein ga 26 poeng — ligaens beste pick denne runden.
+**Sesongutvikling:** Fra bunnrekorden i GW1 (20 poeng) til sesongens høyeste enkeltrunde — en fullstendig snuoperasjon over 14 runder.
+**Min vurdering:** Hun leverte sesongens beste rundescore og samtidig den klart dårligste transferen i hele ligaen (netto minus 8) i samme runde. Begge deler står i samme rapport — det sier noe om hvor godt kapteinsvalget kompenserte for alt annet.
+**Nevneverdige øyeblikk:** GW1: 20 poeng, ligaens laveste noensinne. GW12: bench boost. GW14: rundens beste score, verste transfer samtidig, beste kapteinspick.
+**Løpende vitser:** Bunnrekorden fra GW1 står fortsatt — men nå bygger hun et monument oppå den.
+**Byttemønster:** To bytter i GW14, netto -8 (ligaens verste transfer).
+**Kapteinvalg:** Dominic Calvert-Lewin i GW14 — 26 poeng, ligaens beste pick.

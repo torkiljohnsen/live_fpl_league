@@ -1,0 +1,3365 @@
+{
+  "meta": {
+    "league_id": "848662",
+    "league_name": "Sinkaberg The Office",
+    "season": "2026-27",
+    "event_id": 14,
+    "generated_at": "2026-12-07T12:37:51.762285+00:00",
+    "previous_report": "weekly_report/reports/848662/2026-27/gw13.json",
+    "previous_narrative": "docs/narratives/2026-27/848662/gw13.md",
+    "next_event": {
+      "id": 15,
+      "deadline_time": "2026-12-12T13:30:00Z",
+      "is_golden": false
+    },
+    "is_golden": false
+  },
+  "standings": [
+    {
+      "entry_id": 1667126,
+      "team_name": "FK Haralds/By",
+      "manager_name": "Torkil Johnsen",
+      "player_first_name": "Torkil",
+      "event_total": 47,
+      "net_points": 47,
+      "total_points": 895,
+      "league_rank": 1,
+      "league_rank_previous": 1,
+      "league_rank_change": 0,
+      "is_new_entrant": false,
+      "overall_rank": 100513,
+      "event_rank": 5728844,
+      "event_percentile": 50.3,
+      "overall_percentile": 0.88,
+      "points_per_starter": 4.3,
+      "vs_global_average": -1,
+      "form_last_5": 52.8,
+      "bench_points_season": 96,
+      "hit_cost_season": 0,
+      "chips_remaining": [
+        "3xc"
+      ],
+      "chips_played_season": [
+        {
+          "name": "bboost",
+          "event": 1
+        },
+        {
+          "name": "freehit",
+          "event": 3
+        },
+        {
+          "name": "wildcard",
+          "event": 4
+        }
+      ],
+      "team_value": 104.1,
+      "bank": 0.4,
+      "bench_points": 8,
+      "bench_players": [
+        {
+          "name": "Alex Palmer",
+          "club": "Ipswich Town",
+          "points": 0,
+          "element_id": 301
+        },
+        {
+          "name": "Morgan Rogers",
+          "club": "Chelsea",
+          "points": 3,
+          "element_id": 40
+        },
+        {
+          "name": "Riccardo Calafiori",
+          "club": "Arsenal",
+          "points": 2,
+          "element_id": 8
+        },
+        {
+          "name": "Ezri Konsa Ngoyo",
+          "club": "Arsenal",
+          "points": 3,
+          "element_id": 31
+        }
+      ],
+      "chip_played": null,
+      "captain": {
+        "name": "Harvey Barnes",
+        "club": "Newcastle",
+        "points": 4,
+        "element_id": 453,
+        "did_not_play": false
+      },
+      "vice_captain": {
+        "name": "Marcus Tavernier",
+        "club": "Bournemouth",
+        "points": 2,
+        "element_id": 68
+      },
+      "squad": [
+        {
+          "element_id": 109,
+          "name": "Bart Verbruggen",
+          "club": "Brighton",
+          "position": 1,
+          "points": 9,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 4,
+          "name": "Gabriel dos Santos Magalhães",
+          "club": "Arsenal",
+          "position": 2,
+          "points": 10,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 112,
+          "name": "Jan Paul van Hecke",
+          "club": "Spurs",
+          "position": 3,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 115,
+          "name": "Maxim De Cuyper",
+          "club": "Brighton",
+          "position": 4,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 453,
+          "name": "Harvey Barnes",
+          "club": "Newcastle",
+          "position": 5,
+          "points": 2,
+          "is_captain": true,
+          "multiplier": 2
+        },
+        {
+          "element_id": 68,
+          "name": "Marcus Tavernier",
+          "club": "Bournemouth",
+          "position": 6,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 366,
+          "name": "Florian Wirtz",
+          "club": "Liverpool",
+          "position": 7,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 124,
+          "name": "Pascal Groß",
+          "club": "Brighton",
+          "position": 8,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 166,
+          "name": "Nicolas Jackson",
+          "club": "Aston Villa",
+          "position": 9,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 79,
+          "name": "Francisco Evanilson de Lima Barbosa",
+          "club": "Bournemouth",
+          "position": 10,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 411,
+          "name": "Erling Haaland",
+          "club": "Man City",
+          "position": 11,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 301,
+          "name": "Alex Palmer",
+          "club": "Ipswich Town",
+          "position": 12,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 40,
+          "name": "Morgan Rogers",
+          "club": "Chelsea",
+          "position": 13,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 8,
+          "name": "Riccardo Calafiori",
+          "club": "Arsenal",
+          "position": 14,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 31,
+          "name": "Ezri Konsa Ngoyo",
+          "club": "Arsenal",
+          "position": 15,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 0
+        }
+      ],
+      "transfers": [
+        {
+          "player_in": "Harvey Barnes",
+          "player_in_club": "Newcastle",
+          "player_out": "Regan Slater",
+          "player_out_club": "Hull City",
+          "player_in_points": 2,
+          "player_out_points": 3
+        },
+        {
+          "player_in": "Gabriel dos Santos Magalhães",
+          "player_in_club": "Arsenal",
+          "player_out": "John Egan",
+          "player_out_club": "Hull City",
+          "player_in_points": 10,
+          "player_out_points": 8
+        }
+      ],
+      "transfer_cost": 0,
+      "transfers_made": 2
+    },
+    {
+      "entry_id": 1067242,
+      "team_name": "Ctrl Alt De Ligt",
+      "manager_name": "Edvind Buberg",
+      "player_first_name": "Edvind",
+      "event_total": 54,
+      "net_points": 54,
+      "total_points": 844,
+      "league_rank": 2,
+      "league_rank_previous": 3,
+      "league_rank_change": 1,
+      "is_new_entrant": false,
+      "overall_rank": 693889,
+      "event_rank": 3206951,
+      "event_percentile": 28.2,
+      "overall_percentile": 6.1,
+      "points_per_starter": 4.9,
+      "vs_global_average": 6,
+      "form_last_5": 54.2,
+      "bench_points_season": 68,
+      "hit_cost_season": 0,
+      "chips_remaining": [],
+      "chips_played_season": [
+        {
+          "name": "3xc",
+          "event": 3
+        },
+        {
+          "name": "freehit",
+          "event": 8
+        },
+        {
+          "name": "wildcard",
+          "event": 11
+        },
+        {
+          "name": "bboost",
+          "event": 12
+        }
+      ],
+      "team_value": 103.5,
+      "bank": 0.7,
+      "bench_points": 10,
+      "bench_players": [
+        {
+          "name": "Antonín Kinský",
+          "club": "Spurs",
+          "points": 3,
+          "element_id": 496
+        },
+        {
+          "name": "John McGinn",
+          "club": "Aston Villa",
+          "points": 2,
+          "element_id": 45
+        },
+        {
+          "name": "Morgan Rogers",
+          "club": "Chelsea",
+          "points": 3,
+          "element_id": 40
+        },
+        {
+          "name": "Jan Paul van Hecke",
+          "club": "Spurs",
+          "points": 2,
+          "element_id": 112
+        }
+      ],
+      "chip_played": null,
+      "captain": {
+        "name": "Harvey Barnes",
+        "club": "Newcastle",
+        "points": 4,
+        "element_id": 453,
+        "did_not_play": false
+      },
+      "vice_captain": {
+        "name": "Gabriel dos Santos Magalhães",
+        "club": "Arsenal",
+        "points": 10,
+        "element_id": 4
+      },
+      "squad": [
+        {
+          "element_id": 109,
+          "name": "Bart Verbruggen",
+          "club": "Brighton",
+          "position": 1,
+          "points": 9,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 4,
+          "name": "Gabriel dos Santos Magalhães",
+          "club": "Arsenal",
+          "position": 2,
+          "points": 10,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 334,
+          "name": "Tarik Muharemović",
+          "club": "Leeds",
+          "position": 3,
+          "points": 4,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 8,
+          "name": "Riccardo Calafiori",
+          "club": "Arsenal",
+          "position": 4,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 115,
+          "name": "Maxim De Cuyper",
+          "club": "Brighton",
+          "position": 5,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 453,
+          "name": "Harvey Barnes",
+          "club": "Newcastle",
+          "position": 6,
+          "points": 2,
+          "is_captain": true,
+          "multiplier": 2
+        },
+        {
+          "element_id": 68,
+          "name": "Marcus Tavernier",
+          "club": "Bournemouth",
+          "position": 7,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 366,
+          "name": "Florian Wirtz",
+          "club": "Liverpool",
+          "position": 8,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 249,
+          "name": "Thierno Barry",
+          "club": "Everton",
+          "position": 9,
+          "points": 8,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 166,
+          "name": "Nicolas Jackson",
+          "club": "Aston Villa",
+          "position": 10,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 411,
+          "name": "Erling Haaland",
+          "club": "Man City",
+          "position": 11,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 496,
+          "name": "Antonín Kinský",
+          "club": "Spurs",
+          "position": 12,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 45,
+          "name": "John McGinn",
+          "club": "Aston Villa",
+          "position": 13,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 40,
+          "name": "Morgan Rogers",
+          "club": "Chelsea",
+          "position": 14,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 112,
+          "name": "Jan Paul van Hecke",
+          "club": "Spurs",
+          "position": 15,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 0
+        }
+      ],
+      "transfers": [],
+      "transfer_cost": 0,
+      "transfers_made": 0
+    },
+    {
+      "entry_id": 7826983,
+      "team_name": "Gluggen maskinlag",
+      "manager_name": "Markus Pettersen",
+      "player_first_name": "Markus",
+      "event_total": 40,
+      "net_points": 40,
+      "total_points": 831,
+      "league_rank": 3,
+      "league_rank_previous": 2,
+      "league_rank_change": -1,
+      "is_new_entrant": false,
+      "overall_rank": 999255,
+      "event_rank": 8317978,
+      "event_percentile": 73.0,
+      "overall_percentile": 8.8,
+      "points_per_starter": 3.6,
+      "vs_global_average": -8,
+      "form_last_5": 48.8,
+      "bench_points_season": 127,
+      "hit_cost_season": 0,
+      "chips_remaining": [
+        "freehit"
+      ],
+      "chips_played_season": [
+        {
+          "name": "3xc",
+          "event": 3
+        },
+        {
+          "name": "wildcard",
+          "event": 8
+        },
+        {
+          "name": "bboost",
+          "event": 12
+        }
+      ],
+      "team_value": 102.3,
+      "bank": 0.9,
+      "bench_points": 15,
+      "bench_players": [
+        {
+          "name": "Carl Rushworth",
+          "club": "Coventry City",
+          "points": 3,
+          "element_id": 110
+        },
+        {
+          "name": "Pascal Groß",
+          "club": "Brighton",
+          "points": 3,
+          "element_id": 124
+        },
+        {
+          "name": "Bobby Thomas",
+          "club": "Coventry City",
+          "points": 1,
+          "element_id": 173
+        },
+        {
+          "name": "Luke O'Nien",
+          "club": "Sunderland",
+          "points": 8,
+          "element_id": 539
+        }
+      ],
+      "chip_played": null,
+      "captain": {
+        "name": "Florian Wirtz",
+        "club": "Liverpool",
+        "points": 4,
+        "element_id": 366,
+        "did_not_play": false
+      },
+      "vice_captain": {
+        "name": "Erling Haaland",
+        "club": "Man City",
+        "points": 6,
+        "element_id": 411
+      },
+      "squad": [
+        {
+          "element_id": 109,
+          "name": "Bart Verbruggen",
+          "club": "Brighton",
+          "position": 1,
+          "points": 9,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 31,
+          "name": "Ezri Konsa Ngoyo",
+          "club": "Arsenal",
+          "position": 2,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 8,
+          "name": "Riccardo Calafiori",
+          "club": "Arsenal",
+          "position": 3,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 115,
+          "name": "Maxim De Cuyper",
+          "club": "Brighton",
+          "position": 4,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 40,
+          "name": "Morgan Rogers",
+          "club": "Chelsea",
+          "position": 5,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 453,
+          "name": "Harvey Barnes",
+          "club": "Newcastle",
+          "position": 6,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 366,
+          "name": "Florian Wirtz",
+          "club": "Liverpool",
+          "position": 7,
+          "points": 2,
+          "is_captain": true,
+          "multiplier": 2
+        },
+        {
+          "element_id": 68,
+          "name": "Marcus Tavernier",
+          "club": "Bournemouth",
+          "position": 8,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 379,
+          "name": "Alexander Isak",
+          "club": "Liverpool",
+          "position": 9,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 411,
+          "name": "Erling Haaland",
+          "club": "Man City",
+          "position": 10,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 166,
+          "name": "Nicolas Jackson",
+          "club": "Aston Villa",
+          "position": 11,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 110,
+          "name": "Carl Rushworth",
+          "club": "Coventry City",
+          "position": 12,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 124,
+          "name": "Pascal Groß",
+          "club": "Brighton",
+          "position": 13,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 173,
+          "name": "Bobby Thomas",
+          "club": "Coventry City",
+          "position": 14,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 539,
+          "name": "Luke O'Nien",
+          "club": "Sunderland",
+          "position": 15,
+          "points": 8,
+          "is_captain": false,
+          "multiplier": 0
+        }
+      ],
+      "transfers": [
+        {
+          "player_in": "Harvey Barnes",
+          "player_in_club": "Newcastle",
+          "player_out": "Pedro Lomba Neto",
+          "player_out_club": "Chelsea",
+          "player_in_points": 2,
+          "player_out_points": 7
+        }
+      ],
+      "transfer_cost": 0,
+      "transfers_made": 1
+    },
+    {
+      "entry_id": 2024193,
+      "team_name": "Back2back",
+      "manager_name": "Anders Morken",
+      "player_first_name": "Anders",
+      "event_total": 41,
+      "net_points": 41,
+      "total_points": 794,
+      "league_rank": 4,
+      "league_rank_previous": 4,
+      "league_rank_change": 0,
+      "is_new_entrant": false,
+      "overall_rank": 2210954,
+      "event_rank": 7963092,
+      "event_percentile": 69.9,
+      "overall_percentile": 19.4,
+      "points_per_starter": 3.7,
+      "vs_global_average": -7,
+      "form_last_5": 43.6,
+      "bench_points_season": 152,
+      "hit_cost_season": 0,
+      "chips_remaining": [
+        "bboost"
+      ],
+      "chips_played_season": [
+        {
+          "name": "wildcard",
+          "event": 4
+        },
+        {
+          "name": "freehit",
+          "event": 8
+        },
+        {
+          "name": "3xc",
+          "event": 12
+        }
+      ],
+      "team_value": 102.4,
+      "bank": 2.1,
+      "bench_points": 16,
+      "bench_players": [
+        {
+          "name": "Emiliano Martínez Romero",
+          "club": "Chelsea",
+          "points": 5,
+          "element_id": 28
+        },
+        {
+          "name": "Mohammed Kudus",
+          "club": "Spurs",
+          "points": 10,
+          "element_id": 512
+        },
+        {
+          "name": "Tyrick Mitchell",
+          "club": "Crystal Palace",
+          "points": 0,
+          "element_id": 204
+        },
+        {
+          "name": "Leif Davis",
+          "club": "Ipswich Town",
+          "points": 1,
+          "element_id": 305
+        }
+      ],
+      "chip_played": null,
+      "captain": {
+        "name": "Francisco Evanilson de Lima Barbosa",
+        "club": "Bournemouth",
+        "points": 4,
+        "element_id": 79,
+        "did_not_play": false
+      },
+      "vice_captain": {
+        "name": "António João Pereira de Albuquerque Tavares da Silva",
+        "club": "Bournemouth",
+        "points": 1,
+        "element_id": 566
+      },
+      "squad": [
+        {
+          "element_id": 109,
+          "name": "Bart Verbruggen",
+          "club": "Brighton",
+          "position": 1,
+          "points": 9,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 8,
+          "name": "Riccardo Calafiori",
+          "club": "Arsenal",
+          "position": 2,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 566,
+          "name": "António João Pereira de Albuquerque Tavares da Silva",
+          "club": "Bournemouth",
+          "position": 3,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 115,
+          "name": "Maxim De Cuyper",
+          "club": "Brighton",
+          "position": 4,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 154,
+          "name": "Cole Palmer",
+          "club": "Chelsea",
+          "position": 5,
+          "points": 5,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 124,
+          "name": "Pascal Groß",
+          "club": "Brighton",
+          "position": 6,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 68,
+          "name": "Marcus Tavernier",
+          "club": "Bournemouth",
+          "position": 7,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 15,
+          "name": "Martin Ødegaard",
+          "club": "Arsenal",
+          "position": 8,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 411,
+          "name": "Erling Haaland",
+          "club": "Man City",
+          "position": 9,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 166,
+          "name": "Nicolas Jackson",
+          "club": "Aston Villa",
+          "position": 10,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 79,
+          "name": "Francisco Evanilson de Lima Barbosa",
+          "club": "Bournemouth",
+          "position": 11,
+          "points": 2,
+          "is_captain": true,
+          "multiplier": 2
+        },
+        {
+          "element_id": 28,
+          "name": "Emiliano Martínez Romero",
+          "club": "Chelsea",
+          "position": 12,
+          "points": 5,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 512,
+          "name": "Mohammed Kudus",
+          "club": "Spurs",
+          "position": 13,
+          "points": 10,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 204,
+          "name": "Tyrick Mitchell",
+          "club": "Crystal Palace",
+          "position": 14,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 305,
+          "name": "Leif Davis",
+          "club": "Ipswich Town",
+          "position": 15,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 0
+        }
+      ],
+      "transfers": [
+        {
+          "player_in": "António João Pereira de Albuquerque Tavares da Silva",
+          "player_in_club": "Bournemouth",
+          "player_out": "Rúben dos Santos Gato Alves Dias",
+          "player_out_club": "Man City",
+          "player_in_points": 1,
+          "player_out_points": 4
+        }
+      ],
+      "transfer_cost": 0,
+      "transfers_made": 1
+    },
+    {
+      "entry_id": 6376854,
+      "team_name": "Odas Dreamteam",
+      "manager_name": "Oda Myhre",
+      "player_first_name": "Oda",
+      "event_total": 40,
+      "net_points": 40,
+      "total_points": 789,
+      "league_rank": 5,
+      "league_rank_previous": 5,
+      "league_rank_change": 0,
+      "is_new_entrant": false,
+      "overall_rank": 2408439,
+      "event_rank": 8075678,
+      "event_percentile": 70.9,
+      "overall_percentile": 21.1,
+      "points_per_starter": 3.6,
+      "vs_global_average": -8,
+      "form_last_5": 50.2,
+      "bench_points_season": 34,
+      "hit_cost_season": 0,
+      "chips_remaining": [
+        "wildcard",
+        "freehit",
+        "bboost"
+      ],
+      "chips_played_season": [
+        {
+          "name": "3xc",
+          "event": 3
+        }
+      ],
+      "team_value": 99.7,
+      "bank": 4.4,
+      "bench_points": 0,
+      "bench_players": [
+        {
+          "name": "Jason Steele",
+          "club": "Brighton",
+          "points": 0,
+          "element_id": 111
+        },
+        {
+          "name": "João Pedro Junqueira de Jesus",
+          "club": "Chelsea",
+          "points": 0,
+          "element_id": 165
+        },
+        {
+          "name": "Jonah Kusi-Asare",
+          "club": "Fulham",
+          "points": 0,
+          "element_id": 272
+        },
+        {
+          "name": "Ola Aina",
+          "club": "Nott'm Forest",
+          "points": 0,
+          "element_id": 473
+        }
+      ],
+      "chip_played": null,
+      "captain": {
+        "name": "Erling Haaland",
+        "club": "Man City",
+        "points": 12,
+        "element_id": 411,
+        "did_not_play": false
+      },
+      "vice_captain": {
+        "name": "Martin Ødegaard",
+        "club": "Arsenal",
+        "points": 2,
+        "element_id": 15
+      },
+      "squad": [
+        {
+          "element_id": 109,
+          "name": "Bart Verbruggen",
+          "club": "Brighton",
+          "position": 1,
+          "points": 9,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 112,
+          "name": "Jan Paul van Hecke",
+          "club": "Spurs",
+          "position": 2,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 87,
+          "name": "Kristoffer Ajer",
+          "club": "Brentford",
+          "position": 3,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 8,
+          "name": "Riccardo Calafiori",
+          "club": "Arsenal",
+          "position": 4,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 388,
+          "name": "Marc Guéhi",
+          "club": "Man City",
+          "position": 5,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 15,
+          "name": "Martin Ødegaard",
+          "club": "Arsenal",
+          "position": 6,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 124,
+          "name": "Pascal Groß",
+          "club": "Brighton",
+          "position": 7,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 40,
+          "name": "Morgan Rogers",
+          "club": "Chelsea",
+          "position": 8,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 237,
+          "name": "Iliman Ndiaye",
+          "club": "Man City",
+          "position": 9,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 368,
+          "name": "Dominik Szoboszlai",
+          "club": "Liverpool",
+          "position": 10,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 411,
+          "name": "Erling Haaland",
+          "club": "Man City",
+          "position": 11,
+          "points": 6,
+          "is_captain": true,
+          "multiplier": 2
+        },
+        {
+          "element_id": 111,
+          "name": "Jason Steele",
+          "club": "Brighton",
+          "position": 12,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 165,
+          "name": "João Pedro Junqueira de Jesus",
+          "club": "Chelsea",
+          "position": 13,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 272,
+          "name": "Jonah Kusi-Asare",
+          "club": "Fulham",
+          "position": 14,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 473,
+          "name": "Ola Aina",
+          "club": "Nott'm Forest",
+          "position": 15,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        }
+      ],
+      "transfers": [],
+      "transfer_cost": 0,
+      "transfers_made": 0
+    },
+    {
+      "entry_id": 3017925,
+      "team_name": "YVIL",
+      "manager_name": "Camilla Moen",
+      "player_first_name": "Camilla",
+      "event_total": 74,
+      "net_points": 74,
+      "total_points": 785,
+      "league_rank": 6,
+      "league_rank_previous": 8,
+      "league_rank_change": 2,
+      "is_new_entrant": false,
+      "overall_rank": 2587478,
+      "event_rank": 343269,
+      "event_percentile": 3.0,
+      "overall_percentile": 22.7,
+      "points_per_starter": 6.7,
+      "vs_global_average": 26,
+      "form_last_5": 61.6,
+      "bench_points_season": 118,
+      "hit_cost_season": 0,
+      "chips_remaining": [
+        "3xc"
+      ],
+      "chips_played_season": [
+        {
+          "name": "wildcard",
+          "event": 3
+        },
+        {
+          "name": "freehit",
+          "event": 8
+        },
+        {
+          "name": "bboost",
+          "event": 12
+        }
+      ],
+      "team_value": 102.1,
+      "bank": 0.2,
+      "bench_points": 12,
+      "bench_players": [
+        {
+          "name": "Gianluigi Donnarumma",
+          "club": "Man City",
+          "points": 3,
+          "element_id": 384
+        },
+        {
+          "name": "Virgil van Dijk",
+          "club": "Liverpool",
+          "points": 1,
+          "element_id": 356
+        },
+        {
+          "name": "Bobby Thomas",
+          "club": "Coventry City",
+          "points": 1,
+          "element_id": 173
+        },
+        {
+          "name": "Mohamed Belloumi",
+          "club": "Hull City",
+          "points": 7,
+          "element_id": 286
+        }
+      ],
+      "chip_played": null,
+      "captain": {
+        "name": "Dominic Calvert-Lewin",
+        "club": "Leeds",
+        "points": 26,
+        "element_id": 346,
+        "did_not_play": false
+      },
+      "vice_captain": {
+        "name": "Francisco Evanilson de Lima Barbosa",
+        "club": "Bournemouth",
+        "points": 2,
+        "element_id": 79
+      },
+      "squad": [
+        {
+          "element_id": 109,
+          "name": "Bart Verbruggen",
+          "club": "Brighton",
+          "position": 1,
+          "points": 9,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 60,
+          "name": "James Hill",
+          "club": "Bournemouth",
+          "position": 2,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 332,
+          "name": "James Justin",
+          "club": "Leeds",
+          "position": 3,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 115,
+          "name": "Maxim De Cuyper",
+          "club": "Brighton",
+          "position": 4,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 68,
+          "name": "Marcus Tavernier",
+          "club": "Bournemouth",
+          "position": 5,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 124,
+          "name": "Pascal Groß",
+          "club": "Brighton",
+          "position": 6,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 453,
+          "name": "Harvey Barnes",
+          "club": "Newcastle",
+          "position": 7,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 426,
+          "name": "Bruno Borges Fernandes",
+          "club": "Man Utd",
+          "position": 8,
+          "points": 16,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 411,
+          "name": "Erling Haaland",
+          "club": "Man City",
+          "position": 9,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 79,
+          "name": "Francisco Evanilson de Lima Barbosa",
+          "club": "Bournemouth",
+          "position": 10,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 346,
+          "name": "Dominic Calvert-Lewin",
+          "club": "Leeds",
+          "position": 11,
+          "points": 13,
+          "is_captain": true,
+          "multiplier": 2
+        },
+        {
+          "element_id": 384,
+          "name": "Gianluigi Donnarumma",
+          "club": "Man City",
+          "position": 12,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 356,
+          "name": "Virgil van Dijk",
+          "club": "Liverpool",
+          "position": 13,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 173,
+          "name": "Bobby Thomas",
+          "club": "Coventry City",
+          "position": 14,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 286,
+          "name": "Mohamed Belloumi",
+          "club": "Hull City",
+          "position": 15,
+          "points": 7,
+          "is_captain": false,
+          "multiplier": 0
+        }
+      ],
+      "transfers": [
+        {
+          "player_in": "Marcus Tavernier",
+          "player_in_club": "Bournemouth",
+          "player_out": "Martin Ødegaard",
+          "player_out_club": "Arsenal",
+          "player_in_points": 2,
+          "player_out_points": 2
+        },
+        {
+          "player_in": "Harvey Barnes",
+          "player_in_club": "Newcastle",
+          "player_out": "Kiernan Dewsbury-Hall",
+          "player_out_club": "Everton",
+          "player_in_points": 2,
+          "player_out_points": 10
+        }
+      ],
+      "transfer_cost": 0,
+      "transfers_made": 2
+    },
+    {
+      "entry_id": 6133991,
+      "team_name": "FK Straumen",
+      "manager_name": "Vidar Fjær",
+      "player_first_name": "Vidar",
+      "event_total": 43,
+      "net_points": 43,
+      "total_points": 781,
+      "league_rank": 7,
+      "league_rank_previous": 7,
+      "league_rank_change": 0,
+      "is_new_entrant": false,
+      "overall_rank": 2753982,
+      "event_rank": 6941308,
+      "event_percentile": 60.9,
+      "overall_percentile": 24.2,
+      "points_per_starter": 3.9,
+      "vs_global_average": -5,
+      "form_last_5": 46.6,
+      "bench_points_season": 101,
+      "hit_cost_season": 0,
+      "chips_remaining": [
+        "bboost"
+      ],
+      "chips_played_season": [
+        {
+          "name": "freehit",
+          "event": 3
+        },
+        {
+          "name": "wildcard",
+          "event": 6
+        },
+        {
+          "name": "3xc",
+          "event": 12
+        }
+      ],
+      "team_value": 100.7,
+      "bank": 0.0,
+      "bench_points": 5,
+      "bench_players": [
+        {
+          "name": "Martin Dubravka",
+          "club": "Spurs",
+          "points": 0,
+          "element_id": 497
+        },
+        {
+          "name": "Justin Kluivert",
+          "club": "Bournemouth",
+          "points": 2,
+          "element_id": 70
+        },
+        {
+          "name": "Bryan Mbeumo",
+          "club": "Man Utd",
+          "points": 2,
+          "element_id": 427
+        },
+        {
+          "name": "Jacob Greaves",
+          "club": "Ipswich Town",
+          "points": 1,
+          "element_id": 306
+        }
+      ],
+      "chip_played": null,
+      "captain": {
+        "name": "Alexander Isak",
+        "club": "Liverpool",
+        "points": 4,
+        "element_id": 379,
+        "did_not_play": false
+      },
+      "vice_captain": {
+        "name": "Martin Ødegaard",
+        "club": "Arsenal",
+        "points": 2,
+        "element_id": 15
+      },
+      "squad": [
+        {
+          "element_id": 109,
+          "name": "Bart Verbruggen",
+          "club": "Brighton",
+          "position": 1,
+          "points": 9,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 4,
+          "name": "Gabriel dos Santos Magalhães",
+          "club": "Arsenal",
+          "position": 2,
+          "points": 10,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 87,
+          "name": "Kristoffer Ajer",
+          "club": "Brentford",
+          "position": 3,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 8,
+          "name": "Riccardo Calafiori",
+          "club": "Arsenal",
+          "position": 4,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 449,
+          "name": "Lewis Hall",
+          "club": "Newcastle",
+          "position": 5,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 15,
+          "name": "Martin Ødegaard",
+          "club": "Arsenal",
+          "position": 6,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 68,
+          "name": "Marcus Tavernier",
+          "club": "Bournemouth",
+          "position": 7,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 127,
+          "name": "Diego Gómez Amarilla",
+          "club": "Brighton",
+          "position": 8,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 166,
+          "name": "Nicolas Jackson",
+          "club": "Aston Villa",
+          "position": 9,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 411,
+          "name": "Erling Haaland",
+          "club": "Man City",
+          "position": 10,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 379,
+          "name": "Alexander Isak",
+          "club": "Liverpool",
+          "position": 11,
+          "points": 2,
+          "is_captain": true,
+          "multiplier": 2
+        },
+        {
+          "element_id": 497,
+          "name": "Martin Dubravka",
+          "club": "Spurs",
+          "position": 12,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 70,
+          "name": "Justin Kluivert",
+          "club": "Bournemouth",
+          "position": 13,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 427,
+          "name": "Bryan Mbeumo",
+          "club": "Man Utd",
+          "position": 14,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 306,
+          "name": "Jacob Greaves",
+          "club": "Ipswich Town",
+          "position": 15,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 0
+        }
+      ],
+      "transfers": [],
+      "transfer_cost": 0,
+      "transfers_made": 0
+    },
+    {
+      "entry_id": 5234374,
+      "team_name": "Aquabyters",
+      "manager_name": "amund strand",
+      "player_first_name": "amund",
+      "event_total": 40,
+      "net_points": 40,
+      "total_points": 780,
+      "league_rank": 8,
+      "league_rank_previous": 6,
+      "league_rank_change": -2,
+      "is_new_entrant": false,
+      "overall_rank": 2810805,
+      "event_rank": 8412297,
+      "event_percentile": 73.8,
+      "overall_percentile": 24.7,
+      "points_per_starter": 3.6,
+      "vs_global_average": -8,
+      "form_last_5": 50.2,
+      "bench_points_season": 135,
+      "hit_cost_season": 0,
+      "chips_remaining": [
+        "wildcard",
+        "bboost",
+        "3xc"
+      ],
+      "chips_played_season": [
+        {
+          "name": "freehit",
+          "event": 12
+        }
+      ],
+      "team_value": 102.1,
+      "bank": 0.5,
+      "bench_points": 22,
+      "bench_players": [
+        {
+          "name": "Martin Dubravka",
+          "club": "Spurs",
+          "points": 0,
+          "element_id": 497
+        },
+        {
+          "name": "Thierno Barry",
+          "club": "Everton",
+          "points": 8,
+          "element_id": 249
+        },
+        {
+          "name": "Rúben dos Santos Gato Alves Dias",
+          "club": "Man City",
+          "points": 4,
+          "element_id": 390
+        },
+        {
+          "name": "Kiernan Dewsbury-Hall",
+          "club": "Everton",
+          "points": 10,
+          "element_id": 236
+        }
+      ],
+      "chip_played": null,
+      "captain": {
+        "name": "Alexander Isak",
+        "club": "Liverpool",
+        "points": 4,
+        "element_id": 379,
+        "did_not_play": false
+      },
+      "vice_captain": {
+        "name": "Erling Haaland",
+        "club": "Man City",
+        "points": 6,
+        "element_id": 411
+      },
+      "squad": [
+        {
+          "element_id": 109,
+          "name": "Bart Verbruggen",
+          "club": "Brighton",
+          "position": 1,
+          "points": 9,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 566,
+          "name": "António João Pereira de Albuquerque Tavares da Silva",
+          "club": "Bournemouth",
+          "position": 2,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 334,
+          "name": "Tarik Muharemović",
+          "club": "Leeds",
+          "position": 3,
+          "points": 4,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 115,
+          "name": "Maxim De Cuyper",
+          "club": "Brighton",
+          "position": 4,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 362,
+          "name": "Jeremy Jacquet",
+          "club": "Liverpool",
+          "position": 5,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 15,
+          "name": "Martin Ødegaard",
+          "club": "Arsenal",
+          "position": 6,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 366,
+          "name": "Florian Wirtz",
+          "club": "Liverpool",
+          "position": 7,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 124,
+          "name": "Pascal Groß",
+          "club": "Brighton",
+          "position": 8,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 427,
+          "name": "Bryan Mbeumo",
+          "club": "Man Utd",
+          "position": 9,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 379,
+          "name": "Alexander Isak",
+          "club": "Liverpool",
+          "position": 10,
+          "points": 2,
+          "is_captain": true,
+          "multiplier": 2
+        },
+        {
+          "element_id": 411,
+          "name": "Erling Haaland",
+          "club": "Man City",
+          "position": 11,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 497,
+          "name": "Martin Dubravka",
+          "club": "Spurs",
+          "position": 12,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 249,
+          "name": "Thierno Barry",
+          "club": "Everton",
+          "position": 13,
+          "points": 8,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 390,
+          "name": "Rúben dos Santos Gato Alves Dias",
+          "club": "Man City",
+          "position": 14,
+          "points": 4,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 236,
+          "name": "Kiernan Dewsbury-Hall",
+          "club": "Everton",
+          "position": 15,
+          "points": 10,
+          "is_captain": false,
+          "multiplier": 0
+        }
+      ],
+      "transfers": [
+        {
+          "player_in": "Florian Wirtz",
+          "player_in_club": "Liverpool",
+          "player_out": "Rayan Cherki",
+          "player_out_club": "Man City",
+          "player_in_points": 2,
+          "player_out_points": 1
+        },
+        {
+          "player_in": "António João Pereira de Albuquerque Tavares da Silva",
+          "player_in_club": "Bournemouth",
+          "player_out": "Jan Paul van Hecke",
+          "player_out_club": "Spurs",
+          "player_in_points": 1,
+          "player_out_points": 2
+        },
+        {
+          "player_in": "Tarik Muharemović",
+          "player_in_club": "Leeds",
+          "player_out": "Riccardo Calafiori",
+          "player_out_club": "Arsenal",
+          "player_in_points": 4,
+          "player_out_points": 2
+        }
+      ],
+      "transfer_cost": 0,
+      "transfers_made": 3
+    },
+    {
+      "entry_id": 5253479,
+      "team_name": "Dragen BK",
+      "manager_name": "Eirin Ottesen",
+      "player_first_name": "Eirin",
+      "event_total": 64,
+      "net_points": 64,
+      "total_points": 757,
+      "league_rank": 9,
+      "league_rank_previous": 9,
+      "league_rank_change": 0,
+      "is_new_entrant": false,
+      "overall_rank": 3852359,
+      "event_rank": 1160849,
+      "event_percentile": 10.2,
+      "overall_percentile": 33.8,
+      "points_per_starter": 5.8,
+      "vs_global_average": 16,
+      "form_last_5": 48.0,
+      "bench_points_season": 11,
+      "hit_cost_season": 0,
+      "chips_remaining": [
+        "wildcard",
+        "bboost",
+        "3xc"
+      ],
+      "chips_played_season": [
+        {
+          "name": "freehit",
+          "event": 4
+        }
+      ],
+      "team_value": 99.4,
+      "bank": 0.2,
+      "bench_points": 0,
+      "bench_players": [
+        {
+          "name": "Martin Dubravka",
+          "club": "Spurs",
+          "points": 0,
+          "element_id": 497
+        },
+        {
+          "name": "João Pedro Junqueira de Jesus",
+          "club": "Chelsea",
+          "points": 0,
+          "element_id": 165
+        },
+        {
+          "name": "Will Hughes",
+          "club": "Crystal Palace",
+          "points": 0,
+          "element_id": 212
+        },
+        {
+          "name": "Jonah Kusi-Asare",
+          "club": "Fulham",
+          "points": 0,
+          "element_id": 272
+        }
+      ],
+      "chip_played": null,
+      "captain": {
+        "name": "Erling Haaland",
+        "club": "Man City",
+        "points": 12,
+        "element_id": 411,
+        "did_not_play": false
+      },
+      "vice_captain": {
+        "name": "Bruno Borges Fernandes",
+        "club": "Man Utd",
+        "points": 16,
+        "element_id": 426
+      },
+      "squad": [
+        {
+          "element_id": 109,
+          "name": "Bart Verbruggen",
+          "club": "Brighton",
+          "position": 1,
+          "points": 9,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 4,
+          "name": "Gabriel dos Santos Magalhães",
+          "club": "Arsenal",
+          "position": 2,
+          "points": 10,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 115,
+          "name": "Maxim De Cuyper",
+          "club": "Brighton",
+          "position": 3,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 449,
+          "name": "Lewis Hall",
+          "club": "Newcastle",
+          "position": 4,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 176,
+          "name": "Jay Dasilva",
+          "club": "Coventry City",
+          "position": 5,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 259,
+          "name": "Issa Diop",
+          "club": "Ipswich Town",
+          "position": 6,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 426,
+          "name": "Bruno Borges Fernandes",
+          "club": "Man Utd",
+          "position": 7,
+          "points": 16,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 427,
+          "name": "Bryan Mbeumo",
+          "club": "Man Utd",
+          "position": 8,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 15,
+          "name": "Martin Ødegaard",
+          "club": "Arsenal",
+          "position": 9,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 124,
+          "name": "Pascal Groß",
+          "club": "Brighton",
+          "position": 10,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 411,
+          "name": "Erling Haaland",
+          "club": "Man City",
+          "position": 11,
+          "points": 6,
+          "is_captain": true,
+          "multiplier": 2
+        },
+        {
+          "element_id": 497,
+          "name": "Martin Dubravka",
+          "club": "Spurs",
+          "position": 12,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 165,
+          "name": "João Pedro Junqueira de Jesus",
+          "club": "Chelsea",
+          "position": 13,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 212,
+          "name": "Will Hughes",
+          "club": "Crystal Palace",
+          "position": 14,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 272,
+          "name": "Jonah Kusi-Asare",
+          "club": "Fulham",
+          "position": 15,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        }
+      ],
+      "transfers": [],
+      "transfer_cost": 0,
+      "transfers_made": 0
+    },
+    {
+      "entry_id": 8722163,
+      "team_name": "Tafatt il",
+      "manager_name": "Hedda Wahl-Ovesen",
+      "player_first_name": "Hedda",
+      "event_total": 61,
+      "net_points": 61,
+      "total_points": 750,
+      "league_rank": 10,
+      "league_rank_previous": 11,
+      "league_rank_change": 1,
+      "is_new_entrant": false,
+      "overall_rank": 4207108,
+      "event_rank": 1804314,
+      "event_percentile": 15.8,
+      "overall_percentile": 36.9,
+      "points_per_starter": 5.5,
+      "vs_global_average": 13,
+      "form_last_5": 52.8,
+      "bench_points_season": 134,
+      "hit_cost_season": 0,
+      "chips_remaining": [
+        "freehit",
+        "3xc"
+      ],
+      "chips_played_season": [
+        {
+          "name": "wildcard",
+          "event": 7
+        },
+        {
+          "name": "bboost",
+          "event": 12
+        }
+      ],
+      "team_value": 101.6,
+      "bank": 0.3,
+      "bench_points": 17,
+      "bench_players": [
+        {
+          "name": "Konstantinos Tzolakis",
+          "club": "Hull City",
+          "points": 11,
+          "element_id": 572
+        },
+        {
+          "name": "Morgan Rogers",
+          "club": "Chelsea",
+          "points": 3,
+          "element_id": 40
+        },
+        {
+          "name": "James Hill",
+          "club": "Bournemouth",
+          "points": 1,
+          "element_id": 60
+        },
+        {
+          "name": "Jan Paul van Hecke",
+          "club": "Spurs",
+          "points": 2,
+          "element_id": 112
+        }
+      ],
+      "chip_played": null,
+      "captain": {
+        "name": "Dominic Calvert-Lewin",
+        "club": "Leeds",
+        "points": 26,
+        "element_id": 346,
+        "did_not_play": false
+      },
+      "vice_captain": {
+        "name": "Erling Haaland",
+        "club": "Man City",
+        "points": 6,
+        "element_id": 411
+      },
+      "squad": [
+        {
+          "element_id": 1,
+          "name": "David Raya Martín",
+          "club": "Arsenal",
+          "position": 1,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 115,
+          "name": "Maxim De Cuyper",
+          "club": "Brighton",
+          "position": 2,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 332,
+          "name": "James Justin",
+          "club": "Leeds",
+          "position": 3,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 330,
+          "name": "Jayden Bogle",
+          "club": "Leeds",
+          "position": 4,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 183,
+          "name": "Jack Rudoni",
+          "club": "Coventry City",
+          "position": 5,
+          "points": 8,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 124,
+          "name": "Pascal Groß",
+          "club": "Brighton",
+          "position": 6,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 453,
+          "name": "Harvey Barnes",
+          "club": "Newcastle",
+          "position": 7,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 68,
+          "name": "Marcus Tavernier",
+          "club": "Bournemouth",
+          "position": 8,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 346,
+          "name": "Dominic Calvert-Lewin",
+          "club": "Leeds",
+          "position": 9,
+          "points": 13,
+          "is_captain": true,
+          "multiplier": 2
+        },
+        {
+          "element_id": 379,
+          "name": "Alexander Isak",
+          "club": "Liverpool",
+          "position": 10,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 411,
+          "name": "Erling Haaland",
+          "club": "Man City",
+          "position": 11,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 572,
+          "name": "Konstantinos Tzolakis",
+          "club": "Hull City",
+          "position": 12,
+          "points": 11,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 40,
+          "name": "Morgan Rogers",
+          "club": "Chelsea",
+          "position": 13,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 60,
+          "name": "James Hill",
+          "club": "Bournemouth",
+          "position": 14,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 112,
+          "name": "Jan Paul van Hecke",
+          "club": "Spurs",
+          "position": 15,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 0
+        }
+      ],
+      "transfers": [
+        {
+          "player_in": "Harvey Barnes",
+          "player_in_club": "Newcastle",
+          "player_out": "Mohamed Belloumi",
+          "player_out_club": "Hull City",
+          "player_in_points": 2,
+          "player_out_points": 7
+        },
+        {
+          "player_in": "Jack Rudoni",
+          "player_in_club": "Coventry City",
+          "player_out": "Kevin Schade",
+          "player_out_club": "Brentford",
+          "player_in_points": 8,
+          "player_out_points": 1
+        },
+        {
+          "player_in": "James Hill",
+          "player_in_club": "Bournemouth",
+          "player_out": "Riccardo Calafiori",
+          "player_out_club": "Arsenal",
+          "player_in_points": 1,
+          "player_out_points": 2
+        }
+      ],
+      "transfer_cost": 0,
+      "transfers_made": 3
+    },
+    {
+      "entry_id": 6212672,
+      "team_name": "Salmageddon FC",
+      "manager_name": "Daniel Lauritzen",
+      "player_first_name": "Daniel",
+      "event_total": 60,
+      "net_points": 60,
+      "total_points": 728,
+      "league_rank": 11,
+      "league_rank_previous": 12,
+      "league_rank_change": 1,
+      "is_new_entrant": false,
+      "overall_rank": 5230901,
+      "event_rank": 1816143,
+      "event_percentile": 15.9,
+      "overall_percentile": 45.9,
+      "points_per_starter": 5.5,
+      "vs_global_average": 12,
+      "form_last_5": 49.0,
+      "bench_points_season": 95,
+      "hit_cost_season": 0,
+      "chips_remaining": [
+        "freehit",
+        "bboost"
+      ],
+      "chips_played_season": [
+        {
+          "name": "3xc",
+          "event": 1
+        },
+        {
+          "name": "wildcard",
+          "event": 8
+        }
+      ],
+      "team_value": 99.0,
+      "bank": 0.2,
+      "bench_points": 8,
+      "bench_players": [
+        {
+          "name": "Alex Palmer",
+          "club": "Ipswich Town",
+          "points": 0,
+          "element_id": 301
+        },
+        {
+          "name": "Gonzalo García",
+          "club": "Fulham",
+          "points": 0,
+          "element_id": 569
+        },
+        {
+          "name": "John Egan",
+          "club": "Hull City",
+          "points": 8,
+          "element_id": 277
+        },
+        {
+          "name": "João Pedro Junqueira de Jesus",
+          "club": "Chelsea",
+          "points": 0,
+          "element_id": 165
+        }
+      ],
+      "chip_played": null,
+      "captain": {
+        "name": "Erling Haaland",
+        "club": "Man City",
+        "points": 12,
+        "element_id": 411,
+        "did_not_play": false
+      },
+      "vice_captain": {
+        "name": "Martin Ødegaard",
+        "club": "Arsenal",
+        "points": 2,
+        "element_id": 15
+      },
+      "squad": [
+        {
+          "element_id": 109,
+          "name": "Bart Verbruggen",
+          "club": "Brighton",
+          "position": 1,
+          "points": 9,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 8,
+          "name": "Riccardo Calafiori",
+          "club": "Arsenal",
+          "position": 2,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 115,
+          "name": "Maxim De Cuyper",
+          "club": "Brighton",
+          "position": 3,
+          "points": 6,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 31,
+          "name": "Ezri Konsa Ngoyo",
+          "club": "Arsenal",
+          "position": 4,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 305,
+          "name": "Leif Davis",
+          "club": "Ipswich Town",
+          "position": 5,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 290,
+          "name": "Regan Slater",
+          "club": "Hull City",
+          "position": 6,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 426,
+          "name": "Bruno Borges Fernandes",
+          "club": "Man Utd",
+          "position": 7,
+          "points": 16,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 40,
+          "name": "Morgan Rogers",
+          "club": "Chelsea",
+          "position": 8,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 15,
+          "name": "Martin Ødegaard",
+          "club": "Arsenal",
+          "position": 9,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 124,
+          "name": "Pascal Groß",
+          "club": "Brighton",
+          "position": 10,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 411,
+          "name": "Erling Haaland",
+          "club": "Man City",
+          "position": 11,
+          "points": 6,
+          "is_captain": true,
+          "multiplier": 2
+        },
+        {
+          "element_id": 301,
+          "name": "Alex Palmer",
+          "club": "Ipswich Town",
+          "position": 12,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 569,
+          "name": "Gonzalo García",
+          "club": "Fulham",
+          "position": 13,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 277,
+          "name": "John Egan",
+          "club": "Hull City",
+          "position": 14,
+          "points": 8,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 165,
+          "name": "João Pedro Junqueira de Jesus",
+          "club": "Chelsea",
+          "position": 15,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        }
+      ],
+      "transfers": [],
+      "transfer_cost": 0,
+      "transfers_made": 0
+    },
+    {
+      "entry_id": 6378267,
+      "team_name": "Find the Salahution",
+      "manager_name": "Peder Eiden",
+      "player_first_name": "Peder",
+      "event_total": 28,
+      "net_points": 28,
+      "total_points": 721,
+      "league_rank": 12,
+      "league_rank_previous": 9,
+      "league_rank_change": -3,
+      "is_new_entrant": false,
+      "overall_rank": 5560431,
+      "event_rank": 11024932,
+      "event_percentile": 96.8,
+      "overall_percentile": 48.8,
+      "points_per_starter": 2.5,
+      "vs_global_average": -20,
+      "form_last_5": 40.4,
+      "bench_points_season": 89,
+      "hit_cost_season": 0,
+      "chips_remaining": [
+        "freehit",
+        "3xc"
+      ],
+      "chips_played_season": [
+        {
+          "name": "bboost",
+          "event": 4
+        },
+        {
+          "name": "wildcard",
+          "event": 12
+        }
+      ],
+      "team_value": 98.3,
+      "bank": 1.0,
+      "bench_points": 7,
+      "bench_players": [
+        {
+          "name": "James Trafford",
+          "club": "Leeds",
+          "points": 2,
+          "element_id": 385
+        },
+        {
+          "name": "Morgan Gibbs-White",
+          "club": "Nott'm Forest",
+          "points": 3,
+          "element_id": 480
+        },
+        {
+          "name": "Lewis Dunk",
+          "club": "Brighton",
+          "points": 0,
+          "element_id": 116
+        },
+        {
+          "name": "Riccardo Calafiori",
+          "club": "Arsenal",
+          "points": 2,
+          "element_id": 8
+        }
+      ],
+      "chip_played": null,
+      "captain": {
+        "name": "Alexander Isak",
+        "club": "Liverpool",
+        "points": 4,
+        "element_id": 379,
+        "did_not_play": false
+      },
+      "vice_captain": {
+        "name": "Rayan Cherki",
+        "club": "Man City",
+        "points": 1,
+        "element_id": 399
+      },
+      "squad": [
+        {
+          "element_id": 109,
+          "name": "Bart Verbruggen",
+          "club": "Brighton",
+          "position": 1,
+          "points": 9,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 356,
+          "name": "Virgil van Dijk",
+          "club": "Liverpool",
+          "position": 2,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 502,
+          "name": "Andrew Robertson",
+          "club": "Spurs",
+          "position": 3,
+          "points": 5,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 388,
+          "name": "Marc Guéhi",
+          "club": "Man City",
+          "position": 4,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 40,
+          "name": "Morgan Rogers",
+          "club": "Chelsea",
+          "position": 5,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 399,
+          "name": "Rayan Cherki",
+          "club": "Man City",
+          "position": 6,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 515,
+          "name": "James Maddison",
+          "club": "Spurs",
+          "position": 7,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 627,
+          "name": "Bradley Barcola",
+          "club": "Liverpool",
+          "position": 8,
+          "points": -2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 526,
+          "name": "Dominic Solanke-Mitchell",
+          "club": "Spurs",
+          "position": 9,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 379,
+          "name": "Alexander Isak",
+          "club": "Liverpool",
+          "position": 10,
+          "points": 2,
+          "is_captain": true,
+          "multiplier": 2
+        },
+        {
+          "element_id": 166,
+          "name": "Nicolas Jackson",
+          "club": "Aston Villa",
+          "position": 11,
+          "points": 1,
+          "is_captain": false,
+          "multiplier": 1
+        },
+        {
+          "element_id": 385,
+          "name": "James Trafford",
+          "club": "Leeds",
+          "position": 12,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 480,
+          "name": "Morgan Gibbs-White",
+          "club": "Nott'm Forest",
+          "position": 13,
+          "points": 3,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 116,
+          "name": "Lewis Dunk",
+          "club": "Brighton",
+          "position": 14,
+          "points": 0,
+          "is_captain": false,
+          "multiplier": 0
+        },
+        {
+          "element_id": 8,
+          "name": "Riccardo Calafiori",
+          "club": "Arsenal",
+          "position": 15,
+          "points": 2,
+          "is_captain": false,
+          "multiplier": 0
+        }
+      ],
+      "transfers": [],
+      "transfer_cost": 0,
+      "transfers_made": 0
+    }
+  ],
+  "awards": {
+    "highest_scorer": {
+      "player_name": "Camilla",
+      "points": 74,
+      "team_name": "YVIL"
+    },
+    "lowest_scorer": {
+      "player_name": "Peder",
+      "points": 28,
+      "team_name": "Find the Salahution"
+    },
+    "biggest_rise": {
+      "player_name": "Camilla",
+      "old_rank": 8,
+      "new_rank": 6,
+      "change": 2
+    },
+    "biggest_fall": {
+      "player_name": "Peder",
+      "old_rank": 9,
+      "new_rank": 12,
+      "change": -3
+    },
+    "bench_disasters": [
+      {
+        "player_name": "amund",
+        "bench_points": 22,
+        "event_total": 40
+      }
+    ],
+    "best_transfer": {
+      "player_name": "amund",
+      "net_gain": 2,
+      "transfers": [
+        {
+          "player_in": "Florian Wirtz",
+          "player_in_club": "Liverpool",
+          "player_out": "Rayan Cherki",
+          "player_out_club": "Man City",
+          "player_in_points": 2,
+          "player_out_points": 1
+        },
+        {
+          "player_in": "António João Pereira de Albuquerque Tavares da Silva",
+          "player_in_club": "Bournemouth",
+          "player_out": "Jan Paul van Hecke",
+          "player_out_club": "Spurs",
+          "player_in_points": 1,
+          "player_out_points": 2
+        },
+        {
+          "player_in": "Tarik Muharemović",
+          "player_in_club": "Leeds",
+          "player_out": "Riccardo Calafiori",
+          "player_out_club": "Arsenal",
+          "player_in_points": 4,
+          "player_out_points": 2
+        }
+      ]
+    },
+    "worst_transfer": {
+      "player_name": "Camilla",
+      "net_loss": -8,
+      "transfers": [
+        {
+          "player_in": "Marcus Tavernier",
+          "player_in_club": "Bournemouth",
+          "player_out": "Martin Ødegaard",
+          "player_out_club": "Arsenal",
+          "player_in_points": 2,
+          "player_out_points": 2
+        },
+        {
+          "player_in": "Harvey Barnes",
+          "player_in_club": "Newcastle",
+          "player_out": "Kiernan Dewsbury-Hall",
+          "player_out_club": "Everton",
+          "player_in_points": 2,
+          "player_out_points": 10
+        }
+      ]
+    },
+    "captain_summary": {
+      "most_popular": {
+        "player": "Erling Haaland",
+        "count": 3
+      },
+      "best_pick": {
+        "manager": "Camilla",
+        "captain": "Dominic Calvert-Lewin",
+        "points": 26
+      },
+      "worst_pick": {
+        "manager": "Torkil",
+        "captain": "Harvey Barnes",
+        "points": 4
+      },
+      "vice_captain_substitutions": []
+    },
+    "chip_usage": [],
+    "hit_takers": []
+  },
+  "league_summary": {
+    "average_score": 49.3,
+    "leader": {
+      "player_name": "Torkil",
+      "total_points": 895
+    },
+    "total_participants": 12,
+    "global_average": 48,
+    "managers_above_global_average": 5,
+    "new_entrants": []
+  },
+  "global": {
+    "average_score": 48,
+    "highest_score": 122,
+    "total_players": 11391215,
+    "league_vs_world": 1.3
+  },
+  "angles": {
+    "head_to_head": [
+      {
+        "player_name": "Torkil",
+        "beat": 6,
+        "lost_to": 5,
+        "season_record": {
+          "wins": 100,
+          "losses": 48
+        }
+      },
+      {
+        "player_name": "Edvind",
+        "beat": 7,
+        "lost_to": 4,
+        "season_record": {
+          "wins": 96,
+          "losses": 53
+        }
+      },
+      {
+        "player_name": "Markus",
+        "beat": 1,
+        "lost_to": 8,
+        "season_record": {
+          "wins": 79,
+          "losses": 69
+        }
+      },
+      {
+        "player_name": "Anders",
+        "beat": 4,
+        "lost_to": 7,
+        "season_record": {
+          "wins": 75,
+          "losses": 70
+        }
+      },
+      {
+        "player_name": "Oda",
+        "beat": 1,
+        "lost_to": 8,
+        "season_record": {
+          "wins": 73,
+          "losses": 77
+        }
+      },
+      {
+        "player_name": "Camilla",
+        "beat": 11,
+        "lost_to": 0,
+        "season_record": {
+          "wins": 77,
+          "losses": 72
+        }
+      },
+      {
+        "player_name": "Vidar",
+        "beat": 5,
+        "lost_to": 6,
+        "season_record": {
+          "wins": 71,
+          "losses": 77
+        }
+      },
+      {
+        "player_name": "amund",
+        "beat": 1,
+        "lost_to": 8,
+        "season_record": {
+          "wins": 75,
+          "losses": 74
+        }
+      },
+      {
+        "player_name": "Eirin",
+        "beat": 10,
+        "lost_to": 1,
+        "season_record": {
+          "wins": 66,
+          "losses": 87
+        }
+      },
+      {
+        "player_name": "Hedda",
+        "beat": 9,
+        "lost_to": 2,
+        "season_record": {
+          "wins": 65,
+          "losses": 86
+        }
+      },
+      {
+        "player_name": "Daniel",
+        "beat": 8,
+        "lost_to": 3,
+        "season_record": {
+          "wins": 59,
+          "losses": 85
+        }
+      },
+      {
+        "player_name": "Peder",
+        "beat": 0,
+        "lost_to": 11,
+        "season_record": {
+          "wins": 57,
+          "losses": 95
+        }
+      }
+    ],
+    "differentials": {
+      "top": [
+        {
+          "player_name": "Konstantinos Tzolakis",
+          "owner": "Hedda",
+          "points": 11
+        },
+        {
+          "player_name": "Mohammed Kudus",
+          "owner": "Anders",
+          "points": 10
+        },
+        {
+          "player_name": "Kiernan Dewsbury-Hall",
+          "owner": "amund",
+          "points": 10
+        },
+        {
+          "player_name": "Luke O'Nien",
+          "owner": "Markus",
+          "points": 8
+        },
+        {
+          "player_name": "Jack Rudoni",
+          "owner": "Hedda",
+          "points": 8
+        }
+      ],
+      "bottom": [
+        {
+          "player_name": "Gonzalo García",
+          "owner": "Daniel",
+          "points": 0
+        },
+        {
+          "player_name": "Lewis Dunk",
+          "owner": "Peder",
+          "points": 0
+        },
+        {
+          "player_name": "Bradley Barcola",
+          "owner": "Peder",
+          "points": -2
+        }
+      ]
+    },
+    "captain_that_would_have_won": {
+      "player_name": "Bruno Borges Fernandes",
+      "points": 16,
+      "captained_by": 0
+    },
+    "streaks": [
+      {
+        "player_name": "Edvind",
+        "kind": "above_average",
+        "length": 4
+      },
+      {
+        "player_name": "Edvind",
+        "kind": "green_arrows",
+        "length": 3
+      },
+      {
+        "player_name": "Camilla",
+        "kind": "green_arrows",
+        "length": 5
+      }
+    ],
+    "records": {
+      "best": {
+        "player_name": "Torkil",
+        "event_id": 2,
+        "points": 115
+      },
+      "worst": {
+        "player_name": "Camilla",
+        "event_id": 1,
+        "points": 20
+      }
+    },
+    "chip_tracker": [
+      {
+        "player_name": "Torkil",
+        "chips_remaining": [
+          "3xc"
+        ],
+        "chips_played": [
+          {
+            "name": "bboost",
+            "event": 1
+          },
+          {
+            "name": "freehit",
+            "event": 3
+          },
+          {
+            "name": "wildcard",
+            "event": 4
+          }
+        ]
+      },
+      {
+        "player_name": "Edvind",
+        "chips_remaining": [],
+        "chips_played": [
+          {
+            "name": "3xc",
+            "event": 3
+          },
+          {
+            "name": "freehit",
+            "event": 8
+          },
+          {
+            "name": "wildcard",
+            "event": 11
+          },
+          {
+            "name": "bboost",
+            "event": 12
+          }
+        ]
+      },
+      {
+        "player_name": "Markus",
+        "chips_remaining": [
+          "freehit"
+        ],
+        "chips_played": [
+          {
+            "name": "3xc",
+            "event": 3
+          },
+          {
+            "name": "wildcard",
+            "event": 8
+          },
+          {
+            "name": "bboost",
+            "event": 12
+          }
+        ]
+      },
+      {
+        "player_name": "Anders",
+        "chips_remaining": [
+          "bboost"
+        ],
+        "chips_played": [
+          {
+            "name": "wildcard",
+            "event": 4
+          },
+          {
+            "name": "freehit",
+            "event": 8
+          },
+          {
+            "name": "3xc",
+            "event": 12
+          }
+        ]
+      },
+      {
+        "player_name": "Oda",
+        "chips_remaining": [
+          "wildcard",
+          "freehit",
+          "bboost"
+        ],
+        "chips_played": [
+          {
+            "name": "3xc",
+            "event": 3
+          }
+        ]
+      },
+      {
+        "player_name": "Camilla",
+        "chips_remaining": [
+          "3xc"
+        ],
+        "chips_played": [
+          {
+            "name": "wildcard",
+            "event": 3
+          },
+          {
+            "name": "freehit",
+            "event": 8
+          },
+          {
+            "name": "bboost",
+            "event": 12
+          }
+        ]
+      },
+      {
+        "player_name": "Vidar",
+        "chips_remaining": [
+          "bboost"
+        ],
+        "chips_played": [
+          {
+            "name": "freehit",
+            "event": 3
+          },
+          {
+            "name": "wildcard",
+            "event": 6
+          },
+          {
+            "name": "3xc",
+            "event": 12
+          }
+        ]
+      },
+      {
+        "player_name": "amund",
+        "chips_remaining": [
+          "wildcard",
+          "bboost",
+          "3xc"
+        ],
+        "chips_played": [
+          {
+            "name": "freehit",
+            "event": 12
+          }
+        ]
+      },
+      {
+        "player_name": "Eirin",
+        "chips_remaining": [
+          "wildcard",
+          "bboost",
+          "3xc"
+        ],
+        "chips_played": [
+          {
+            "name": "freehit",
+            "event": 4
+          }
+        ]
+      },
+      {
+        "player_name": "Hedda",
+        "chips_remaining": [
+          "freehit",
+          "3xc"
+        ],
+        "chips_played": [
+          {
+            "name": "wildcard",
+            "event": 7
+          },
+          {
+            "name": "bboost",
+            "event": 12
+          }
+        ]
+      },
+      {
+        "player_name": "Daniel",
+        "chips_remaining": [
+          "freehit",
+          "bboost"
+        ],
+        "chips_played": [
+          {
+            "name": "3xc",
+            "event": 1
+          },
+          {
+            "name": "wildcard",
+            "event": 8
+          }
+        ]
+      },
+      {
+        "player_name": "Peder",
+        "chips_remaining": [
+          "freehit",
+          "3xc"
+        ],
+        "chips_played": [
+          {
+            "name": "bboost",
+            "event": 4
+          },
+          {
+            "name": "wildcard",
+            "event": 12
+          }
+        ]
+      }
+    ]
+  },
+  "storylines": [
+    {
+      "kind": "score_far_above_average",
+      "score": 80,
+      "managers": [
+        "Camilla"
+      ],
+      "facts": {
+        "event_total": 74,
+        "global_average": 48
+      },
+      "summary": "Camilla 74 pts, at least 1.5x the global average of 48."
+    },
+    {
+      "kind": "gw_rank_notable",
+      "score": 70,
+      "managers": [
+        "Camilla"
+      ],
+      "facts": {
+        "event_total": 74,
+        "event_percentile": 3.0
+      },
+      "summary": "Camilla 74 pts, GW rank in the top 5% of the field."
+    },
+    {
+      "kind": "gw_rank_notable",
+      "score": 70,
+      "managers": [
+        "Peder"
+      ],
+      "facts": {
+        "event_total": 28,
+        "event_percentile": 96.8
+      },
+      "summary": "Peder 28 pts, GW rank in the bottom 5% of the field."
+    },
+    {
+      "kind": "streak",
+      "score": 50,
+      "managers": [
+        "Edvind"
+      ],
+      "facts": {
+        "player_name": "Edvind",
+        "kind": "above_average",
+        "length": 4
+      },
+      "summary": "Edvind: 4 straight above average."
+    },
+    {
+      "kind": "streak",
+      "score": 50,
+      "managers": [
+        "Edvind"
+      ],
+      "facts": {
+        "player_name": "Edvind",
+        "kind": "green_arrows",
+        "length": 3
+      },
+      "summary": "Edvind: 3 straight green arrows."
+    },
+    {
+      "kind": "streak",
+      "score": 50,
+      "managers": [
+        "Camilla"
+      ],
+      "facts": {
+        "player_name": "Camilla",
+        "kind": "green_arrows",
+        "length": 5
+      },
+      "summary": "Camilla: 5 straight green arrows."
+    }
+  ]
+}

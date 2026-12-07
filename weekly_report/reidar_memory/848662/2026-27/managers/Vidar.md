@@ -1,8 +1,8 @@
 **Lag:** FK Straumen
-**Nåværende form:** GW13: 41 poeng, falt til 7. plass (-1), 738 totalt. Alexander Isak som kaptein ga kun 4 poeng — ligaens dårligste kapteinspick denne runden. Ingen bytter.
-**Sesongutvikling:** Andre uke på rad med svakt kapteinvalg, etter triple captain-bommen på Jackson i GW12 (6 poeng) kommer nå Isak for 4.
-**Min vurdering:** To uker, to bomskudd — først sesongens sjeldneste kort kastet bort, nå et vanlig bind som heller ikke traff. Flokk-standarden gir ham ikke den tryggheten han søkte.
-**Nevneverdige øyeblikk:** GW8: hentet inn Haaland. GW12: dårligste transfer og bomskutt 3xc. GW13: nok et svakt kapteinvalg, ligaens verste denne runden.
-**Løpende vitser:** Mannen som fulgte flokken — nå inne i en toukers kapteinskrise ingen andre matcher.
-**Byttemønster:** Ingen bytter i GW13.
-**Kapteinvalg:** Alexander Isak i GW13 — 4 poeng, ligaens verste pick.
+**Nåværende form:** GW14: 43 poeng, rank uendret på 7. plass, 781 totalt. Alexander Isak som kaptein ga igjen kun 4 poeng. Ingen bytter.
+**Sesongutvikling:** Tredje uke på rad med svakt kapteinvalg — samme spiller, samme skuffelse, ingen justering.
+**Min vurdering:** Flokk-standarden har sviktet ham tre runder på rad nå. Han fortsetter med Isak som om gjentakelse skal gi et annet resultat.
+**Nevneverdige øyeblikk:** GW8: hentet Haaland. GW12: 3xc-bom. GW13: ligaens verste pick. GW14: samme kaptein, samme utfall.
+**Løpende vitser:** Mannen med en toukers kapteinskrise er nå inne i sin tredje — Isak-abonnementet fornyer seg selv.
+**Byttemønster:** Ingen bytter i GW14.
+**Kapteinvalg:** Alexander Isak i GW14 — 4 poeng, tredje uka på rad med samme svake pick.

@@ -1,8 +1,8 @@
 **Lag:** FK Haralds/By
-**Nåværende form:** GW13: 51 poeng, nøyaktig det 24. prosentil-nivået (24 prosent av verden slo ham), 1. plass uendret, 848 totalt. Ett bytte (Wirtz inn for Ødegaard) var ligaens beste transfer denne runden, netto pluss 8. Haaland-kaptein ga 16 poeng, solid men ikke spektakulært.
-**Sesongutvikling:** Gapet til Markus har nå krympet to runder på rad — fra 71 til 57 poeng. Et ekte mønsterbrudd etter seks runder med vekst.
-**Min vurdering:** Et tall bygget over tolv runder begynner å kjennes i nakken, akkurat som overskriften sa. Et middels tall holder fortsatt ledelsen, men marginene tynnes nå faktisk ut.
-**Nevneverdige øyeblikk:** GW2: rekordscore 115, står fortsatt. GW11-GW12: to strake runder med ligaens verste kapteinspick. GW13: ligaens beste transfer, men gapet krymper fortsatt.
-**Løpende vitser:** Torkil rir flokken — men flokken begynner å puste ham i nakken for første gang på lenge.
-**Byttemønster:** Ett bytte i GW13, netto +8, ligaens beste transfer.
-**Kapteinvalg:** Erling Haaland i GW13 — 16 poeng.
+**Nåværende form:** GW14: 47 poeng, nøyaktig verdenssnittet, 1. plass uendret, 895 totalt. To bytter denne uka. Harvey Barnes som kaptein ga kun 4 poeng — ligaens verste kapteinspick.
+**Sesongutvikling:** Gapet som krympet to runder på rad er nå irrelevant mot Markus — i stedet er det Edvind som overtar jaktsetet, med et gap på 51 poeng.
+**Min vurdering:** Han ledet uten å gjøre noe spesielt for å fortjene det denne uka — middels score, verste kapteinsvalg i ligaen. Det holder fortsatt, men marginene er ikke lenger ubestridte.
+**Nevneverdige øyeblikk:** GW2: rekordscore 115, står fortsatt. GW11-12: to strake runder med verste kapteinspick. GW14: verste kapteinspick igjen, men ledelsen består.
+**Løpende vitser:** Torkil rir flokken — men flokken har nå byttet ut hvem som puster ham i nakken.
+**Byttemønster:** To bytter i GW14.
+**Kapteinvalg:** Harvey Barnes i GW14 — 4 poeng, ligaens verste pick.

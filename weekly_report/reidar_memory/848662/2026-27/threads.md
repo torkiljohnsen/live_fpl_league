@@ -1,10 +1,10 @@
-- Torkil-Markus tittelkamp | Gapet krympet for andre uke på rad, fra 71 til 57 poeng, etter at Markus slo alle elleve hodet-mot-hodet | sist brukt: GW13
-- Haaland-fellen | Oda og Eirin kapteinet begge Haaland for 18 i GW12, vidt forskjellig utfall | sist brukt: GW12
-- Chip-hamstringen | Oda og amund sitter fortsatt med tre urørte kort hver; seks runder igjen til GW19-fristen | sist brukt: GW13
-- amunds berg-og-dalbane | Etter rekordtransfer i GW12 (free hit) holder han nå kursen flat | sist brukt: GW12
-- Peders svingninger | Nytt eksempel i GW13: Gibbs-White (8) og Barcola (7) ukapteinet, Isak (4) kapteinet | sist brukt: GW13
-- Anders' dobbelheit | 3xc bomskudd på Cole Palmer i GW12, stille uke i GW13 | sist brukt: GW12
-- Bunnplass-stafetten | Daniel fortsatt sist, fortsatt uten minuspoeng, nøyaktig verdenssnitt i GW13 | sist brukt: GW13
-- Edvind - golden gameweek-vinner | Nå tom for alle chips, falt til 3. plass tross solid score i GW13 | sist brukt: GW13
-- Vidars kapteinskrise | Andre uke på rad med svakt kapteinvalg: 3xc Jackson (6), så Isak (4) | sist brukt: GW13
-- Heddas kapteinstabbe | Haaland satt ukapteinet for 8 mens Calvert-Lewin som kaptein ga 4; sisteplass i runden | sist brukt: GW13
+- Tittelkampen bak Torkil | Edvind overtok jaktsetet fra Markus etter dennes regresjon; gap nå 51 poeng | sist brukt: GW14
+- Chip-hamstringen | Oda og amund sitter på seks urørte chips til sammen; Reidar ba Oda bruke wildcard før nyttår | sist brukt: GW14
+- Peders svingninger | Tredje uke på rad med gull ukapteinet/feil bind; nå også rundens største fall til bunnplass | sist brukt: GW14
+- Bunnplass-stafetten | Peder overtok sisteplassen fra Daniel denne uka, største fall i ligaen | sist brukt: GW14
+- Edvinds chip-frie klatring | Fjerde strake runde over snittet uten et eneste kort igjen i vesken | sist brukt: GW14
+- Vidars kapteinskrise | Tredje uke på rad med Isak eller svakt bind, samme utfall hver gang | sist brukt: GW14
+- Heddas kapteinredning | Calvert-Lewin ukapteinet i GW13 for bunnscore, kapteinet i GW14 for 26 poeng | sist brukt: GW14
+- Camillas grønne pil-rekke | Fem strake grønne piler, sesongens beste rundescore og verste transfer samme uke | sist brukt: GW14
+- Haaland-fellen | Oda og Eirin kapteinet begge Haaland i GW12 med ulikt utfall | sist brukt: GW12
+- Anders' dobbelhet | 3xc-bom i GW12, nå to strake stillestående runder uten historie | sist brukt: GW12

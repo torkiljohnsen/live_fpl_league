@@ -1,8 +1,8 @@
 **Lag:** Ctrl Alt De Ligt
-**Nåværende form:** GW13: 57 poeng, topp 10,3 prosent av verden, men falt likevel til 3. plass (-1), 790 totalt. Ett bytte (Wirtz inn for Groß) ga solid avkastning. Harvey Barnes ga 15 poeng ukapteinet — hadde han kapteinet ham selv, hadde han doblet til 30. I stedet ga Haaland 16 som kaptein.
-**Sesongutvikling:** Nå helt tom for chips — alle fire brukt denne sesongen. Tredje strake runde over snittet.
-**Min vurdering:** Gullet lå i egen tropp igjen, akkurat som forrige uke. Mitt råd til ham nå: spill det tryggeste laget du har, for unnskyldningene er brukt opp sammen med chipsene.
-**Nevneverdige øyeblikk:** GW8: vant forrige golden gameweek-pott. GW12: bench boost fulgte Reidars råd, rundens største klatring. GW13: alle chips borte, falt til 3. plass tross solid score.
-**Løpende vitser:** "Mannen som ikke trenger Haaland" — men denne uka hadde han ham likevel, og kapteinet feil spiller.
-**Byttemønster:** Ett bytte i GW13.
-**Kapteinvalg:** Erling Haaland i GW13 — 16 poeng, mens Barnes ga 15 ukapteinet.
+**Nåværende form:** GW14: 54 poeng, klatret til 2. plass (+1), 844 totalt. Ingen bytter, ingen chip igjen å spille. Fjerde strake runde over snittet, tredje strake grønne pil.
+**Sesongutvikling:** Helt tom for chips siden GW12, men leverer likevel jevnt over snittet — et lag som fungerer uansett.
+**Min vurdering:** Rådet mitt forrige uke var å spille det tryggeste laget han hadde, og det gjorde han — 54 poeng og en klatring til andreplass er godkjent svar. Fortsatt feil kaptein for andre uke på rad: Barnes (4) foran Gabriel (10) på vicebåndet. "Mannen som ikke trenger Haaland" trenger tydeligvis heller ikke riktig kaptein.
+**Nevneverdige øyeblikk:** GW8: golden gameweek-vinner. GW12: bench boost, rundens største klatring. GW14: ny chaser-posisjon bak Torkil, gap nå 51 poeng.
+**Løpende vitser:** "Mannen som ikke trenger Haaland" — men fortsatt plaget av feil kapteinsvalg.
+**Byttemønster:** Ingen bytter i GW14.
+**Kapteinvalg:** Harvey Barnes i GW14 — 4 poeng, mens Gabriel ga 10 som vicekaptein.

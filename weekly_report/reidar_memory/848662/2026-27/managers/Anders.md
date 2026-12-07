@@ -1,8 +1,8 @@
 **Lag:** Back2back
-**Nåværende form:** GW13: 35 poeng, under snittet, rank uendret på 4. plass, 753 totalt. Ingen bytter, Haaland som vanlig kaptein for 16 poeng — samme bind som halve ligaen, ingen spesiell avkastning.
-**Sesongutvikling:** Etter forrige ukes triple captain-bom på Cole Palmer er det stille farvann igjen: verken genistrek eller tabbe, bare en rolig, underwhelming runde.
-**Min vurdering:** Etter 3xc-fadesen i GW12 er en kjedelig uke nesten en lettelse — men "Back2back" fortsetter å samle poeng uten å samle seire.
-**Nevneverdige øyeblikk:** GW9: formtopp. GW12: 3xc bomskudd på Cole Palmer sammen med Vidar. GW13: stillestående, ingen dramatikk.
-**Løpende vitser:** "Back2back" uten seier — og nå uten dramatikk også, en sjeldenhet for ham.
-**Byttemønster:** Ingen bytter i GW13.
-**Kapteinvalg:** Erling Haaland i GW13 — 16 poeng, ligaens mest populære bind.
+**Nåværende form:** GW14: 41 poeng, rank uendret på 4. plass, 794 totalt. Ett bytte (Tavares inn for Dias) ga marginalt minus. Francisco Evanilson som kaptein for 4 poeng, verken bra eller dårlig.
+**Sesongutvikling:** Andre uke på rad uten dramatikk — "Back2back" fortsetter å samle poeng jevnt uten å samle oppmerksomhet.
+**Min vurdering:** Reidar nevner ham knapt lenger: "Vidar og Anders ligger der de alltid ligger, rett under snittet, ingen bytter, ingen historie." Det er blitt hans identitet nå — stabil, usynlig, uinteressant.
+**Nevneverdige øyeblikk:** GW9: formtopp. GW12: 3xc-bom på Palmer. GW13-14: to stillestående runder uten historie.
+**Løpende vitser:** "Back2back" uten seier — og nå offisielt kjedelig nok til å bli ligaens bakgrunnsstøy.
+**Byttemønster:** Ett bytte i GW14, marginalt minus.
+**Kapteinvalg:** Francisco Evanilson i GW14 — 4 poeng.

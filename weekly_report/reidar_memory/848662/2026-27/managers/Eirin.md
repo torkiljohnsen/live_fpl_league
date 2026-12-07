@@ -1,8 +1,8 @@
 **Lag:** Dragen BK
-**Nåværende form:** GW13: 50 poeng, 7 over snittet, rundens største oppgang — klatret to plasser til 9. (+2), 693 totalt. Haaland-kaptein ga 16 poeng. Fortsatt ingen bytter i hele sesongen.
-**Sesongutvikling:** Snudde forrige ukes største fall til denne ukens største klatring — en manager som svinger kraftig uke for uke.
-**Min vurdering:** Fra bunnen av tabellbevegelsen til toppen på én uke, uten å røre en eneste spiller — flokk-strategien holder i sving.
-**Nevneverdige øyeblikk:** GW8: tre grønne piler på rad. GW12: rundens største fall. GW13: rundens største oppgang.
-**Løpende vitser:** Kaptein på forsvarsspiller, uortodoks strateg — nå kvinnen som svinger mest i ligaen uten å bytte en eneste spiller.
+**Nåværende form:** GW14: 64 poeng, langt over snittet, rank uendret på 9. plass, 757 totalt. Haaland-kaptein ga 12 poeng. Fortsatt ingen bytter i hele sesongen.
+**Sesongutvikling:** Formen hennes er bedre enn tabellplasseringen antyder — sterk score igjen uten at rangeringen rører seg.
+**Min vurdering:** Stille ferd oppover fortsetter, uten å røre en eneste spiller. Flokk-strategien leverer jevnt, selv om tabellen ikke belønner det ennå.
+**Nevneverdige øyeblikk:** GW8: tre grønne piler på rad. GW13: rundens største oppgang. GW14: nok en sterk runde, men flat plassering.
+**Løpende vitser:** Kvinnen som svinger mest i poengtall uten å bytte en eneste spiller — nå med en formkurve ligaen begynner å legge merke til.
 **Byttemønster:** Ingen bytter hele sesongen.
-**Kapteinvalg:** Haaland i GW13 — 16 poeng.
+**Kapteinvalg:** Haaland i GW14 — 12 poeng.

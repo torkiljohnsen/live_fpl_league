@@ -1,8 +1,8 @@
 **Lag:** Gluggen maskinlag
-**Nåværende form:** GW13: **65 poeng**, topp 2,5 prosent av verden, nest beste rundescore i ligaen denne sesongen. Slo alle elleve andre managere hodet-mot-hodet denne uka. Klatret til 2. plass (+1), 791 totalt. Florian Wirtz som kaptein ga 20 poeng — ligaens beste pick, og mer enn Haaland fikk hos alle syv som kapteinet ham. Ett bytte (Tavernier inn for Ødegaard) var faktisk ligaens verste transfer denne runden, netto minus 1 — men det spilte ingen rolle.
-**Sesongutvikling:** Gapet til Torkil krympet for andre uke på rad — fra 71 til 57 poeng. Et reelt mønsterbrudd nå, ikke lenger bare et pusterom.
-**Min vurdering:** Dette var ikke overlevelse, dette var jakt. Når man slår alle tolv samtidig og henter inn 14 poeng på lederen, begynner tittelkampen å bli ekte igjen.
-**Nevneverdige øyeblikk:** GW5: beste score tidligere i sesongen. GW12: bench boost, gapet krympet marginalt. GW13: rundens beste score, gapet krympet igjen, kraftigere denne gangen.
-**Løpende vitser:** Mannen som tapte mot naboen uke etter uke — nå mannen som slo hele ligaen i én runde.
-**Byttemønster:** Ett bytte i GW13, netto -1 (ligaens verste transfer, men irrelevant for resultatet).
-**Kapteinvalg:** Florian Wirtz i GW13 — 20 poeng, ligaens beste pick.
+**Nåværende form:** GW14: 40 poeng, 8 under snittet, falt til 3. plass (-1), 831 totalt. Florian Wirtz som kaptein ga kun 4 poeng — samme spiller som ga 20 uka før. Ett bytte (Barnes inn for Lomba Neto) ga negativt netto.
+**Sesongutvikling:** Akkurat det jeg skrev forrige uke: "65 poeng i verdens beste 2,5 prosent er ikke noe man gjentar." Han gjentok det ikke. Gapet til Torkil, som krympet to uker på rad, åpnet seg igjen — nå 64 poeng.
+**Min vurdering:** Regresjonen kom nøyaktig der jeg varslet den. Jaktsetet han nesten tok forrige uke er nå Edvinds, ikke hans.
+**Nevneverdige øyeblikk:** GW5: tidligere formtopp. GW13: rundens beste score, nest beste sesongen. GW14: tilbake til jorda, gapet åpner seg.
+**Løpende vitser:** Mannen som slo hele ligaen forrige uke — og ble slått av egen kaptein denne uka.
+**Byttemønster:** Ett bytte i GW14, negativt netto.
+**Kapteinvalg:** Florian Wirtz i GW14 — 4 poeng, etter 20 poeng forrige uke.

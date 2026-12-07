@@ -1,19 +1,5 @@
 [
   {
-    "event_id": 6,
-    "headline": "82 poeng, uten en eneste chip",
-    "opener": "amund endte runde 6 med **82** poeng, best i hele ligaen.",
-    "closer": "Så her er spørsmålet jeg tar med meg til runde sju: var 82 poeng en ny vane for amund, eller bare den fjerde vendingen på en bane som allerede har snudd tre ganger?",
-    "jokes": [
-      "\"Samme kortstokk, motsatt uke\" — amund og Hedda som ligaens ferskeste kontrastpar.",
-      "Torkil rir flokken igjen, etter å ha falt av hesten forrige runde.",
-      "Markus: taper på kapteinsbindet, vinner likevel totalt — rollene byttet denne uken.",
-      "Vidars wildcard brukt på \"sesongens jevneste uke\" — den dyreste chippen på den billigste dagen.",
-      "Anders' benkepoeng vokser uansett hva han gjør — nå 88, en stillegående katastrofe.",
-      "Edvind entrer ligaen med blanke ark og umiddelbart ligaens verste transfer."
-    ]
-  },
-  {
     "event_id": 7,
     "headline": "Hedda vant uka. Golden gameweek venter.",
     "opener": "Hedda spilte wildcard i runde 7, dagen før pengene står på spill i runde 8, og endte med **74** poeng, best i hele ligaen.",
@@ -105,6 +91,20 @@
       "\"Markus henter inn. Torkil kjenner det i nakken.\" — ukas overskrift, tittelkampens nye temperatur.",
       "\"Vekkerklokka er satt, men jeg tviler på at hun hører den.\" — Hedda og kapteinsvalget som kostet tolv poeng.",
       "Vidar og Anders' \"dårligste 3xc-klubb\" lever videre, nå med Vidars kapteinskrise som ny filial."
+    ]
+  },
+  {
+    "event_id": 14,
+    "headline": "Makta skifter hender, tabellen henger etter",
+    "opener": "Tabellen sier Torkil leder med 895 poeng, Edvind er nummer to, Markus tredje.",
+    "closer": "Torkil leder fortsatt, uten å ha gjort noe spesielt for å fortjene det denne uka. 47 poeng er nøyaktig midt i verdens fordeling, verste kaptein i hele ligaen med Barnes på fire poeng. Gapet ned til Edvind er 51 poeng.…",
+    "jokes": [
+      "\"Flokken puster Torkil i nakken\" — men flokken byttet ansikt denne uka.",
+      "Markus: fra å slå alle tolv til å bli slått av sin egen kaptein.",
+      "Peder arvet bunnplassen som en dårlig familiearv ingen vil ha.",
+      "Isak-abonnementet: Vidar fornyer det automatisk, tredje uke på rad.",
+      "Camilla: sesongens beste runde og verste transfer, samme rapport, samme kvinne.",
+      "Oda's pengekiste av uspilte chips — snart et museum, ikke en strategi."
     ]
   }
 ]

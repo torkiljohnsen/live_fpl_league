@@ -63,5 +63,10 @@
     "event_id": 13,
     "shape": "spalten",
     "constraint": "hver setning under tolv ord"
+  },
+  {
+    "event_id": 14,
+    "shape": "maktrangeringen",
+    "constraint": null
   }
 ]
