@@ -1,8 +1,6 @@
-- GW4 | Minst to av managerne med urørte chips bruker kort før golden gameweek GW8 | avgjøres: GW8 | status: feil (GW7)
-- GW7 | Reidars råd: Hedda bør vente én runde til med bench boost, ikke bruke i golden gameweek GW8 | avgjøres: GW8 | status: riktig (GW8)
 - GW8 | Reidar spår: gapet mellom Torkil og Markus passerer 40 poeng før jul | avgjøres: ca GW17 (før jul) | status: riktig (GW9)
-- GW11 | Reidar spår: minst to av tre managere (Oda, amund, Peder) med wildcard bruker det før GW12 | avgjøres: GW12 | status: feil (GW12)
 - GW11 | Reidars råd: Edvind bør spille bench boost i GW12 golden gameweek | avgjøres: GW12 | status: riktig (GW12)
 - GW13 | Reidars råd: Edvind bør spille tryggeste mulige lag nå som alle chips er brukt | avgjøres: GW14 | status: riktig (GW14)
 - GW13 | Reidar skrev: Markus' 65-poengsrunde i topp 2,5 prosent er ikke noe man gjentar | avgjøres: GW14 | status: riktig (GW14)
-- GW14 | Reidars råd: Oda bør spille wildcard før nytt vindu åpner etter nyttår | avgjøres: før ny wildcard-vindu (~GW17) | status: åpen
+- GW14 | Reidars råd: Oda bør spille wildcard før nytt vindu åpner etter nyttår | avgjøres: før ny wildcard-vindu (~GW17) | status: riktig (GW15)
+- GW15 | Reidars råd: Torkil bør spille triple captain i golden gameweek GW16, ikke vente til vårens vindu | avgjøres: GW16 | status: åpen

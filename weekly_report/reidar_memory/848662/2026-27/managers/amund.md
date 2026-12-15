@@ -1,8 +1,8 @@
 **Lag:** Aquabyters
-**Nåværende form:** GW14: 40 poeng, falt to plasser til 8. (-2), 780 totalt. Tre bytter ga likevel ligaens beste transfer-netto (+2). Men 22 benkpoeng, deriblant Kiernan Dewsbury-Hall på 10 poeng som aldri kom i startoppstillingen.
-**Sesongutvikling:** Sitter fortsatt på wildcard, bench boost og 3xc, alle tre urørte — sammen med Oda utgjør de to seks urørte kort i ligaen.
-**Min vurdering:** Beste transfer i ligaen denne uka sier mer om konkurransens nivå enn om byttet selv, når 22 poeng samtidig råtner på benken.
-**Nevneverdige øyeblikk:** GW6: 82 poeng, sesongtopp. GW12: ligaens beste transfer, free hit spilt. GW14: beste transfer igjen, men benkkatastrofe parallelt.
-**Løpende vitser:** Berg-og-dalbane-mannen, nå også med en bench-komedie på toppen.
-**Byttemønster:** Tre bytter i GW14, netto +2 (ligaens beste transfer).
-**Kapteinvalg:** Alexander Isak i GW14 — 4 poeng.
+**Nåværende form:** GW15: 58 poeng, klatret en plass til 7. (+1), 838 totalt. Alexander Isak som kaptein ga igjen kun 4 poeng.
+**Sesongutvikling:** Sitter nå helt alene igjen med tre urørte store kort — wildcard, bench boost og 3xc — etter at Oda brukte sitt wildcard denne uka.
+**Min vurdering:** Berg-og-dalbane-mannen fortsetter sin jevne vei oppover, men chip-hamstringen hans begynner å skille seg ut nå som han er den siste med tre urørte kort igjen i ligaen.
+**Nevneverdige øyeblikk:** GW6: 82 poeng, sesongtopp. GW12: ligaens beste transfer, free hit spilt. GW15: alene igjen med tre kort urørt.
+**Løpende vitser:** Berg-og-dalbane-mannen, nå også ligaens siste chip-hamstrer med fullt kortspill i vesken.
+**Byttemønster:** Ett bytte i GW15.
+**Kapteinvalg:** Alexander Isak i GW15 — 4 poeng.

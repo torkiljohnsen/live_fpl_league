@@ -1,10 +1,10 @@
-- Tittelkampen bak Torkil | Edvind overtok jaktsetet fra Markus etter dennes regresjon; gap nå 51 poeng | sist brukt: GW14
-- Chip-hamstringen | Oda og amund sitter på seks urørte chips til sammen; Reidar ba Oda bruke wildcard før nyttår | sist brukt: GW14
-- Peders svingninger | Tredje uke på rad med gull ukapteinet/feil bind; nå også rundens største fall til bunnplass | sist brukt: GW14
-- Bunnplass-stafetten | Peder overtok sisteplassen fra Daniel denne uka, største fall i ligaen | sist brukt: GW14
-- Edvinds chip-frie klatring | Fjerde strake runde over snittet uten et eneste kort igjen i vesken | sist brukt: GW14
-- Vidars kapteinskrise | Tredje uke på rad med Isak eller svakt bind, samme utfall hver gang | sist brukt: GW14
-- Heddas kapteinredning | Calvert-Lewin ukapteinet i GW13 for bunnscore, kapteinet i GW14 for 26 poeng | sist brukt: GW14
-- Camillas grønne pil-rekke | Fem strake grønne piler, sesongens beste rundescore og verste transfer samme uke | sist brukt: GW14
+- Tittelkampen bak Torkil | Gapet til Edvind krympet fra 51 til 40 poeng på to uker; Edvind kjører uten chips | sist brukt: GW15
+- Chip-hamstringen | Oda spilte wildcard i GW15 etter Reidars råd; amund alene igjen med tre urørte kort | sist brukt: GW15
+- Peders svingninger | Fjerde uka på rad med Isak-skuffelse; nå alene i bunn etter at Daniel dro videre | sist brukt: GW15
+- Edvinds chip-frie klatring | Femte strake runde over snittet, fjerde grønne pil, ligaens beste kapteinspick (Jackson 40) | sist brukt: GW15
+- Vidars kapteinskrise | Brøt endelig Isak-mønsteret, kapteinet Haaland i stedet, rundens største klatring | sist brukt: GW15
+- Camillas grønne pil-rekke | Fem strake piler endte brått med rundens laveste score og fall til 8. plass | sist brukt: GW15
+- Anders' dobbelhet | Ligaens verste kapteinspick denne uka, men laget bar ham til 77 poeng likevel | sist brukt: GW15
+- Heddas benkspøkelse | Sesongens høyeste benktotal i ligaen (160), 26 poeng tapt igjen i GW15 | sist brukt: GW15
+- Torkils siste kort | Triple captain fra første halvdel urørt, dør ved GW19-fristen, golden gameweek GW16 venter | sist brukt: GW15
 - Haaland-fellen | Oda og Eirin kapteinet begge Haaland i GW12 med ulikt utfall | sist brukt: GW12
-- Anders' dobbelhet | 3xc-bom i GW12, nå to strake stillestående runder uten historie | sist brukt: GW12

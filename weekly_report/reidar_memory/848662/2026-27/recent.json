@@ -1,19 +1,5 @@
 [
   {
-    "event_id": 7,
-    "headline": "Hedda vant uka. Golden gameweek venter.",
-    "opener": "Hedda spilte wildcard i runde 7, dagen før pengene står på spill i runde 8, og endte med **74** poeng, best i hele ligaen.",
-    "closer": "Vekkerklokka er satt.",
-    "jokes": [
-      "Hedda: vant runden, rørte ikke tabellplasseringen med en finger",
-      "amund alene igjen i chip-hamstring-saken — den ensomme kortsamleren",
-      "Vidar: mannen uten Haaland i en liga full av ham",
-      "\"Back2back\" uten en eneste seier, men med 98 poeng på benken",
-      "Daniel: eneste i ligaen uten et minuspoeng — og nå sist likevel",
-      "Torkil rir flokken, gapet vokser, spådommen begravd for godt"
-    ]
-  },
-  {
     "event_id": 8,
     "headline": "Én spådom begravd. Ett råd innfridd.",
     "opener": "Runde 8 av 38, og egentlig teller ingenting ennå.",
@@ -105,6 +91,20 @@
       "Isak-abonnementet: Vidar fornyer det automatisk, tredje uke på rad.",
       "Camilla: sesongens beste runde og verste transfer, samme rapport, samme kvinne.",
       "Oda's pengekiste av uspilte chips — snart et museum, ikke en strategi."
+    ]
+  },
+  {
+    "event_id": 15,
+    "headline": "Daniel fant timingen, mens resten av ligaen fant Haaland",
+    "opener": "Verdenssnittet lå på 55 i runde 15.",
+    "closer": "Spørsmålet er om han tør å bruke sitt siste kort på penger, eller om han sparer det for en ledelse han uansett har.",
+    "jokes": [
+      "Jackson-gullet: seks eide det, bare én våget å bære det",
+      "Daniel fant endelig uret — bench boost i nøyaktig riktig runde",
+      "Isak-abonnementet: Vidar sa opp, Peder fornyer automatisk",
+      "Hedda bygger et benk-monument, nå 160 poeng høyt",
+      "Torkils siste kort ligger og venter på en pengepremie han kanskje ikke tør ta",
+      "Camillas regning kom, akkurat som varslet siden GW1"
     ]
   }
 ]

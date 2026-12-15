@@ -1,8 +1,8 @@
 **Lag:** Tafatt il
-**Nåværende form:** GW14: 61 poeng, klatret en plass til 10. (+1), 750 totalt. Dominic Calvert-Lewin som kaptein ga 26 poeng — ligaens beste pick, delt med Camilla.
-**Sesongutvikling:** Full snuoperasjon på én uke: fra ligaens laveste score i GW13 (med Calvert-Lewin ukapteinet) til ligaens nest beste kapteinspick i GW14 (med samme spiller kapteinet).
-**Min vurdering:** Vekkerklokka hun trengte forrige uke gikk av likevel — hun lærte av egen tabbe raskere enn jeg forventet.
-**Nevneverdige øyeblikk:** GW7: wildcard, ligaens beste score. GW12: golden gameweek-vinner. GW13: bunnscore, Haaland ukapteinet. GW14: Calvert-Lewin-redning, 26 poeng.
-**Løpende vitser:** Chip-gåten løst to ganger, og nå endelig kapteinsbindet også — i hvert fall denne gangen.
-**Byttemønster:** Tre bytter i GW14.
-**Kapteinvalg:** Dominic Calvert-Lewin i GW14 — 26 poeng.
+**Nåværende form:** GW15: 51 poeng, falt en plass til 11. (-1), 801 totalt. Nok en benkkatastrofe — 26 poeng parkert utenfor oppstillingen, sesongens høyeste benktotal i ligaen nå oppe i 160.
+**Sesongutvikling:** Etter forrige ukes Calvert-Lewin-redning er hun tilbake til gamle problemer, denne gangen ikke kapteinvalg, men laguttak.
+**Min vurdering:** Hun løste kapteinskrisen forrige uke, men benken hennes er et eget kapittel i ligaens historiebok nå — 160 poeng tapt er ikke lenger uflaks, det er et mønster.
+**Nevneverdige øyeblikk:** GW7: wildcard, ligaens beste score. GW12: golden gameweek-vinner. GW14: Calvert-Lewin-redning. GW15: ny benkkatastrofe, sesongrekord i tapte benkpoeng.
+**Løpende vitser:** Chip-gåten er løst, men benk-gåten lever videre — 160 poeng og tellende.
+**Byttemønster:** Ingen bytter i GW15.
+**Kapteinvalg:** Haaland i GW15 — 12 poeng.

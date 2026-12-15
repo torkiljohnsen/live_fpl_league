@@ -1,8 +1,8 @@
 **Lag:** FK Straumen
-**Nåværende form:** GW14: 43 poeng, rank uendret på 7. plass, 781 totalt. Alexander Isak som kaptein ga igjen kun 4 poeng. Ingen bytter.
-**Sesongutvikling:** Tredje uke på rad med svakt kapteinvalg — samme spiller, samme skuffelse, ingen justering.
-**Min vurdering:** Flokk-standarden har sviktet ham tre runder på rad nå. Han fortsetter med Isak som om gjentakelse skal gi et annet resultat.
-**Nevneverdige øyeblikk:** GW8: hentet Haaland. GW12: 3xc-bom. GW13: ligaens verste pick. GW14: samme kaptein, samme utfall.
-**Løpende vitser:** Mannen med en toukers kapteinskrise er nå inne i sin tredje — Isak-abonnementet fornyer seg selv.
-**Byttemønster:** Ingen bytter i GW14.
-**Kapteinvalg:** Alexander Isak i GW14 — 4 poeng, tredje uka på rad med samme svake pick.
+**Nåværende form:** GW15: 83 poeng, rundens største klatring (+2 plasser) til 5., 864 totalt, 7,5 poeng per startende spiller, topp 5,4 prosent av verden.
+**Sesongutvikling:** Etter tre strake runder med Isak som kaptein brøt han endelig mønsteret — kapteinet Haaland i stedet, og laget belønnet ham med sesongens nest beste runde.
+**Min vurdering:** Isak-abonnementet ble endelig kansellert, og resultatet taler for seg selv. Han satt riktignok med Jackson på benken av beslutninger (20 poeng ukapteinet), men laget bar ham til rundens største klatring likevel.
+**Nevneverdige øyeblikk:** GW8: hentet Haaland. GW13-14: to runder med Isak-skuffelse. GW15: brøt mønsteret, rundens største klatring.
+**Løpende vitser:** Mannen med Isak-krisen fant endelig ut at bindet kan gå til noen andre.
+**Byttemønster:** Tre bytter i GW15.
+**Kapteinvalg:** Haaland i GW15 — 12 poeng, første gang på fire uker uten Isak på bindet.

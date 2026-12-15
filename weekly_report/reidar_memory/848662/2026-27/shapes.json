@@ -68,5 +68,10 @@
     "event_id": 14,
     "shape": "maktrangeringen",
     "constraint": null
+  },
+  {
+    "event_id": 15,
+    "shape": "spalten",
+    "constraint": null
   }
 ]

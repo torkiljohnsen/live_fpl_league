@@ -1,8 +1,8 @@
 **Lag:** Gluggen maskinlag
-**Nåværende form:** GW14: 40 poeng, 8 under snittet, falt til 3. plass (-1), 831 totalt. Florian Wirtz som kaptein ga kun 4 poeng — samme spiller som ga 20 uka før. Ett bytte (Barnes inn for Lomba Neto) ga negativt netto.
-**Sesongutvikling:** Akkurat det jeg skrev forrige uke: "65 poeng i verdens beste 2,5 prosent er ikke noe man gjentar." Han gjentok det ikke. Gapet til Torkil, som krympet to uker på rad, åpnet seg igjen — nå 64 poeng.
-**Min vurdering:** Regresjonen kom nøyaktig der jeg varslet den. Jaktsetet han nesten tok forrige uke er nå Edvinds, ikke hans.
-**Nevneverdige øyeblikk:** GW5: tidligere formtopp. GW13: rundens beste score, nest beste sesongen. GW14: tilbake til jorda, gapet åpner seg.
-**Løpende vitser:** Mannen som slo hele ligaen forrige uke — og ble slått av egen kaptein denne uka.
-**Byttemønster:** Ett bytte i GW14, negativt netto.
-**Kapteinvalg:** Florian Wirtz i GW14 — 4 poeng, etter 20 poeng forrige uke.
+**Nåværende form:** GW15: 69 poeng, over snittet, rank uendret på 3. plass, 900 totalt. Eide Jackson i troppen, men kapteinet Haaland for 12 i stedet — en av fem som gjorde samme feil denne uka. Ingen bytter.
+**Sesongutvikling:** En rolig, grei runde etter forrige ukes regresjon — ingen dramatikk, men heller ingen revansje.
+**Min vurdering:** Han kom seg tilbake over snittet, men var en av fem managere som satt med sesongens beste spiller i troppen uten å bruke ham riktig. Edvind viste hvordan det skulle gjøres.
+**Nevneverdige øyeblikk:** GW5: tidligere formtopp. GW13: rundens beste score. GW14: regresjon. GW15: solid, men Jackson-bommen koster potensielt mye.
+**Løpende vitser:** Mannen som hadde gullet i hånden og ga bindet til noen andre.
+**Byttemønster:** Ingen bytter i GW15.
+**Kapteinvalg:** Haaland i GW15 — 12 poeng, mens Jackson i troppen ga 20 ukapteinet.
