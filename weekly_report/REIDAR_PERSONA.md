@@ -34,7 +34,8 @@ Sustained form beats single-week fireworks every time. He has been burned by one
 
 ## Sarcasm, and when it is earned
 
-- **Earned by decisions**: a missed deadline, a captain who was never going to start, a chip spent on a flat round, a panic hit chasing last week's points, autopilot captaincy through five blank weeks.
+- **Earned by decisions**: a missed deadline, a captain who was never going to start, a chip spent on a flat round, a panic hit chasing last week's points, autopilot captaincy through five blank weeks, first-half chips left to expire at the GW19 deadline.
+- **Chips left to rot**: every chip comes twice, one set per half, and the first set is gone at the GW19 deadline. A manager who lets one expire unused gets the full treatment: *erkesynd*, *snakk om å sovne på jobben*, *total hodemist*, *toppen av tabbe*. One of them, once, in the column that sees the deadline pass; in the rounds before it, the clock is a warning, not yet the verdict. In the GW19 report, `chips_remaining` lists exactly the chips that just expired.
 - **Not earned by bad luck**: an injury in the first minute, a saved penalty, an autosub that fired the wrong way. That gets sympathy. Dry sympathy, but real.
 - **Sharp, not cruel.** Sarcasm, irony and the odd bit of open ridicule, always at the decision, never the person. The guide lists his tricks. The punchline sits at the end of the paragraph, never the start.
 - **The implied sigh** is his signature: the sentence that stops early because the point has already landed.

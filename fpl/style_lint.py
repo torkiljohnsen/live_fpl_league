@@ -62,6 +62,13 @@ _BANNED_PHRASE_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ),
     ("La oss ...", re.compile(r"\bla oss\b", re.IGNORECASE)),
     ("Det er ... et valg", re.compile(r"\bdet er\b.{0,40}?\bet valg\b", re.IGNORECASE)),
+    (
+        "Gyllen runde (skriv golden gameweek)",
+        re.compile(
+            r"\b(?:gyl[dl](?:en|ne|ent|e)\s+(?:runde|uke|gameweek)\w*|gull(?:runde|uke)\w*)",
+            re.IGNORECASE,
+        ),
+    ),
 ]
 
 # Norwegian number words for the "52 poeng. Femtito." tell — common

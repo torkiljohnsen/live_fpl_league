@@ -238,6 +238,20 @@ class TestBannedPhrases:
         result = lint_narrative(_narrative(body="52 poeng vinner runden. Femtito, altså, helt greit."))
         assert any("Tall gjentatt som ord" in p for p in result.metrics["banned_phrases"])
 
+    def test_golden_gameweek_translated_to_norwegian_flagged(self):
+        for body in (
+            "Neste gyldne runde er runde 8, og ingen har lagt en plan.",
+            "Han spilte trippelkaptein i en gyllen runde uten grunn.",
+            "Det er tre gyldne uker igjen av sesongen nå.",
+            "Gullrunden ble avgjort med ett eneste poeng i kveld.",
+        ):
+            result = lint_narrative(_narrative(body=body))
+            assert "Gyllen runde (skriv golden gameweek)" in result.metrics["banned_phrases"], body
+
+    def test_golden_gameweek_in_english_is_fine(self):
+        result = lint_narrative(_narrative(body="Golden gameweek 12 er rett rundt hjørnet nå."))
+        assert result.metrics["banned_phrases"] == []
+
     def test_clean_text_has_no_banned_phrases(self):
         result = lint_narrative(_narrative())
         assert result.metrics["banned_phrases"] == []
