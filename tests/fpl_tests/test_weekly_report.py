@@ -738,6 +738,9 @@ class TestParticipantGlobalContextFields:
         assert alice["form_last_5"] == 65.0  # mean(60, 70)
         assert alice["bench_points_season"] == 11  # 5 + 6
         assert alice["hit_cost_season"] == 0
+        assert alice["free_transfers"] == 1
+        assert alice["free_transfers_next"] == 1  # used the one she had
+        assert alice["free_transfer_lost"] is False
         assert set(alice["chips_remaining"]) == {"wildcard", "freehit", "bboost", "3xc"}
         assert alice["chips_played_season"] == []
 
@@ -926,7 +929,8 @@ class TestReportGoldenShape:
             "event_rank", "event_percentile", "overall_percentile",
             "points_per_starter", "vs_global_average", "form_last_5",
             "bench_points_season", "hit_cost_season", "chips_remaining",
-            "chips_played_season",
+            "chips_played_season", "free_transfers", "free_transfers_next",
+            "free_transfer_lost",
         ]
         for p in report["standings"]:
             for field in new_participant_fields:

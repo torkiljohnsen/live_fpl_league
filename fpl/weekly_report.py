@@ -479,6 +479,15 @@ class WeeklyReport:
         chips_played_season = stats.get_chips_played_to_date(
             history_chips, self._event_id
         )
+        free_transfers = stats.get_free_transfers(
+            history_current, history_chips, self._event_id
+        )
+        free_transfers_next = stats.get_free_transfers(
+            history_current, history_chips, self._event_id + 1
+        )
+        free_transfer_lost = stats.lost_free_transfer(
+            history_current, history_chips, self._event_id
+        )
 
         return {
             "entry_id": team["entry"],
@@ -523,6 +532,9 @@ class WeeklyReport:
             "transfers": transfer_list,
             "transfer_cost": transfer_cost,
             "transfers_made": entry_history.get("event_transfers", 0),
+            "free_transfers": free_transfers,
+            "free_transfers_next": free_transfers_next,
+            "free_transfer_lost": free_transfer_lost,
         }
 
     def _build_squad_data(
