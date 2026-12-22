@@ -73,5 +73,10 @@
     "event_id": 15,
     "shape": "spalten",
     "constraint": null
+  },
+  {
+    "event_id": 16,
+    "shape": "portrettet",
+    "constraint": null
   }
 ]

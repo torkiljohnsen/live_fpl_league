@@ -1,8 +1,8 @@
 **Lag:** Dragen BK
-**Nåværende form:** GW15: 61 poeng, over snittet, falt en plass til 10. (-1), 818 totalt. Haaland-kaptein ga 12 poeng. Fortsatt ingen bytter i hele sesongen.
-**Sesongutvikling:** Jevn, stille form fortsetter uten en eneste transfer — hun svinger i poeng, ikke i tropp.
-**Min vurdering:** Nok en solid runde uten at tabellen følger med. Flokk-strategien hennes er konsekvent, selv om rangeringen ikke alltid belønner den.
-**Nevneverdige øyeblikk:** GW8: tre grønne piler på rad. GW13: rundens største oppgang. GW15: fortsatt over snittet, fortsatt null bytter.
-**Løpende vitser:** Kvinnen som svinger mest i poengtall uten å bytte en eneste spiller — nå med femten runder på streken.
-**Byttemønster:** Ingen bytter hele sesongen.
-**Kapteinvalg:** Haaland i GW15 — 12 poeng.
+**Nåværende form:** GW16: 88 poeng, pent over snittet, rank uendret på 10. plass, 906 totalt. Fortsatt ingen bytter spilt denne sesongen bortsett fra free hit i GW4 — og nå mistet hun også en fri overføring hun aldri brukte.
+**Sesongutvikling:** Hun sitter fortsatt med wildcard, bench boost og triple captain urørt siden sesongstart. Tre runder igjen til januarfristen stenger halve stokken for godt.
+**Min vurdering:** Jevn, stille form fortsetter, men chip-hamstringen hennes er nå den mest ekstreme i ligaen — tre store kort urørt mens klokka tikker mot GW19. Mitt råd: bruk minst ett før fristen. Spart er ikke det samme som trygt.
+**Nevneverdige øyeblikk:** GW8: tre grønne piler på rad. GW15: fortsatt over snittet, fortsatt null bytter. GW16: mistet en fri overføring, tre kort fortsatt urørt.
+**Løpende vitser:** Kvinnen som svinger mest i poeng uten å røre troppen — nå også kvinnen med flest urørte chips i ligaen.
+**Byttemønster:** Ingen bytter hele sesongen, bortsett fra free hit i GW4.
+**Kapteinvalg:** Haaland i GW16 — 26 poeng.

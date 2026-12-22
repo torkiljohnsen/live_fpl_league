@@ -1,9 +1,9 @@
-**Lag:** Odas Dreamteam
 **Kontekst fra ligaen:** Oda er i mammapermisjon og er tilbake på jobb 28. oktober. Rom for lett humor når det passer: fysisk fravær = mentalt fravær, at folk i permisjon tilsynelatende har bedre tid enn andre til å planlegge laget, eller, bare etter en dårlig runde, at ammetåka kan ha ført til noen tvilsomme valg.
-**Nåværende form:** GW15: 57 poeng, wildcard spilt, falt en plass til 6. (-1), 846 totalt. Ingen fyrverkeri, men kortet er ute av hånden.
-**Sesongutvikling:** Hun fulgte Reidars råd fra forrige uke til punkt og prikke — wildcard spilt før det nye vinduet åpner etter nyttår.
-**Min vurdering:** Rådet mitt traff, og hun fulgte det presist. 57 poeng er ingen revolusjon, men timingen var riktig, og pengekisten er nå litt mindre pinlig med bare to kort igjen.
-**Nevneverdige øyeblikk:** GW7: ligaens beste transfer. GW12: ligaens beste kapteinspick. GW15: wildcard spilt etter Reidars direkte råd.
-**Løpende vitser:** Igor Thiago-sagaen hviler fortsatt. Dreamteam-navnet er nå litt mindre pinlig, pengekisten krympet med ett kort.
-**Byttemønster:** Wildcard i GW15, seks bytter samlet.
-**Kapteinvalg:** Haaland i GW15 — 12 poeng.
+**Lag:** Odas Dreamteam
+**Nåværende form:** GW16: 104 poeng, godt over snittet, rank uendret på 6. plass, 950 totalt. Fire bytter etter wildcard-justeringer. To chips gjenstår (freehit, bboost).
+**Sesongutvikling:** Rett etter wildcarden forrige uke finjusterer hun troppen videre — en stabil, solid runde uten dramatikk, men heller ikke nok til å bevege rangeringen.
+**Min vurdering:** 104 poeng er en fin kvittering på wildcarden, men hun er fast på sjetteplass uten at noe tyder på at hun skal bevege seg snart. To kort gjenstår, begge fortsatt i baklomma.
+**Nevneverdige øyeblikk:** GW7: ligaens beste transfer. GW15: wildcard spilt etter Reidars direkte råd. GW16: solid 104-poengsrunde, fire finjusteringer.
+**Løpende vitser:** Igor Thiago-sagaen hviler fortsatt. Dreamteam-navnet begynner å bli fortjent igjen.
+**Byttemønster:** Fire bytter i GW16.
+**Kapteinvalg:** Haaland i GW16 — 26 poeng.

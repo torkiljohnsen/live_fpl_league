@@ -1,10 +1,10 @@
-- Tittelkampen bak Torkil | Gapet til Edvind krympet fra 51 til 40 poeng på to uker; Edvind kjører uten chips | sist brukt: GW15
-- Chip-hamstringen | Oda spilte wildcard i GW15 etter Reidars råd; amund alene igjen med tre urørte kort | sist brukt: GW15
-- Peders svingninger | Fjerde uka på rad med Isak-skuffelse; nå alene i bunn etter at Daniel dro videre | sist brukt: GW15
-- Edvinds chip-frie klatring | Femte strake runde over snittet, fjerde grønne pil, ligaens beste kapteinspick (Jackson 40) | sist brukt: GW15
-- Vidars kapteinskrise | Brøt endelig Isak-mønsteret, kapteinet Haaland i stedet, rundens største klatring | sist brukt: GW15
-- Camillas grønne pil-rekke | Fem strake piler endte brått med rundens laveste score og fall til 8. plass | sist brukt: GW15
-- Anders' dobbelhet | Ligaens verste kapteinspick denne uka, men laget bar ham til 77 poeng likevel | sist brukt: GW15
-- Heddas benkspøkelse | Sesongens høyeste benktotal i ligaen (160), 26 poeng tapt igjen i GW15 | sist brukt: GW15
-- Torkils siste kort | Triple captain fra første halvdel urørt, dør ved GW19-fristen, golden gameweek GW16 venter | sist brukt: GW15
-- Haaland-fellen | Oda og Eirin kapteinet begge Haaland i GW12 med ulikt utfall | sist brukt: GW12
+- Tittelkampen bak Torkil | Markus hoppet forbi Edvind til 2. plass, kun 2 poeng skiller dem; Torkil leder trygt med 59 poengs margin | sist brukt: GW16
+- Chip-hamstringen | Eirin sitter nå alene med tre urørte kort og mistet en overføring; amund har to igjen etter bench boost | sist brukt: GW16
+- Peders svingninger | Femte uka med Isak som kaptein, fortsatt alene i bunn med rundens laveste score | sist brukt: GW16
+- Camillas svingninger | Fra bunnrekord (20, GW1) til ny sesongrekord (119, GW16) — og vant golden gameweek med feil kaptein | sist brukt: GW16
+- Torkils siste kort | Spilte triple captain i GW16 som anbefalt — 90 poeng, nok til ledelse men ikke til pengepotten | sist brukt: GW16
+- Vidars kapteinskrise | Fortsatte med Haaland som kaptein, men falt likevel to plasser — rundens største fall | sist brukt: GW16
+- Heddas benkspøkelse | Sesongens høyeste benktotal i ligaen, nå oppe i 175 poeng tapt | sist brukt: GW15
+- Anders' dobbelhet | Traff endelig med kapteinsbindet, men rangeringen sto likevel stille | sist brukt: GW16
+- Edvinds formfall | Falt til 3. plass etter dårlig kapteinspick, streaken over snittet henger i en tråd | sist brukt: GW16
+- amunds chip-hamstring | Eneste med to store kort urørt (wildcard, 3xc), men beste transfer i ligaen denne uka | sist brukt: GW16

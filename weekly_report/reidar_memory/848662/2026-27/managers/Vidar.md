@@ -1,8 +1,8 @@
 **Lag:** FK Straumen
-**Nåværende form:** GW15: 83 poeng, rundens største klatring (+2 plasser) til 5., 864 totalt, 7,5 poeng per startende spiller, topp 5,4 prosent av verden.
-**Sesongutvikling:** Etter tre strake runder med Isak som kaptein brøt han endelig mønsteret — kapteinet Haaland i stedet, og laget belønnet ham med sesongens nest beste runde.
-**Min vurdering:** Isak-abonnementet ble endelig kansellert, og resultatet taler for seg selv. Han satt riktignok med Jackson på benken av beslutninger (20 poeng ukapteinet), men laget bar ham til rundens største klatring likevel.
-**Nevneverdige øyeblikk:** GW8: hentet Haaland. GW13-14: to runder med Isak-skuffelse. GW15: brøt mønsteret, rundens største klatring.
-**Løpende vitser:** Mannen med Isak-krisen fant endelig ut at bindet kan gå til noen andre.
-**Byttemønster:** Tre bytter i GW15.
-**Kapteinvalg:** Haaland i GW15 — 12 poeng, første gang på fire uker uten Isak på bindet.
+**Nåværende form:** GW16: 85 poeng, bench boost spilt, men falt likevel to plasser til 7. (-2), rundens største fall, 949 totalt. Kaptein Haaland ga 26 poeng, andre uka på rad uten Isak på bindet.
+**Sesongutvikling:** Han fortsatte mønsteret fra forrige uke med Haaland som fast kaptein, men denne gangen holdt det ikke tritt med resten av ligaens løft.
+**Min vurdering:** Isak-abonnementet forblir kansellert, det er fortsatt riktig retning, men 85 poeng var ikke nok til å holde posisjonen denne uka. Ligaen løftet seg fortere enn han gjorde.
+**Nevneverdige øyeblikk:** GW15: brøt Isak-mønsteret, rundens største klatring. GW16: bench boost, men rundens største fall likevel.
+**Løpende vitser:** Mannen som endelig ga bindet til noen andre enn Isak — nå venter han på at det skal gi klatring igjen, ikke fall.
+**Byttemønster:** Ingen bytter i GW16 (bench boost spilt).
+**Kapteinvalg:** Haaland i GW16 — 26 poeng.

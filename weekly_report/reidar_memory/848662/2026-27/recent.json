@@ -1,19 +1,5 @@
 [
   {
-    "event_id": 8,
-    "headline": "Én spådom begravd. Ett råd innfridd.",
-    "opener": "Runde 8 av 38, og egentlig teller ingenting ennå.",
-    "closer": "To kvitteringer i boka, én i hver bunke. Jeg skriver det ned nå, runde 8: gapet mellom Torkil og Markus passerer 40 før jul. Noter datoen, så får vi se hvilken bunke denne havner i.",
-    "jokes": [
-      "\"Jeg noterer meg selv et poeng jeg sjelden får lov til å ta\" — Reidar om sitt eget treffsikre råd.",
-      "Edvind: \"mannen som ikke trenger Haaland\" — nå med en potteseier som bevis.",
-      "Anders: samme runde, ett geni og én tabbe, og totalen later som ingenting skjedde.",
-      "Peders João Pedro-forbannelse, nå offisielt en toukers-affære.",
-      "Torkil \"rir flokken, og flokken vinner stadig større.\"",
-      "Vidar endelig i flokken med Haaland — og fikk sesongens største fall likevel."
-    ]
-  },
-  {
     "event_id": 9,
     "headline": "Anders topper makta. Tabellen sier noe annet.",
     "opener": "Tabellen og formen er to forskjellige samtaler, og denne uka er det verdt å føre begge.",
@@ -105,6 +91,20 @@
       "Hedda bygger et benk-monument, nå 160 poeng høyt",
       "Torkils siste kort ligger og venter på en pengepremie han kanskje ikke tør ta",
       "Camillas regning kom, akkurat som varslet siden GW1"
+    ]
+  },
+  {
+    "event_id": 16,
+    "headline": "Camilla kapteinet feil mann og vant likevel",
+    "opener": "Seks av tolv managere spilte en chip i golden gameweek 16, som om alle plutselig husket at det faktisk ligger penger på bordet denne runden.",
+    "closer": "Jeg spår det rett ut: Camilla leverer under verdenssnittet igjen senest i runde 18. Jeg har sett denne svingningen hos henne hele sesongen, fra bunnrekord til toppscore og tilbake igjen. Noter datoen. Jeg gjør det selv.",
+    "jokes": [
+      "Camilla: kvinnen som nekter å stå stille på noen akse — bunn og topp i samme sesong.",
+      "Torkil \"rir flokken\" fortsatt, men nå er det Markus og Edvind som sloss seg imellom bak ham.",
+      "Peders Isak-abonnement fornyer seg selv for femte uke på rad.",
+      "Berg-og-dalbane-mannen amund — ned én plass til tross for ligaens beste transfer.",
+      "Heddas benk-gåte: 175 poeng tapt og tellende.",
+      "Eirin, kvinnen med flest urørte chips i ligaen, får nå Reidars skarpeste råd ennå."
     ]
   }
 ]

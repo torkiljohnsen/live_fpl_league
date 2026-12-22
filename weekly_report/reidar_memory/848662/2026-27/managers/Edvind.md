@@ -1,8 +1,8 @@
 **Lag:** Ctrl Alt De Ligt
-**Nåværende form:** GW15: 74 poeng, rank uendret på 2. plass, 918 totalt. Kapteinet Nicolas Jackson for 40 poeng — ligaens beste pick, og eneste av seks Jackson-eiere som turte stole på ham. Femte strake runde over snittet, fjerde strake grønne pil.
-**Sesongutvikling:** Helt uten chips siden GW12, men leverer uansett — gapet til Torkil er krympet fra 51 til 40 poeng på to uker, drevet av egne gode valg mens Torkil roter med kapteinen.
-**Min vurdering:** Dette er den beste uka Edvind har hatt denne sesongen, og den beste begrunnelsen for "mannen som ikke trenger Haaland"-kallenavnet hans. Han trengte ikke Haaland, han trengte bare mot til å kapteine det han faktisk eide.
-**Nevneverdige øyeblikk:** GW8: golden gameweek-vinner. GW12: bench boost, rundens største klatring. GW15: ligaens beste kapteinspick, gap til Torkil ned til 40.
-**Løpende vitser:** "Mannen som ikke trenger Haaland" — og nå endelig mannen som faktisk leser egen tropp riktig.
-**Byttemønster:** To bytter i GW15, begge nøytrale/marginale.
-**Kapteinvalg:** Nicolas Jackson i GW15 — 40 poeng, ligaens beste pick.
+**Nåværende form:** GW16: 69 poeng, kaptein Marcus Tavernier for kun 6 poeng — en klar nedtur fra forrige ukes beste pick i ligaen. Falt en plass til 3. (-1), 987 totalt, nå kun 2 poeng bak Markus for andreplassen.
+**Sesongutvikling:** Fem strake runder over snittet ble til en sjette, men så vidt — vs. verden på kun +1 denne uka. Streaken lever, men marginene er borte.
+**Min vurdering:** Etter forrige ukes beste begrunnelse for "mannen som ikke trenger Haaland" kom uka der han heller ikke trengte Tavernier som kaptein, men valgte ham likevel. Gapet til Markus er nå null komma ingenting — andreplassen er i spill.
+**Nevneverdige øyeblikk:** GW8: golden gameweek-vinner. GW15: ligaens beste kapteinspick (Jackson 40). GW16: dårlig pick, falt til 3. plass.
+**Løpende vitser:** "Mannen som ikke trenger Haaland" møter uka der han kanskje skulle ha kapteinet ham likevel.
+**Byttemønster:** Ingen bytter i GW16.
+**Kapteinvalg:** Marcus Tavernier i GW16 — 6 poeng, en skuffelse etter forrige ukes glansbilde.

@@ -1,8 +1,8 @@
 **Lag:** YVIL
-**Nåværende form:** GW15: 49 poeng, rundens laveste score i ligaen, falt to plasser til 8. (-2), 834 totalt. Fem strake grønne piler endte brått. Harvey Barnes som kaptein ga kun 6 poeng.
-**Sesongutvikling:** Etter sesongens beste enkeltrunde i GW14 kom regningen jeg har ventet på siden GW1-rekorden i motsatt retning.
-**Min vurdering:** Dette er ikke krise — formen hennes siste fem runder ligger fortsatt på 55,8 — men etter fem piler oppover var en nedtur uunngåelig, og denne uka kom den brutalt.
-**Nevneverdige øyeblikk:** GW1: 20 poeng, ligaens bunnrekord. GW14: sesongens beste score. GW15: rundens laveste score, pilrekken brutt.
-**Løpende vitser:** Fra bunnrekord til toppscore til bunnscore igjen — en kvinne som nekter å stå stille på noen av akslene.
-**Byttemønster:** Ingen bytter i GW15.
-**Kapteinvalg:** Harvey Barnes i GW15 — 6 poeng.
+**Nåværende form:** GW16: **119 poeng**, ny sesongrekord i ligaen, topp 0,21 prosent av 11,4 millioner managere i verden. Triple captain spilt — på Pascal Groß, den svakeste av tre reelle alternativer i egen tropp (Haaland ga 13, Harvey Barnes ga 18 ukapteinet). Klatret tre plasser til 5. (+3), rundens største oppgang, 953 totalt.
+**Sesongutvikling:** Hun eier nå begge ytterpunktene i sesongens historiebok: bunnrekorden fra GW1 (20 poeng) og toppscoren fra GW16 (119 poeng) — samme kvinne, motsatte ender av skalaen.
+**Min vurdering:** Matematisk var kapteinsvalget det svakeste av tre mulige — hun lot sesongens mest lønnsomme pick, Barnes, spille som passasjer. Det spilte ingen rolle. 10,8 poeng per startende spiller var høyest i ligaen, og de ti andre plassene vant runden for henne.
+**Nevneverdige øyeblikk:** GW1: bunnrekord. GW14: sesongens beste score (da). GW15: rundens laveste score. GW16: ny sesongrekord, vant golden gameweek med feil kaptein.
+**Løpende vitser:** Kvinnen som nekter å stå stille på noen akse — nå med både bunn- og topprekorden i egen bok. Alle fire chips er nå brukt; resten av vinteren spiller hun med åpne kort.
+**Byttemønster:** Ingen bytter i GW16.
+**Kapteinvalg:** Pascal Groß i GW16 — 24 poeng tredoblet, men ikke det optimale valget.

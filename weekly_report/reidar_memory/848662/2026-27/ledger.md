@@ -3,4 +3,6 @@
 - GW13 | Reidars råd: Edvind bør spille tryggeste mulige lag nå som alle chips er brukt | avgjøres: GW14 | status: riktig (GW14)
 - GW13 | Reidar skrev: Markus' 65-poengsrunde i topp 2,5 prosent er ikke noe man gjentar | avgjøres: GW14 | status: riktig (GW14)
 - GW14 | Reidars råd: Oda bør spille wildcard før nytt vindu åpner etter nyttår | avgjøres: før ny wildcard-vindu (~GW17) | status: riktig (GW15)
-- GW15 | Reidars råd: Torkil bør spille triple captain i golden gameweek GW16, ikke vente til vårens vindu | avgjøres: GW16 | status: åpen
+- GW15 | Reidars råd: Torkil bør spille triple captain i golden gameweek GW16, ikke vente til vårens vindu | avgjøres: GW16 | status: riktig (GW16)
+- GW16 | Reidar spår: Camilla leverer under verdenssnittet igjen senest i GW18 | avgjøres: GW18 | status: åpen
+- GW16 | Reidars råd: Eirin bør bruke minst ett av sine tre urørte kort før GW19-fristen | avgjøres: GW19 | status: åpen
