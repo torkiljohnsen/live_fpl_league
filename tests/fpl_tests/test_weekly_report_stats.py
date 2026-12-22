@@ -14,6 +14,7 @@ from fpl.weekly_report_stats import (
     get_chips_played_to_date,
     get_chips_remaining,
     get_differentials,
+    get_free_transfers,
     get_head_to_head,
     get_highest_gameweek_scorer,
     get_hit_takers,
@@ -21,6 +22,7 @@ from fpl.weekly_report_stats import (
     get_records,
     get_streaks,
     get_transfer_impact,
+    lost_free_transfer,
     rank_storylines,
 )
 
@@ -689,6 +691,61 @@ class TestChipsPlayedToDate:
 
     def test_empty_when_none_played(self):
         assert get_chips_played_to_date([], 5) == []
+
+
+def _history(*transfers_per_event: int, first_event: int = 1) -> list[dict]:
+    return [
+        {"event": first_event + i, "event_transfers": n}
+        for i, n in enumerate(transfers_per_event)
+    ]
+
+
+class TestFreeTransfers:
+    def test_unlimited_in_the_managers_first_round(self):
+        assert get_free_transfers([], [], 1) is None
+
+    def test_one_after_the_first_round(self):
+        assert get_free_transfers(_history(9), [], 2) == 1
+
+    def test_unused_ones_roll_over_up_to_five(self):
+        history = _history(0, 0, 0, 0, 0, 0, 0)
+        assert get_free_transfers(history, [], 4) == 3
+        assert get_free_transfers(history, [], 8) == 5
+
+    def test_transfers_use_up_saved_ones(self):
+        assert get_free_transfers(_history(0, 0, 2), [], 4) == 1
+
+    def test_hits_do_not_go_below_one(self):
+        assert get_free_transfers(_history(0, 3), [], 3) == 1
+
+    def test_wildcard_and_free_hit_keep_the_saved_ones(self):
+        for chip in ("wildcard", "freehit"):
+            played = [{"name": chip, "event": 3}]
+            assert get_free_transfers(_history(0, 0, 10), played, 4) == 2
+
+    def test_bench_boost_does_not_keep_them(self):
+        played = [{"name": "bboost", "event": 3}]
+        assert get_free_transfers(_history(0, 0, 2), played, 4) == 1
+
+    def test_counts_from_a_late_joiners_first_round(self):
+        history = _history(0, 0, first_event=5)
+        assert get_free_transfers(history, [], 5) is None
+        assert get_free_transfers(history, [], 7) == 2
+
+
+class TestLostFreeTransfer:
+    def test_five_saved_and_none_used_loses_one(self):
+        assert lost_free_transfer(_history(0, 0, 0, 0, 0, 0), [], 6) is True
+
+    def test_one_transfer_with_five_saved_loses_nothing(self):
+        assert lost_free_transfer(_history(0, 0, 0, 0, 0, 1), [], 6) is False
+
+    def test_fewer_than_five_saved_loses_nothing(self):
+        assert lost_free_transfer(_history(0, 0, 0, 0, 0), [], 5) is False
+
+    def test_wildcard_with_five_saved_loses_nothing(self):
+        played = [{"name": "wildcard", "event": 6}]
+        assert lost_free_transfer(_history(0, 0, 0, 0, 0, 0), played, 6) is False
 
 
 class TestHeadToHead:

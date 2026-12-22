@@ -346,6 +346,52 @@ def get_chips_remaining(
     return available
 
 
+MAX_SAVED_FREE_TRANSFERS = 5
+_CHIPS_THAT_KEEP_SAVED_TRANSFERS = ("wildcard", "freehit")
+
+
+def get_free_transfers(
+    history_current: list[dict], chips_played: list[dict], event_id: int
+) -> int | None:
+    """Free transfers a team holds going into event_id, replayed from its
+    history; None in the team's first round, when transfers are unlimited.
+
+    FPL does not publish the count. A wildcard or free hit uses up that
+    round's free transfer and keeps the saved ones. One-off top-ups FPL
+    grants outside these rules are not in the history and are missed.
+    """
+    rounds = sorted(
+        (h for h in history_current if h.get("event") is not None and h["event"] < event_id),
+        key=lambda h: h["event"],
+    )
+    if not rounds:
+        return None
+    chip_by_event = {c.get("event"): c.get("name") for c in chips_played}
+    free = 1
+    for row in rounds[1:]:
+        if chip_by_event.get(row["event"]) in _CHIPS_THAT_KEEP_SAVED_TRANSFERS:
+            continue
+        unused = max(free - (row.get("event_transfers") or 0), 0)
+        free = min(unused + 1, MAX_SAVED_FREE_TRANSFERS)
+    return free
+
+
+def lost_free_transfer(
+    history_current: list[dict], chips_played: list[dict], event_id: int
+) -> bool:
+    """True when the team went into event_id holding the most free
+    transfers it can save and made none, so one rolled into nothing."""
+    if get_free_transfers(history_current, chips_played, event_id) != MAX_SAVED_FREE_TRANSFERS:
+        return False
+    if any(
+        c.get("event") == event_id and c.get("name") in _CHIPS_THAT_KEEP_SAVED_TRANSFERS
+        for c in chips_played
+    ):
+        return False
+    row = next((h for h in history_current if h.get("event") == event_id), None)
+    return row is not None and not row.get("event_transfers")
+
+
 def get_chips_played_to_date(
     chips_played: list[dict], event_id: int
 ) -> list[dict]:

@@ -722,6 +722,36 @@ class TestRunNarrativePipelineStyleLintGate:
         assert mock_generator.generate.call_count == 1
         assert Path(result.path).read_text(encoding="utf-8") == _GOOD_NARRATIVE
 
+    def test_golden_gameweek_is_corrected_in_place_without_regenerating(
+        self, tmp_path: Path
+    ):
+        draft = _GOOD_NARRATIVE.replace(
+            "En helt vanlig runde", "Neste gyldne runde er en helt vanlig runde"
+        )
+        mock_generator = MagicMock()
+        mock_generator.generate.side_effect = [draft]
+        mock_generator.save_narrative.side_effect = _make_save_narrative(tmp_path)
+        mock_generator._client = MagicMock()
+
+        mock_memory = MagicMock()
+        mock_memory.get_prompt_context.return_value = ""
+
+        with (
+            patch("fpl.narrative_generator.read_reidar_doc", return_value="doc"),
+            patch(
+                "fpl.narrative_generator.NarrativeGenerator",
+                return_value=mock_generator,
+            ),
+            patch("fpl.narrative_generator.ReidarMemory", return_value=mock_memory),
+        ):
+            result = run_narrative_pipeline(
+                _pipeline_report(), "123", 6, str(tmp_path)
+            )
+
+        assert mock_generator.generate.call_count == 1
+        saved = Path(result.path).read_text(encoding="utf-8")
+        assert "Neste golden gameweek er en helt vanlig runde" in saved
+
     def test_a_failed_memory_update_keeps_the_narrative_and_is_reported(
         self, tmp_path: Path
     ):

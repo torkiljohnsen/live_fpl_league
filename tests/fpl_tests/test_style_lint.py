@@ -11,6 +11,7 @@ from fpl.style_lint import (
     DEFAULT_WORD_LIMIT,
     SHAPE_WORD_LIMITS,
     Limits,
+    fix_golden_gameweek,
     lint_narrative,
     lint_path,
 )
@@ -242,6 +243,25 @@ class TestBannedPhrases:
         result = lint_narrative(_narrative())
         assert result.metrics["banned_phrases"] == []
         assert not any("Forbudt frase" in f for f in result.hard_failures)
+
+
+class TestFixGoldenGameweek:
+    def test_norwegian_renderings_become_golden_gameweek(self):
+        cases = {
+            "Neste gyldne runde er runde 8.": "Neste golden gameweek er runde 8.",
+            "Han spilte det i en gyllen runde.": "Han spilte det i en golden gameweek.",
+            "én uke før den gyldne runden kom.": "én uke før golden gameweeken kom.",
+            "Det er tre gyldne uker igjen.": "Det er tre golden gameweeks igjen.",
+            "Han har vunnet de gyldne rundene.": "Han har vunnet golden gameweekene.",
+            "Gullrunden ble avgjort med ett poeng.": "Golden gameweeken ble avgjort med ett poeng.",
+            "## Gyllen runde, siste kort": "## Golden gameweek, siste kort",
+        }
+        for before, after in cases.items():
+            assert fix_golden_gameweek(before) == after
+
+    def test_leaves_golden_gameweek_and_other_gold_alone(self):
+        text = "Golden gameweek 12 nærmer seg. Gullet lå i egen tropp. En gyllen mulighet."
+        assert fix_golden_gameweek(text) == text
 
 
 class TestPlayerPointsList:

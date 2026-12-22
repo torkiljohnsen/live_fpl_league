@@ -64,6 +64,39 @@ _BANNED_PHRASE_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("Det er ... et valg", re.compile(r"\bdet er\b.{0,40}?\bet valg\b", re.IGNORECASE)),
 ]
 
+# Norwegian renderings of the league's golden gameweek. Corrected in place
+# rather than linted: the fix is mechanical, so a regeneration buys nothing.
+_GOLDEN_GAMEWEEK_RE = re.compile(
+    r"\b(?:(?P<article>den|det|de)\s+)?gyl[dl](?:en|ne|ent|e)\s+"
+    r"(?P<noun>runde|runden|runder|rundene|uke|uka|uken|uker|ukene|gameweek|gameweeken|gameweeks)\b"
+    r"|\bgull(?P<compound>runde|runden|runder|rundene|uke|uka|uken|uker|ukene)\b",
+    re.IGNORECASE,
+)
+_DEFINITE_NOUNS = {"runden", "uka", "uken", "gameweeken"}
+_PLURAL_NOUNS = {"runder", "uker", "gameweeks"}
+_DEFINITE_PLURAL_NOUNS = {"rundene", "ukene"}
+
+
+def _golden_gameweek(match: re.Match[str]) -> str:
+    noun = (match.group("noun") or match.group("compound")).lower()
+    if noun in _DEFINITE_PLURAL_NOUNS:
+        replacement = "golden gameweekene"
+    elif noun in _PLURAL_NOUNS:
+        replacement = "golden gameweekene" if match.group("article") else "golden gameweeks"
+    elif noun in _DEFINITE_NOUNS or match.group("article"):
+        replacement = "golden gameweeken"
+    else:
+        replacement = "golden gameweek"
+    if match.group(0)[0].isupper():
+        replacement = replacement[0].upper() + replacement[1:]
+    return replacement
+
+
+def fix_golden_gameweek(text: str) -> str:
+    """Rewrite gyllen runde, gyldne uker, gullrunden and the like as golden gameweek."""
+    return _GOLDEN_GAMEWEEK_RE.sub(_golden_gameweek, text)
+
+
 # Norwegian number words for the "52 poeng. Femtito." tell — common
 # tens/teens only, per the issue ("don't go crazy").
 _ONES = {

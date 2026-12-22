@@ -21,7 +21,7 @@ from .format_scheduler import (
 )
 from .reference_loader import load_reference_docs, select_reference_docs
 from .reidar_memory import ReidarMemory
-from .style_lint import lint_narrative
+from .style_lint import fix_golden_gameweek, lint_narrative
 from .weekly_report import get_narrative_path
 
 # Reidar reference docs live in weekly_report/ relative to the repo root
@@ -168,6 +168,7 @@ def run_narrative_pipeline(
         assignment=assignment_text,
         do_not_repeat=do_not_repeat,
     )
+    narrative = fix_golden_gameweek(narrative)
 
     # Style lint gate: cheap, deterministic checks (issue #40, workstream E).
     # A hard failure triggers exactly one regeneration with the findings
@@ -199,6 +200,7 @@ def run_narrative_pipeline(
             do_not_repeat=do_not_repeat,
             extra_instructions=extra_instructions,
         )
+        narrative = fix_golden_gameweek(narrative)
         lint_result = lint_narrative(
             narrative, previous=lint_previous, shape=assignment.shape
         )

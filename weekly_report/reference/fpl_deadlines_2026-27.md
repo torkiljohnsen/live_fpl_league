@@ -22,7 +22,7 @@ Source: https://fantasy.premierleague.com/en/help/rules (retrieved 2026-08-26). 
 | 16 | Sat 19 Dec 14:30 | 35 | Sat 8 May 14:30 |
 | 17 | Sat 26 Dec 14:30 | 36 | Sat 15 May 14:30 |
 | 18 | Wed 30 Dec 19:30 | 37 | Sun 23 May 14:30 |
-| 19 | Sat 2 Jan 14:30 | 38 | Sun 30 May 15:30 |
+| 19 | Fri 1 Jan 19:30 | 38 | Sun 30 May 15:30 |
 
 Norwegian time is UK time + 1 hour.
 
